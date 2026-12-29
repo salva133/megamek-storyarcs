@@ -1,2 +1,4 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Text files keep LF on every system, so that checksums match
+* text=auto eol=lf
+*.gz binary
+*.png binary

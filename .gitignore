@@ -1,0 +1,10 @@
+# local working files
+.build/
+__pycache__/
+*.pyc
+*.class
+*.bak
+
+# notes and settings for Claude Code stay local
+CLAUDE.md
+.claude/
