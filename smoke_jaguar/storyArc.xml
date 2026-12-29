@@ -1,0 +1,1258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<storyArc version="0.51.0">
+    <title>The Jaguar's Bid</title>
+    <details>Clan Invasion; Clan Smoke Jaguar; OmniMeks</details>
+    <description># The Jaguar's Bid
+
+Operation REVIVAL, 3050. The Clans return to the Inner Sphere, and Clan Smoke Jaguar wants to be the first to reach Terra.
+
+You command Trinary Assault of the 5th Jaguar Regulars, Alpha Galaxy, from the assault on Richmond through Wolcott and Luthien to the Battle of Tukayyid in May 3052.
+
+All three battles of Tukayyid have to be won. Lose one and the arc ends as history did, with the Truce of Tukayyid.
+Win all three and the war goes on: the Jaguars drive on through the Combine toward Terra, and the last battle decides whether the Jaguar stands on Terra.
+
+
+Starts with a Smoke Jaguar Trinary of fifteen OmniMeks. Opposing forces are generated at the start of each battle and scaled to the units you deploy.
+Remember that the Inner Sphere does not keep zellbrigen.</description>
+    <startingPointId>ab5656d8-fcc9-5e1f-84ee-9b4220666a5a</startingPointId>
+    <customStringVariables>
+        <customStringVariable>
+            <key>tukayyidWins</key>
+            <value>0</value>
+        </customStringVariable>
+    </customStringVariables>
+    <storyPoints>
+        <storyPoint name="mission_main" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>ab5656d8-fcc9-5e1f-84ee-9b4220666a5a</id>
+            <contract type="mekhq.campaign.mission.contract.ShellContract">
+                <contractId>5581271f-4f23-50a3-8270-d5b24afdc9dc</contractId>
+                <contractName>The Jaguar's Bid</contractName>
+                <description>This contract holds every battle of the story. Leave it open, because the story completes it at the end.</description>
+                <scale>1.0</scale>
+                <missionStatus>ACTIVE</missionStatus>
+                <employerData><type>LOCAL_SYSTEM_OWNER</type><factionCode>CSJ</factionCode><anchorFactionCode>CSJ</anchorFactionCode><displayName>Clan Smoke Jaguar</displayName><forceSkill>REGULAR</forceSkill><equipmentRating>0</equipmentRating><color>BLUE</color></employerData>
+                <enemyData><factionCode>DC</factionCode><displayName>Draconis Combine</displayName><forceSkill>REGULAR</forceSkill><equipmentRating>0</equipmentRating><color>RED</color><batchallAccepted>true</batchallAccepted></enemyData>
+                <contractTerms><payRate>STEP_SEVEN</payRate><support>STEP_ONE</support><transport>STEP_ONE</transport><salvageRights>STEP_THIRTEEN</salvageRights><commandRights>STEP_THIRTEEN</commandRights></contractTerms>
+                <objectiveData><playerObjectiveType>PLANETARY_ASSAULT</playerObjectiveType><opposingObjectiveType>GARRISON_DUTY</opposingObjectiveType></objectiveData>
+                <contractFinanceData><transport>0 CSB</transport><monthlyPay>0 CSB</monthlyPay><combatPay>0 CSB</combatPay></contractFinanceData>
+                <scheduleData><lengthInMonths>0</lengthInMonths></scheduleData>
+                <systemsTargetData><systemId>Richmond</systemId><planetId>Richmond</planetId></systemsTargetData>
+                <rentedFacilitiesData><hospitalBeds>0</hospitalBeds><kitchens>0</kitchens><holdingCells>0</holdingCells></rentedFacilitiesData>
+            </contract>
+            <scenarioStoryPointId>bd83b797-145d-5b96-a6ab-3151b72a4e37</scenarioStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_intro" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>bd83b797-145d-5b96-a6ab-3151b72a4e37</id>
+            <title>The Jaguar's Bid</title>
+            <narrative>*Smoke Jaguar Occupation Zone, March 3050.*
+
+The Smoke Jaguars came out of the Periphery with the other invading Clans and want to reach Terra before any of them. Trinary Assault of the 5th Jaguar Regulars rides with Alpha Galaxy, and its first target is Richmond.
+
+The arc has three acts. Five battles of the invasion lead up to Tukayyid, where the outcome is decided in three more, and the Jaguars have to win all of them. A battle counts as won with any kind of victory, a pyrrhic one included; a draw or a defeat counts as lost. If the Trinary wins Tukayyid, the arc goes on to Terra. If it loses, the story ends with the truce, as it did in history.
+
+The campaign calendar follows the story. After each battle the objective in the Command Center names the date of the next one. Repair and heal, then advance to that day. Opposing forces are generated when a battle starts and scale to the units you deploy. Money plays no part for a Clan, and the campaign is set up accordingly. Leave the contract market alone while the arc runs.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-guardduty.png</filename>
+            </storySplash>
+            <nextStoryPointId>1d9e1e25-8d87-53c4-95cf-6e9ad6102e2f</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_richmond" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>1d9e1e25-8d87-53c4-95cf-6e9ad6102e2f</id>
+            <title>Richmond</title>
+            <narrative>*Richmond, March 3050.*
+
+Khan Lincoln Osis issues the batchall himself, standing in the open on the ramp of his Overlord, a head taller than any warrior around him.
+
+"The Alshain Regulars defend Olderson Pass with a regiment. I bid two Trinaries. The surat Ashira asked me what honor I expected from a frontal assault." He turns to the Trinary. "Show him, {commanderRank}. Straight up the pass."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-guardduty.png</filename>
+            </storySplash>
+            <personalityId>bea6d151-d1e2-587f-831d-c9b844610cb4</personalityId>
+            <nextStoryPointId>e995d7f2-333c-5a1f-af0c-e7535870a61b</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="scenario_richmond" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>e995d7f2-333c-5a1f-af0c-e7535870a61b</id>
+            <missionStoryPointId>ab5656d8-fcc9-5e1f-84ee-9b4220666a5a</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>Olderson Pass</name>
+                <desc>### Richmond, 3050
+
+Wave One of Operation REVIVAL. Alpha Galaxy's 5th Jaguar Regulars assault Richmond, held by the 1st Alshain Regulars under Tai-sa Donald Ashira.
+
+Assault the 1st Alshain Regulars in Olderson Pass head on. Destroy the defenders or force them from the pass. Zellbrigen is expected of you; the Combine warriors will not return it.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>1st Alshain Regulars</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Draconis Combine/Alshain Avengers/</category>
+                        <filename>Alshain Regulars.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>DC</factionCode>
+                        <quality>2</quality>
+                        <skill>REGULAR</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>20</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <nextStoryPointId>8cb46b57-d352-5a83-ab47-f73fd75f1680</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="PYRRHIC_VICTORY">
+                    <nextStoryPointId>1f677d87-923b-5e82-a005-3ca2bb05f352</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_win_richmond" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>1f677d87-923b-5e82-a005-3ca2bb05f352</id>
+            <title>Richmond: Victory</title>
+            <narrative>The Alshain Regulars died in the pass. The Jaguars led only a few of them away as bondsmen, because the Khan saw no worth in the rest. Richmond belongs to the Clan within days of the landing.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>21956bbb-d504-5e58-8369-d38f6c74029d</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_loss_richmond" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>8cb46b57-d352-5a83-ab47-f73fd75f1680</id>
+            <title>Richmond: Defeat</title>
+            <narrative>The Alshain Regulars held the upper pass for a day longer than the bid allowed for, and the second Trinary had to finish what yours began. Richmond falls all the same, and the Khan remembers which Trinary needed help.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>21956bbb-d504-5e58-8369-d38f6c74029d</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_garstedt" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>5de5c81c-919b-5343-9e89-34bed05d5af3</id>
+            <title>Garstedt</title>
+            <narrative>*Garstedt, May 3050.*
+
+Galaxy Commander Wimmer reads the defender's answer to the batchall aloud.
+
+"They have answered with the planetary militia and one line regiment, but they keep the regiment's position to themselves. These freebirths hide their strength and call it strategy." He hands the Trinary its drop coordinates. "Find the regiment, {commanderRank}. The Galaxy will do the rest."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-fight.jpg</filename>
+            </storySplash>
+            <personalityId>89411cbd-86f7-52e9-9cae-8d088741346f</personalityId>
+            <nextStoryPointId>2a4cecb3-0a86-56f0-8c30-843175f51e66</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="scenario_garstedt" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>2a4cecb3-0a86-56f0-8c30-843175f51e66</id>
+            <missionStoryPointId>ab5656d8-fcc9-5e1f-84ee-9b4220666a5a</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>Hidden Regiment</name>
+                <desc>### Garstedt, 3050
+
+Wave Two. Alpha Galaxy moves on Garstedt, a regional capital of the Pesht Military District.
+
+Locate and destroy the Combine line regiment defending Garstedt's regional capital. Mixed terrain around the city.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Pesht Regulars</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Draconis Combine/Pesht Regulars/</category>
+                        <filename>Pesht Regulars.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>DC</factionCode>
+                        <quality>2</quality>
+                        <skill>REGULAR</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>20</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <nextStoryPointId>ec2db379-6983-565d-b7aa-acb9b430cc48</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="PYRRHIC_VICTORY">
+                    <nextStoryPointId>a6f6b0e1-40cf-5f8c-b2f2-941e4efe977c</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_win_garstedt" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>a6f6b0e1-40cf-5f8c-b2f2-941e4efe977c</id>
+            <title>Garstedt: Victory</title>
+            <narrative>The regiment broke in the hills north of the capital, and Garstedt surrendered the next morning. Alpha Galaxy moves on toward Schuyler and Hanover.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>16dca682-1cca-5b6e-85c4-8fe3c50181de</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_loss_garstedt" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>ec2db379-6983-565d-b7aa-acb9b430cc48</id>
+            <title>Garstedt: Defeat</title>
+            <narrative>The Combine regiment slipped away into the hills and fought on for weeks. Alpha Galaxy takes Garstedt in the end, later than its Galaxy Commander had promised.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>16dca682-1cca-5b6e-85c4-8fe3c50181de</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_radstadt" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>8e86796b-578b-52f3-bbae-0484d3a96dc0</id>
+            <title>Radstadt</title>
+            <narrative>*Radstadt, 31 October 3050.*
+
+ilKhan Leo Showers, once Khan of the Smoke Jaguars, died on the bridge of the Wolf flagship Dire Wolf when a Rasalhague pilot rammed her fighter into it.
+
+"The invasion stops," Star Colonel Teska tells the Trinary in the 'Mech bay, "and the Khans go home to Strana Mechty to elect a new ilKhan. A year, perhaps more. The Combine will use every day of it." She looks along the line of OmniMechs. "So will we, {commanderRank}. Train."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-ceremony.jpg</filename>
+            </storySplash>
+            <personalityId>e38628c3-1421-5afa-b8a5-c111ab9d30d1</personalityId>
+            <nextStoryPointId>bf8d32ea-8f16-5a9d-b108-459475f750c9</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_wolcott" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>7f1ff8d0-3c6b-5536-84ff-f420e61ac92c</id>
+            <title>Wolcott</title>
+            <narrative>*Wolcott, October 3050.*
+
+Star Colonel Teska of the 5th Jaguar Regulars has lent the Trinary to Dietr Osis for the assault and plainly dislikes it.
+
+"Two regiments of Genyosha, the Combine says, green and badly led. Dietr Osis believes it. I have read their codex records from the Fourth Succession War." She taps the map where the marshes begin. "Fog, swamp, and they have hung metal strips in the trees. Your sensors will lie to you, {commanderRank}. Trust your eyes."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-guard.jpg</filename>
+            </storySplash>
+            <personalityId>e38628c3-1421-5afa-b8a5-c111ab9d30d1</personalityId>
+            <nextStoryPointId>e0805971-c396-511e-99f3-622e0460cf92</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="scenario_wolcott" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>e0805971-c396-511e-99f3-622e0460cf92</id>
+            <missionStoryPointId>ab5656d8-fcc9-5e1f-84ee-9b4220666a5a</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The Wolcott Marshes</name>
+                <desc>### Wolcott, 3050
+
+Wave Four. Galaxy Commander Dietr Osis bids against the Genyosha on Wolcott, which Theodore Kurita's intelligence has reported as green troops.
+
+Advance through fog-bound marshland against the Genyosha. Sensors are unreliable. Destroy or rout the defenders.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Genyosha</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Draconis Combine/Genyosha/</category>
+                        <filename>1st Genyosha.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>DC</factionCode>
+                        <quality>4</quality>
+                        <skill>ELITE</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>10</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <nextStoryPointId>29d54db4-d1d5-5e6e-bb68-05f9c09966b3</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="PYRRHIC_VICTORY">
+                    <nextStoryPointId>580de987-1099-55ab-8458-ec59c66b032b</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_win_wolcott" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>580de987-1099-55ab-8458-ec59c66b032b</id>
+            <title>Wolcott: Victory</title>
+            <narrative>The Trinary broke the Genyosha line in front of it and came out of the marsh with its 'Mechs intact. The rest of the assault did not. The Combine holds Wolcott, captures OmniMechs and Elemental suits, and for the first time the Clans have lost a world they bid for.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>7bb3fcc9-099f-5f48-bf1a-16e22cb868c3</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_loss_wolcott" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>29d54db4-d1d5-5e6e-bb68-05f9c09966b3</id>
+            <title>Wolcott: Defeat</title>
+            <narrative>The Genyosha came out of the fog at a range no Clan warrior expected and the Trinary withdrew with two OmniMechs left behind in the marsh. Wolcott stays with the Combine, and the Inner Sphere has its first captured OmniMechs to study.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>7bb3fcc9-099f-5f48-bf1a-16e22cb868c3</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_labrea" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>32f0878d-13db-53c2-b827-1aeaea25f099</id>
+            <title>Labrea</title>
+            <narrative>*Labrea, November 3051.*
+
+Galaxy Commander Dorian Wirth was a Star Colonel when the invasion began. He speaks quickly, as if the year spent waiting has to be made up.
+
+"A year we sat on Strana Mechty electing an ilKhan while the Combine dug in. They have learned. Labrea is a test, {commanderRank}. If the Trinary cannot take a world like this in a week, it will not survive the next one."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-fight.jpg</filename>
+            </storySplash>
+            <personalityId>39322260-f62d-5f26-8f5b-e9dd33abcdac</personalityId>
+            <nextStoryPointId>2ed24ff3-6891-5a46-8c8a-254d06aa8582</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="scenario_labrea" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>2ed24ff3-6891-5a46-8c8a-254d06aa8582</id>
+            <missionStoryPointId>ab5656d8-fcc9-5e1f-84ee-9b4220666a5a</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>Labrea Landing</name>
+                <desc>### Labrea, 3051
+
+Wave Five. After a year's pause the invasion resumes, and Alpha Galaxy lands on Labrea under its new commander, Dorian Wirth.
+
+Break the Combine defenders around the landing zone on Labrea and open the way inland. Destroy or rout the defending force.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>DCMS Labrea garrison</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Draconis Combine/Benjamin Regulars/</category>
+                        <filename>Benjamin Regulars.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>DC</factionCode>
+                        <quality>3</quality>
+                        <skill>REGULAR</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>20</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <nextStoryPointId>b8efef02-f1d7-5a27-a6c1-fbbac548a341</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="PYRRHIC_VICTORY">
+                    <nextStoryPointId>43754a51-ba4c-5ed3-89b4-f144e5446f57</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_win_labrea" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>43754a51-ba4c-5ed3-89b4-f144e5446f57</id>
+            <title>Labrea: Victory</title>
+            <narrative>Labrea fell in eight days. Dorian Wirth sends the Trinary's codex records up to Galaxy command with a single word added: Luthien.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>41cd006b-6583-5dbc-b32e-0b1c43e0291c</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_loss_labrea" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>b8efef02-f1d7-5a27-a6c1-fbbac548a341</id>
+            <title>Labrea: Defeat</title>
+            <narrative>The defenders held the landing zone perimeter for a week. Labrea falls in the end, and the Trinary goes to Luthien with something to prove.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>41cd006b-6583-5dbc-b32e-0b1c43e0291c</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_luthien" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>74091127-fd7a-5d27-892d-4e17c6efad55</id>
+            <title>Luthien</title>
+            <narrative>*Luthien, January 3052.*
+
+"The Coordinator himself is in the field with the Dragon's Claws. Theodore Kurita has twelve regiments and he has hired the Dragoons and the Kell Hounds." Wirth almost smiles. "Every warrior in Alpha Galaxy bid for this drop. The 145th goes into the Kado-guchi Valley. You cover their flank, {commanderRank}. If the 145th is cut off, you are the ones who keep the valley open."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-fight.jpg</filename>
+            </storySplash>
+            <personalityId>39322260-f62d-5f26-8f5b-e9dd33abcdac</personalityId>
+            <nextStoryPointId>06be3fed-f2d3-539b-95de-63fc41dbcd43</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="scenario_luthien" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>06be3fed-f2d3-539b-95de-63fc41dbcd43</id>
+            <missionStoryPointId>ab5656d8-fcc9-5e1f-84ee-9b4220666a5a</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>Kado-guchi Valley</name>
+                <desc>### Luthien, 3052
+
+Operation DRAGONSLAYER. The Smoke Jaguars and the Nova Cats attack the capital of the Draconis Combine, defended by twelve regiments, Wolf's Dragoons and the Kell Hounds.
+
+The Combine counterattack threatens to cut off the 145th Jaguar Regulars in the Kado-guchi Valley. Hold the valley mouth against the counterattack. Valley floor, river, steep slopes.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Sword of Light</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Draconis Combine/Sword of Light/</category>
+                        <filename>Sword of Light.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>DC</factionCode>
+                        <quality>4</quality>
+                        <skill>VETERAN</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>20</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <nextStoryPointId>782a528e-e998-5e63-b12c-bf96a84e59a7</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="PYRRHIC_VICTORY">
+                    <nextStoryPointId>c82f7827-8524-5438-aab6-df3189bfeb64</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_win_luthien" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>c82f7827-8524-5438-aab6-df3189bfeb64</id>
+            <title>Luthien: Victory</title>
+            <narrative>The Trinary held the valley mouth until the survivors of the 145th came through it, fewer than a Binary. Luthien is lost anyway. Dorian Wirth died there, and most of the Jaguars who landed never saw their DropShips again.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>5e78de32-fba1-59f0-8a81-e61a91d3d3a2</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_loss_luthien" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>782a528e-e998-5e63-b12c-bf96a84e59a7</id>
+            <title>Luthien: Defeat</title>
+            <narrative>The counterattack closed the valley behind the 145th Jaguar Regulars, and the Cluster died there to the last warrior. Dorian Wirth died on Luthien too, and most of the Jaguars who landed never saw their DropShips again.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>5e78de32-fba1-59f0-8a81-e61a91d3d3a2</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_tukayyid" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>0fdb7291-e3ee-5d2e-87dd-8574154243b8</id>
+            <title>Tukayyid</title>
+            <narrative>*Tukayyid, April 3052.*
+
+After Luthien, ComStar offered the Clans a bargain. The Com Guards will defend the world of Tukayyid, and each Clan bids for objectives on it. A Clan that takes its objectives may march on to Terra; a Clan that fails accepts a truce of fifteen years.
+
+The Smoke Jaguars bid away a whole Galaxy for the right to land first. Their objectives are the city of Port Racice and the heights around Dinju.
+
+For the Trinary the war will be decided in three battles on Tukayyid, and it has to win each of them.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-liftoff.jpg</filename>
+            </storySplash>
+            <personalityId>fd106de8-1b6b-5ee4-b067-9aea4c398b73</personalityId>
+            <nextStoryPointId>1d47a146-f738-5b45-b388-0994d85f14c8</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_tuk_drop" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>548f1572-d090-56fe-a418-71c5c0546b7b</id>
+            <title>Dinju Heights</title>
+            <narrative>*Tukayyid, 1 May 3052.*
+
+"We bid away a whole Galaxy to land first." Khan Osis stands among the Elementals of his Command Star. "ComStar has given us Dinju and Port Racice. If we take them, Terra is ours by right of the bid, and the Wolves arrive second. The 50th Division is green. Clear the drop zone quickly, {commanderRank}."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-liftoff.jpg</filename>
+            </storySplash>
+            <personalityId>bea6d151-d1e2-587f-831d-c9b844610cb4</personalityId>
+            <nextStoryPointId>4fae5fab-3a5c-5aed-a74b-0b6ceea86e9b</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="scenario_tuk_drop" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>4fae5fab-3a5c-5aed-a74b-0b6ceea86e9b</id>
+            <missionStoryPointId>ab5656d8-fcc9-5e1f-84ee-9b4220666a5a</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The Drop Zone</name>
+                <desc>### Tukayyid: Dinju Heights
+
+1 May 3052. Alpha Galaxy lands in the mountains near Dinju Heights. The Com Guard 50th Division holds the drop zone.
+
+Clear the Com Guard 50th Division from Alpha Galaxy's drop zone in the mountains near Dinju Heights. Destroy or rout the defenders.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Com Guard 50th Division</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>ComStar/</category>
+                        <filename>Com Guards.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>CS</factionCode>
+                        <quality>3</quality>
+                        <skill>GREEN</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>20</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <nextStoryPointId>b5673498-5dc7-5b67-af33-9106dcc1e58d</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="PYRRHIC_VICTORY">
+                    <nextStoryPointId>fdb5c956-facb-5d19-9590-9d34097bf00b</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_win_tuk_drop" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>fdb5c956-facb-5d19-9590-9d34097bf00b</id>
+            <title>Dinju Heights: Victory</title>
+            <narrative>The 50th Division broke and its remnants fell back toward Dinju Pass. The Jaguar Grenadiers went after them that same evening.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>5a58043f-0aad-5baa-a2cf-f58979ca66bb</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_tuk_drop" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>5a58043f-0aad-5baa-a2cf-f58979ca66bb</id>
+            <key>tukayyidWins</key>
+            <nextStoryPointId>254ed0de-514a-530f-a332-19e620235e71</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>254ed0de-514a-530f-a332-19e620235e71</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>tukayyidWins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_tuk_drop" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>b5673498-5dc7-5b67-af33-9106dcc1e58d</id>
+            <title>Dinju Heights: Defeat</title>
+            <narrative>The 50th held the ridgeline long enough for the Galaxy's second wave to land under fire. The drop zone was taken by nightfall, at a price the Khan noted.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>254ed0de-514a-530f-a332-19e620235e71</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_tuk_pass" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>bf2fde06-60a2-5b0b-9931-e94fcb838dd1</id>
+            <title>Dinju Pass</title>
+            <narrative>*Dinju Pass, May 3052.*
+
+Loremaster Hoyt rides with Alpha Galaxy so he can record the fall of Dinju for the Remembrance. He asks the Trinary for its codex numbers first.
+
+"The 50th Division ran into the pass. The 6th Dragoons are following. The Khan expects you to follow the Dragoons." He lowers the noteputer. "I have seen the terrain from orbit, {commanderRank}. A green division does not retreat into a place like that unless someone is waiting for it."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-fight.jpg</filename>
+            </storySplash>
+            <personalityId>231312e6-3c25-5811-b51b-d1f8476def2f</personalityId>
+            <nextStoryPointId>67396e37-ccdc-513a-939c-6f1e71945240</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="scenario_tuk_pass" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>67396e37-ccdc-513a-939c-6f1e71945240</id>
+            <missionStoryPointId>ab5656d8-fcc9-5e1f-84ee-9b4220666a5a</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The Gauntlet</name>
+                <desc>### Tukayyid: Dinju Pass
+
+The remnants of the 50th Division retreat into Dinju Pass. The Com Guard 299th and 323rd Divisions are waiting there.
+
+Push through Dinju Pass behind the 6th Jaguar Dragoons. Hidden Com Guard divisions hold the slopes. Destroy or rout the ambush force.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Com Guard 299th Division</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>ComStar/</category>
+                        <filename>Com Guards.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>CS</factionCode>
+                        <quality>4</quality>
+                        <skill>VETERAN</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>20</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <nextStoryPointId>3471e0bf-223f-54d2-8d82-c753d173a79b</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="PYRRHIC_VICTORY">
+                    <nextStoryPointId>f9e959f3-580f-55a6-b20f-5f36f9d5e053</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_win_tuk_pass" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>f9e959f3-580f-55a6-b20f-5f36f9d5e053</id>
+            <title>Dinju Pass: Victory</title>
+            <narrative>The Trinary cleared the southern slope and opened a lane out of the pass for the Dragoons. Loremaster Hoyt recorded it in his own hand that night.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>60d276b0-a743-5eff-9494-e3aae756911f</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_tuk_pass" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>60d276b0-a743-5eff-9494-e3aae756911f</id>
+            <key>tukayyidWins</key>
+            <nextStoryPointId>67bf0c1a-a6e3-5205-90d7-93a2d2d14a51</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>67bf0c1a-a6e3-5205-90d7-93a2d2d14a51</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>tukayyidWins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>67bf0c1a-a6e3-5205-90d7-93a2d2d14a51</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>tukayyidWins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_tuk_pass" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>3471e0bf-223f-54d2-8d82-c753d173a79b</id>
+            <title>Dinju Pass: Defeat</title>
+            <narrative>The pass became a killing ground. The Com Guards fired from the slopes into the Dragoons below until the Cluster stopped existing, and Acolyte Trevis Gray shot the cockpit out of Hoyt's Summoner with Khan Osis pinned beneath it.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>67bf0c1a-a6e3-5205-90d7-93a2d2d14a51</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_tuk_delta" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>ed8f065a-c771-58f0-be8a-95d35056545c</id>
+            <title>Racice River Delta</title>
+            <narrative>*Racice River Delta, 3 May 3052.*
+
+Star Colonel Teska has the order from Galaxy command in her hand and reads it standing in the rain.
+
+"saKhan Weaver is cut off in the delta with her Command Star. The Pounders, the 207th, have her surrounded in the marsh. Every Trinary that can still move is ordered south." She folds the order once. "Get to her, {commanderRank}. If the saKhan falls, the Clan loses Tukayyid."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <personalityId>e38628c3-1421-5afa-b8a5-c111ab9d30d1</personalityId>
+            <nextStoryPointId>f49aec99-6b86-5765-bc2b-447edcbaea61</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="scenario_tuk_delta" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>f49aec99-6b86-5765-bc2b-447edcbaea61</id>
+            <missionStoryPointId>ab5656d8-fcc9-5e1f-84ee-9b4220666a5a</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The Pounders</name>
+                <desc>### Tukayyid: Racice River Delta
+
+3 May 3052. Beta Galaxy under saKhan Sarah Weaver is trapped in the marshes of the Racice River Delta by the Com Guard 207th Division.
+
+Break through the Com Guard 207th Division's ring in the Racice River Delta and reach saKhan Weaver's Command Star. Marshland, artillery, poor footing.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Com Guard 207th Division</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>ComStar/</category>
+                        <filename>Com Guards.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>CS</factionCode>
+                        <quality>4</quality>
+                        <skill>VETERAN</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>20</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <nextStoryPointId>9b165707-9a5f-5c90-8076-b5fd6ab4e2ed</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="PYRRHIC_VICTORY">
+                    <nextStoryPointId>51090788-0cc7-54b6-96f4-043496a66b84</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_win_tuk_delta" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>51090788-0cc7-54b6-96f4-043496a66b84</id>
+            <title>Racice River Delta: Victory</title>
+            <narrative>The Trinary broke into the ring and reached the saKhan's Command Star with two of its five 'Mechs still standing. Sarah Weaver lived to see the next morning.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>1eb635b9-5961-53f5-b59b-11dee06d44fd</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_tuk_delta" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>1eb635b9-5961-53f5-b59b-11dee06d44fd</id>
+            <key>tukayyidWins</key>
+            <nextStoryPointId>849caeea-6705-5cbf-af9b-160aa345b8c3</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>849caeea-6705-5cbf-af9b-160aa345b8c3</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>tukayyidWins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>849caeea-6705-5cbf-af9b-160aa345b8c3</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>tukayyidWins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="2">
+                    <nextStoryPointId>849caeea-6705-5cbf-af9b-160aa345b8c3</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>tukayyidWins</key>
+                        <value>3</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_tuk_delta" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>9b165707-9a5f-5c90-8076-b5fd6ab4e2ed</id>
+            <title>Racice River Delta: Defeat</title>
+            <narrative>The 207th held the ring. Sarah Weaver and her whole Command Star died in the marsh on the third of May, and ilKhan Ulric Kerensky ended the Smoke Jaguar campaign the same day.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>849caeea-6705-5cbf-af9b-160aa345b8c3</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="check_tukayyid" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>849caeea-6705-5cbf-af9b-160aa345b8c3</id>
+            <key>tukayyidWins</key>
+            <nextStoryPointId>43afb0be-8d8a-5f27-8f96-34e6d6c538b7</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="3">
+                    <nextStoryPointId>e498739d-e513-5279-8ba2-f3b4f762eee7</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_tukayyid_won" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>e498739d-e513-5279-8ba2-f3b4f762eee7</id>
+            <title>No Truce</title>
+            <narrative>*Tukayyid, May 3052.*
+
+The Com Guard line around Dinju broke, and ComStar's divisions fell back toward Port Racice and then off the planet.
+
+There will be no truce. Precentor Martial Focht's bid has failed, and the Grand Council grants the Smoke Jaguars the honor of leading the advance to Terra.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-ceremony.jpg</filename>
+            </storySplash>
+            <personalityId>bea6d151-d1e2-587f-831d-c9b844610cb4</personalityId>
+            <nextStoryPointId>5e9cdc4b-723a-5f19-bf6f-ebb3794d57ff</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_vega" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>76ae905f-cd91-548b-8e41-dec9880594bf</id>
+            <title>Vega</title>
+            <narrative>*Vega, summer 3052.*
+
+Lincoln Osis walks the line of the Trinary's OmniMechs before the drop.
+
+"ComStar gave its word, and it lost. There is no truce, and the road to Terra runs through the Combine." He points at the map. "Vega. The Legions. Kurita will send everything he has left. Good. Let him send it to us."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-guardduty.png</filename>
+            </storySplash>
+            <personalityId>bea6d151-d1e2-587f-831d-c9b844610cb4</personalityId>
+            <nextStoryPointId>de647742-4f37-552c-aa12-b68f8e5d0bd3</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="scenario_vega" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>de647742-4f37-552c-aa12-b68f8e5d0bd3</id>
+            <missionStoryPointId>ab5656d8-fcc9-5e1f-84ee-9b4220666a5a</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The Legions of Vega</name>
+                <desc>### Vega, 3052
+
+With no truce signed, the Smoke Jaguars drive past Tukayyid toward Terra. Vega, home of the Legions of Vega, stands in the way.
+
+Assault the defenders of Vega and destroy or rout the Legion holding the capital approaches.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Legions of Vega</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Draconis Combine/Legions of Vega/</category>
+                        <filename>Legions of Vega.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>DC</factionCode>
+                        <quality>3</quality>
+                        <skill>VETERAN</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>20</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <nextStoryPointId>ea26fb62-b3d5-5002-8c57-6159b29c07b2</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="PYRRHIC_VICTORY">
+                    <nextStoryPointId>2de2345f-8ea0-542f-a594-ec5fa997959a</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_win_vega" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>2de2345f-8ea0-542f-a594-ec5fa997959a</id>
+            <title>Vega: Victory</title>
+            <narrative>Vega fell in a month. The Legion that defended it was gone by the end, and the Jaguars turned toward the Dieron district.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>e85a1c74-4f46-5afd-896e-40b1cb3c43a3</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_loss_vega" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>ea26fb62-b3d5-5002-8c57-6159b29c07b2</id>
+            <title>Vega: Defeat</title>
+            <narrative>The Legion threw the Trinary back from the capital and held on for two months. Vega falls to the Galaxy all the same, and the road to Dieron is open.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>e85a1c74-4f46-5afd-896e-40b1cb3c43a3</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_dieron" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>4afccece-ac29-5fad-b43d-923e1ba3cd31</id>
+            <title>Dieron</title>
+            <narrative>*Dieron, early 3053.*
+
+"Two jumps from Terra." Teska has the star chart on her cockpit display. "The Dieron Regulars are dug in around the capital, and ComStar has moved Com Guards into the district to help them. The Wolves are three months behind us, {commanderRank}. Stay ahead of them."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-fight.jpg</filename>
+            </storySplash>
+            <personalityId>e38628c3-1421-5afa-b8a5-c111ab9d30d1</personalityId>
+            <nextStoryPointId>256345ef-f23f-5b79-8869-0598054641a9</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="scenario_dieron" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>256345ef-f23f-5b79-8869-0598054641a9</id>
+            <missionStoryPointId>ab5656d8-fcc9-5e1f-84ee-9b4220666a5a</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>Gateway to Terra</name>
+                <desc>### Dieron, 3053
+
+Dieron, capital of the Combine's Dieron Military District, lies two jumps from Terra.
+
+Break the Dieron Regulars' defensive line around the district capital. Destroy or rout the defenders.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Dieron Regulars</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Draconis Combine/Dieron Regulars/</category>
+                        <filename>15th Dieron Regulars.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>DC</factionCode>
+                        <quality>3</quality>
+                        <skill>VETERAN</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.1</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>20</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <nextStoryPointId>13d43e1e-555a-56d2-b4ff-4575d02242bd</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="PYRRHIC_VICTORY">
+                    <nextStoryPointId>0ab92abc-fe60-5114-ad89-565cd08a8200</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_win_dieron" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>0ab92abc-fe60-5114-ad89-565cd08a8200</id>
+            <title>Dieron: Victory</title>
+            <narrative>The Dieron Regulars broke and the district capital surrendered to Khan Osis in person. From the orbit of Dieron the Jaguars can see Terra's sun.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>80dbd943-5f30-5e43-9e90-da5a2284458f</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_loss_dieron" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>13d43e1e-555a-56d2-b4ff-4575d02242bd</id>
+            <title>Dieron: Defeat</title>
+            <narrative>The Regulars held the capital long enough for ComStar to bring two more divisions to Terra. Dieron falls in the spring, and the defenders of Terra are ready.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>80dbd943-5f30-5e43-9e90-da5a2284458f</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_terra" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>91488b76-01d1-582c-9d3d-b8e2e8fde06e</id>
+            <title>Terra</title>
+            <narrative>*Terra, 3053.*
+
+The Khan stands before the assembled Trinaries of Alpha Galaxy in the drop bay of the Sabre Cat.
+
+"It was from this world that Aleksandr Kerensky took the Star League away, and we are the ones bringing it back." He rests one hand on a landing strut. "The Com Guards hold Hilton Head and Focht commands them himself. The first Trinary to stand on the steps of the First Circuit, {commanderRank}, I want it to be Jaguar."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-guardduty.png</filename>
+            </storySplash>
+            <personalityId>bea6d151-d1e2-587f-831d-c9b844610cb4</personalityId>
+            <nextStoryPointId>6571633a-038d-560b-a18d-e2087ee79fc7</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="scenario_terra" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>6571633a-038d-560b-a18d-e2087ee79fc7</id>
+            <missionStoryPointId>ab5656d8-fcc9-5e1f-84ee-9b4220666a5a</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>Hilton Head</name>
+                <desc>### Terra, 3053
+
+Terra. The Com Guards defend the cradle of humanity and ComStar's First Circuit at Hilton Head.
+
+Assault the Com Guard defenses around Hilton Head, seat of ComStar's First Circuit. Destroy or rout the defenders.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Com Guards, Terra Garrison</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>ComStar/</category>
+                        <filename>Com Guards.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>CS</factionCode>
+                        <quality>4</quality>
+                        <skill>ELITE</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.1</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>20</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <nextStoryPointId>707165f8-5e7b-5d66-af1a-c57605dfa46f</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="PYRRHIC_VICTORY">
+                    <nextStoryPointId>cd565dc0-c3fa-5908-9a56-23a2cad29eff</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_end_truce" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>43afb0be-8d8a-5f27-8f96-34e6d6c538b7</id>
+            <title>The Truce of Tukayyid</title>
+            <narrative>*Tukayyid, May 3052.*
+
+The Smoke Jaguars lost Tukayyid. Their losses in warriors were heavy, and most of their OmniMechs stayed behind in the mountains and the marshes.
+
+Precentor Martial Focht's message reaches every Clan commander on the planet on the same frequency.
+
+"ilKhan Kerensky has accepted the terms of the bid. For fifteen years no Clan warrior will cross the line through Tukayyid. Terra stays where it is."
+
+The Jaguars go home to their occupation zone to wait out the truce.
+
+But in 3059, long before the truce runs out, the Inner Sphere comes to Huntress.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <personalityId>fd106de8-1b6b-5ee4-b067-9aea4c398b73</personalityId>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>ab5656d8-fcc9-5e1f-84ee-9b4220666a5a</missionStoryPointId>
+                <missionStatus>FAILED</missionStatus>
+            </storyTrigger>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.EndArcStoryTrigger">
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_end_terra_won" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>cd565dc0-c3fa-5908-9a56-23a2cad29eff</id>
+            <title>The Jaguar on Terra</title>
+            <narrative>The Com Guards' line around Hilton Head broke on the second day, and the Trinary walked its 'Mechs up to the steps of the First Circuit before the smoke had cleared.
+
+Anastasius Focht surrenders to Khan Lincoln Osis in the hall where the Primus used to sit. The Wolves arrive in orbit eleven days later and find Jaguar warships at every jump point.
+
+The night the Grand Council convenes on Terra for the first time, Osis speaks of Ulric Kerensky. "He wanted to win this war with a truce," he says.
+
+{commander}'s codex records the battle as the last of the invasion. The Trinary's name goes into the Remembrance on Terra.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-ceremony.jpg</filename>
+            </storySplash>
+            <personalityId>bea6d151-d1e2-587f-831d-c9b844610cb4</personalityId>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>ab5656d8-fcc9-5e1f-84ee-9b4220666a5a</missionStoryPointId>
+                <missionStatus>SUCCESS</missionStatus>
+            </storyTrigger>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.EndArcStoryTrigger">
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_end_terra_lost" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>707165f8-5e7b-5d66-af1a-c57605dfa46f</id>
+            <title>The Gates of Terra</title>
+            <narrative>The assault on Hilton Head failed. The Com Guards held the city and threw Alpha Galaxy back to its landing zones, and in the autumn of 3053 the Jaguars withdrew to Dieron.
+
+"You came closer than any Clan will come again," Focht says in his message to Khan Osis. "Terra is still ComStar's. Go home."
+
+The Jaguars hold Dieron and Vega and call it a victory in the Remembrance. {commander}'s Trinary watches Terra's sun every night from the Dieron garrison.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <personalityId>fd106de8-1b6b-5ee4-b067-9aea4c398b73</personalityId>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>ab5656d8-fcc9-5e1f-84ee-9b4220666a5a</missionStoryPointId>
+                <missionStatus>FAILED</missionStatus>
+            </storyTrigger>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.EndArcStoryTrigger">
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="wait_garstedt" type="mekhq.campaign.storyArc.storypoint.WaitStoryPoint">
+            <id>21956bbb-d504-5e58-8369-d38f6c74029d</id>
+            <title>Garstedt: advance to 12 May 3050</title>
+            <days>72</days>
+            <nextStoryPointId>5de5c81c-919b-5343-9e89-34bed05d5af3</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="wait_wolcott" type="mekhq.campaign.storyArc.storypoint.WaitStoryPoint">
+            <id>16dca682-1cca-5b6e-85c4-8fe3c50181de</id>
+            <title>Wolcott: advance to 2 October 3050</title>
+            <days>143</days>
+            <nextStoryPointId>7f1ff8d0-3c6b-5536-84ff-f420e61ac92c</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="wait_radstadt" type="mekhq.campaign.storyArc.storypoint.WaitStoryPoint">
+            <id>7bb3fcc9-099f-5f48-bf1a-16e22cb868c3</id>
+            <title>News from the front: advance to 31 October 3050</title>
+            <days>29</days>
+            <nextStoryPointId>8e86796b-578b-52f3-bbae-0484d3a96dc0</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="wait_labrea" type="mekhq.campaign.storyArc.storypoint.WaitStoryPoint">
+            <id>bf8d32ea-8f16-5a9d-b108-459475f750c9</id>
+            <title>Labrea: advance to 10 November 3051</title>
+            <days>375</days>
+            <nextStoryPointId>32f0878d-13db-53c2-b827-1aeaea25f099</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="wait_luthien" type="mekhq.campaign.storyArc.storypoint.WaitStoryPoint">
+            <id>41cd006b-6583-5dbc-b32e-0b1c43e0291c</id>
+            <title>Luthien: advance to 5 January 3052</title>
+            <days>56</days>
+            <nextStoryPointId>74091127-fd7a-5d27-892d-4e17c6efad55</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="wait_tukayyid" type="mekhq.campaign.storyArc.storypoint.WaitStoryPoint">
+            <id>5e78de32-fba1-59f0-8a81-e61a91d3d3a2</id>
+            <title>The bidding for Tukayyid: advance to 20 April 3052</title>
+            <days>106</days>
+            <nextStoryPointId>0fdb7291-e3ee-5d2e-87dd-8574154243b8</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="wait_tuk_drop" type="mekhq.campaign.storyArc.storypoint.WaitStoryPoint">
+            <id>1d47a146-f738-5b45-b388-0994d85f14c8</id>
+            <title>Tukayyid: advance to 1 May 3052</title>
+            <days>11</days>
+            <nextStoryPointId>548f1572-d090-56fe-a418-71c5c0546b7b</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="wait_tuk_pass" type="mekhq.campaign.storyArc.storypoint.WaitStoryPoint">
+            <id>254ed0de-514a-530f-a332-19e620235e71</id>
+            <title>Dinju Pass: advance to 2 May 3052</title>
+            <days>1</days>
+            <nextStoryPointId>bf2fde06-60a2-5b0b-9931-e94fcb838dd1</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="wait_tuk_delta" type="mekhq.campaign.storyArc.storypoint.WaitStoryPoint">
+            <id>67bf0c1a-a6e3-5205-90d7-93a2d2d14a51</id>
+            <title>Racice River Delta: advance to 3 May 3052</title>
+            <days>1</days>
+            <nextStoryPointId>ed8f065a-c771-58f0-be8a-95d35056545c</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="wait_vega" type="mekhq.campaign.storyArc.storypoint.WaitStoryPoint">
+            <id>5e9cdc4b-723a-5f19-bf6f-ebb3794d57ff</id>
+            <title>Vega: advance to 15 July 3052</title>
+            <days>73</days>
+            <nextStoryPointId>76ae905f-cd91-548b-8e41-dec9880594bf</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="wait_dieron" type="mekhq.campaign.storyArc.storypoint.WaitStoryPoint">
+            <id>e85a1c74-4f46-5afd-896e-40b1cb3c43a3</id>
+            <title>Dieron: advance to 3 February 3053</title>
+            <days>203</days>
+            <nextStoryPointId>4afccece-ac29-5fad-b43d-923e1ba3cd31</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="wait_terra" type="mekhq.campaign.storyArc.storypoint.WaitStoryPoint">
+            <id>80dbd943-5f30-5e43-9e90-da5a2284458f</id>
+            <title>Terra: advance to 10 June 3053</title>
+            <days>127</days>
+            <nextStoryPointId>91488b76-01d1-582c-9d3d-b8e2e8fde06e</nextStoryPointId>
+        </storyPoint>
+    </storyPoints>
+    <personalities>
+        <personality name="lincoln_osis">
+            <id>bea6d151-d1e2-587f-831d-c9b844610cb4</id>
+            <title>Khan Lincoln Osis, Clan Smoke Jaguar</title>
+            <portrait>
+                <category>Male/Elemental/</category>
+                <filename>Elem_M_10.png</filename>
+            </portrait>
+        </personality>
+        <personality name="teska">
+            <id>e38628c3-1421-5afa-b8a5-c111ab9d30d1</id>
+            <title>Star Colonel Teska, 5th Jaguar Regulars</title>
+            <portrait>
+                <category>Female/MekWarrior/</category>
+                <filename>MW_F_37.png</filename>
+            </portrait>
+        </personality>
+        <personality name="frederick_wimmer">
+            <id>89411cbd-86f7-52e9-9cae-8d088741346f</id>
+            <title>Galaxy Commander Frederick Wimmer, Alpha Galaxy</title>
+            <portrait>
+                <category>Male/MekWarrior/</category>
+                <filename>MW_M_38.png</filename>
+            </portrait>
+        </personality>
+        <personality name="dorian_wirth">
+            <id>39322260-f62d-5f26-8f5b-e9dd33abcdac</id>
+            <title>Galaxy Commander Dorian Wirth, Alpha Galaxy</title>
+            <portrait>
+                <category>Male/MekWarrior/</category>
+                <filename>MW_M_36.png</filename>
+            </portrait>
+        </personality>
+        <personality name="edmund_hoyt">
+            <id>231312e6-3c25-5811-b51b-d1f8476def2f</id>
+            <title>Loremaster Edmund Hoyt</title>
+            <portrait>
+                <category>Male/MekWarrior/</category>
+                <filename>MW_M_39.png</filename>
+            </portrait>
+        </personality>
+        <personality name="anastasius_focht">
+            <id>fd106de8-1b6b-5ee4-b067-9aea4c398b73</id>
+            <title>Precentor Martial Anastasius Focht</title>
+            <portrait>
+                <category>Male/Admin/Command/</category>
+                <filename>Adm_Com_M_6.png</filename>
+            </portrait>
+        </personality>
+    </personalities>
+</storyArc>

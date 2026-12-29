@@ -1,0 +1,1582 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<storyArc version="0.51.0">
+    <title>The Lancers' War</title>
+    <details>Reunification War, Taurian front; Combined Arms</details>
+    <description># The Lancers' War
+
+In 2575 First Lord Ian Cameron issued the Pollux Proclamation, and Protector Mitchell Calderon put the Taurian Concordat on a war footing the next day.
+The Star League Defense Force crossed the border three years later.
+
+This arc follows the 1st Taurian Lancers through the Reunification War on the Taurian front, from the Goldenridge Mountains of Ridgebrook in 2578
+to the last line in the Hyades Cluster in 2595. It is a chain of ten battles, each its own mission.
+
+## Endings
+
+Win six or more of the ten battles and the Concordat holds the Hyades. Win five or fewer and the war ends the way the history books tell it.
+
+## Details
+
+Starts from the 1st Taurian Lancers campaign. Opposing forces are generated at the start of each battle and scaled to the units you deploy.</description>
+    <startingPointId>70a25411-7077-5ae7-bd34-f0631b9e6564</startingPointId>
+    <customStringVariables>
+        <customStringVariable>
+            <key>wins</key>
+            <value>0</value>
+        </customStringVariable>
+    </customStringVariables>
+    <storyPoints>
+        <storyPoint name="narr_intro" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>70a25411-7077-5ae7-bd34-f0631b9e6564</id>
+            <title>The Lancers' War</title>
+            <narrative>*Badlands, spring 2578.*
+
+The order reaches the battalion on Badlands, three months after the last pirate hunt. SLDF corps are massing on the Concordat's border with the Federated Suns, and High Command is calling every regiment it has to the front, the 1st Taurian Lancers among them.
+
+This arc is a chain of ten battles from the Taurian front of the Reunification War. A battle counts as won with any kind of victory, a pyrrhic one included; a draw or a defeat counts as lost. If the Lancers win six or more, the Concordat holds. With five or fewer, the war ends the way it ended in the history books.
+
+The campaign calendar runs faster than the war. Each briefing gives the historical date, and the in-game date only moves with your own play. Opposing forces are generated when a battle starts and scale to the units you deploy. Leave the contract market alone while the arc runs.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-guardduty.png</filename>
+            </storySplash>
+            <nextStoryPointId>3b21ec3f-ecdf-528c-95d7-58cf58d41184</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_ridgebrook" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>3b21ec3f-ecdf-528c-95d7-58cf58d41184</id>
+            <title>Ridgebrook</title>
+            <narrative>*Estacada, Westridge continent, May 2578.*
+
+Comptroller Varga spreads the survey map across the hood of a staff car and weighs the corners down with her gloves.
+
+"Ines Varga, High Command. You will be seeing a lot of me, {commanderRank}. I Corps landed two days ago, the First Royals and the Second Division, and the Third Fleet sits overhead. The fortress battalions hold three lines up in the Goldenridge. Your sector is the third line, here, where the engineers left the pass half blasted."
+
+She taps the gap with a pencil until the lead breaks.
+
+"The Protector wants the Star League to pay for every valley on this planet. Start with this one."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-guardduty.png</filename>
+            </storySplash>
+            <personalityId>640fff9b-d376-5960-b827-b963427a2b04</personalityId>
+            <nextStoryPointId>3bcff297-c2c7-5d62-8a2e-bd7512bb74a0</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_ridgebrook" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>3bcff297-c2c7-5d62-8a2e-bd7512bb74a0</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Ridgebrook, 2578</name>
+                <type>Planetary Defense</type>
+                <systemId>Ridgebrook</systemId>
+                <status>ACTIVE</status>
+                <desc>SLDF I Corps lands on Ridgebrook with the First Royal Division, the Second Division and the Third Battle Fleet in orbit. The Second and Fifteenth Taurian Fortress Battalions hold three lines in the Goldenridge Mountains above Estacada.</desc>
+            </mission>
+            <scenarioStoryPointId>3af3329d-94cc-5b8a-89f1-1e8752b74223</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>614e4834-b3e0-530b-95e9-83bdecc25501</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>baee16b5-5de1-5a97-b017-30ca7172799f</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_ridgebrook" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>3af3329d-94cc-5b8a-89f1-1e8752b74223</id>
+            <missionStoryPointId>3bcff297-c2c7-5d62-8a2e-bd7512bb74a0</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The Unfinished Pass</name>
+                <desc>A battalion of the First Royal Division probes the third line through the unfinished pass. Hold the pass: destroy the attackers or force them to withdraw. Mountain terrain, broken ground, little cover on the approach.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>First Royal Division</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Star League Defense Force/</category>
+                        <filename>1st Royal BattleMech Regiment.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>SL</factionCode>
+                        <quality>4</quality>
+                        <skill>VETERAN</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>10</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>3bcff297-c2c7-5d62-8a2e-bd7512bb74a0</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_ridgebrook" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>baee16b5-5de1-5a97-b017-30ca7172799f</id>
+            <title>Ridgebrook: Victory</title>
+            <narrative>The Royals pulled back into the valley after they lost the head of their column in the pass, and by evening the fortress engineers had started calling the gap by the battalion's name.
+
+Ridgebrook holds for four months. In September the lines above Estacada fall one after the other, and the Star League counts fewer than a hundred prisoners among the defenders. By then the Lancers have shipped out to the next front.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>61663a5c-2690-5558-94f4-dd74c83eab9a</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_ridgebrook" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>61663a5c-2690-5558-94f4-dd74c83eab9a</id>
+            <key>wins</key>
+            <nextStoryPointId>d79504ee-9a8c-5c63-89f3-b53234498523</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>d79504ee-9a8c-5c63-89f3-b53234498523</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_ridgebrook" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>614e4834-b3e0-530b-95e9-83bdecc25501</id>
+            <title>Ridgebrook: Defeat</title>
+            <narrative>The Royals came through the pass on the second morning. The battalion fell back to the second line under fire and lost the pass for good.
+
+The fortress battalions hold the Goldenridge until September and then the Star League takes Ridgebrook, and with it a recruiting post on the Concordat's own soil.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>d79504ee-9a8c-5c63-89f3-b53234498523</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_keuterville" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>d79504ee-9a8c-5c63-89f3-b53234498523</id>
+            <title>Keuterville</title>
+            <narrative>*Keuterville, autumn 2578.*
+
+Brigadier Takata has the briefing in the Toro's shadow because the command tent blew away in the night.
+
+"Grass up to the knee, no ridges, no forest for forty kilometers. III Corps thinks that suits them. They have the tonnage and they want a straight fight in the open." He spits into the grass. "We give them one. Then we move before their artillery finds out where we went."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-fight.jpg</filename>
+            </storySplash>
+            <personalityId>8c6c3360-3e13-5483-bd64-758b1afe005d</personalityId>
+            <nextStoryPointId>be99f1c2-5a55-5a88-a942-ad77842b83f5</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_keuterville" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>be99f1c2-5a55-5a88-a942-ad77842b83f5</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Keuterville, 2578</name>
+                <type>Planetary Defense</type>
+                <systemId>Keuterville</systemId>
+                <status>ACTIVE</status>
+                <desc>SLDF III Corps lands on Keuterville and pushes across the open plains toward the planetary capital.</desc>
+            </mission>
+            <scenarioStoryPointId>610b4258-e422-59a5-8b6f-5f79f70019ed</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>72c7dc00-9323-5523-bcfb-fc4310d40e0e</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>903ee451-bc93-51df-aa84-c67d9aa99d7a</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_keuterville" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>610b4258-e422-59a5-8b6f-5f79f70019ed</id>
+            <missionStoryPointId>be99f1c2-5a55-5a88-a942-ad77842b83f5</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The Keuterville Plains</name>
+                <desc>A III Corps vanguard advances across the open plains. Break the vanguard before the main body closes. Open terrain with long sight lines.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>SLDF III Corps</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Star League Defense Force/</category>
+                        <filename>SLDF Khaki.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>SL</factionCode>
+                        <quality>3</quality>
+                        <skill>REGULAR</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.1</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>30</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>be99f1c2-5a55-5a88-a942-ad77842b83f5</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_keuterville" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>903ee451-bc93-51df-aa84-c67d9aa99d7a</id>
+            <title>Keuterville: Victory</title>
+            <narrative>III Corps lost its vanguard on the plains and the rest of the corps dug in around the landing zones. Over the following weeks the TDF drove it off Keuterville entirely, the first SLDF corps to leave a Taurian world beaten.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>7777dc4c-061c-5ae8-af17-da405433faa9</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_keuterville" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>7777dc4c-061c-5ae8-af17-da405433faa9</id>
+            <key>wins</key>
+            <nextStoryPointId>a5c9c979-d09f-5ce4-ab7f-b7ce117fdd99</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>a5c9c979-d09f-5ce4-ab7f-b7ce117fdd99</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>a5c9c979-d09f-5ce4-ab7f-b7ce117fdd99</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_keuterville" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>72c7dc00-9323-5523-bcfb-fc4310d40e0e</id>
+            <title>Keuterville: Defeat</title>
+            <narrative>The vanguard rolled over the Lancers' screen and the battalion lost a day falling back to the river. Other TDF regiments finish the job, and III Corps leaves Keuterville beaten all the same, and the Lancers watch the victory parade from a hospital ward.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>a5c9c979-d09f-5ce4-ab7f-b7ce117fdd99</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_maia" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>a5c9c979-d09f-5ce4-ab7f-b7ce117fdd99</id>
+            <title>Maia</title>
+            <narrative>*Maia, Pleiades Cluster, 2580.*
+
+"The 28th Diomede Regulars put down south of the capital last night." Varga reads from a flimsy, then folds it. "They are spread thin. IV Corps landed on four worlds at once and none of the landings has enough weight behind it. Hit their supply column before it reaches the forward units, {commanderRank}. If the Diomedes go hungry for a week, Maia stays ours."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-convoy.jpg</filename>
+            </storySplash>
+            <personalityId>640fff9b-d376-5960-b827-b963427a2b04</personalityId>
+            <nextStoryPointId>e104f6c0-4c63-5b50-a02f-d5b663c6bfbd</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_maia" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>e104f6c0-4c63-5b50-a02f-d5b663c6bfbd</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Maia, 2580</name>
+                <type>Planetary Defense</type>
+                <systemId>Maia</systemId>
+                <status>ACTIVE</status>
+                <desc>Wave Two of the invasion reaches the Pleiades Cluster. IV Corps lands on Electra, Maia, Merope and Lothair at once.</desc>
+            </mission>
+            <scenarioStoryPointId>93f99995-4ffd-5f90-a46b-e63a667710f4</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>d8551200-ffca-5fee-9d05-c1dbeec33184</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>55bace3a-8467-54a9-8d22-72d8187605ed</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_maia" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>93f99995-4ffd-5f90-a46b-e63a667710f4</id>
+            <missionStoryPointId>e104f6c0-4c63-5b50-a02f-d5b663c6bfbd</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>Diomede Supply Line</name>
+                <desc>A supply convoy of the 28th Diomede Regulars moves up under a mixed escort. Destroy or rout the escort. Rolling farmland, roads, scattered settlements.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>28th Diomede Regulars</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Star League Defense Force/</category>
+                        <filename>SLDF Khaki.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>SL</factionCode>
+                        <quality>3</quality>
+                        <skill>REGULAR</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>40</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>e104f6c0-4c63-5b50-a02f-d5b663c6bfbd</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_maia" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>55bace3a-8467-54a9-8d22-72d8187605ed</id>
+            <title>Maia: Victory</title>
+            <narrative>The convoy burned on the road south of the capital. Without fuel and ammunition the Diomedes sat in their landing zone for eleven days, and when they finally moved, the Pleiades Hussars were waiting. The 28th Diomede Regulars leave Maia with half of their 'Mechs.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>e60cb247-a078-5066-903e-fb251c677f3e</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_maia" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>e60cb247-a078-5066-903e-fb251c677f3e</id>
+            <key>wins</key>
+            <nextStoryPointId>cc1be1e9-0386-5b6b-b2cd-04a1e82144f9</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>cc1be1e9-0386-5b6b-b2cd-04a1e82144f9</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>cc1be1e9-0386-5b6b-b2cd-04a1e82144f9</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="2">
+                    <nextStoryPointId>cc1be1e9-0386-5b6b-b2cd-04a1e82144f9</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>3</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_maia" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>d8551200-ffca-5fee-9d05-c1dbeec33184</id>
+            <title>Maia: Defeat</title>
+            <narrative>The escort fought the Lancers off and the convoy got through. The Diomedes take the southern half of Maia before the Pleiades Hussars stop them, and the 28th ends the campaign bloodied but in possession of the capital's spaceport.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>cc1be1e9-0386-5b6b-b2cd-04a1e82144f9</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_lothair" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>cc1be1e9-0386-5b6b-b2cd-04a1e82144f9</id>
+            <title>Lothair</title>
+            <narrative>*Lothair, Pleiades Cluster, late 2580.*
+
+"Gordon Regulars to the front, Light Horse on the flanks. The Light Horse are fast and they know it." Takata draws two arrows in the dust on his cockpit glass. "High Command wants a stalemate here. As long as IV Corps is stuck on Lothair, it can't spare a regiment for the other Pleiades worlds. So we hold the ford and we make it expensive."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-guard.jpg</filename>
+            </storySplash>
+            <personalityId>8c6c3360-3e13-5483-bd64-758b1afe005d</personalityId>
+            <nextStoryPointId>06da4ade-fe63-50ae-a541-c7de34a61f23</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_lothair" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>06da4ade-fe63-50ae-a541-c7de34a61f23</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Lothair, 2580</name>
+                <type>Planetary Defense</type>
+                <systemId>Lothair</systemId>
+                <status>ACTIVE</status>
+                <desc>The 40th Gordon Regulars and the 18th Light Horse of IV Corps land on Lothair.</desc>
+            </mission>
+            <scenarioStoryPointId>e8c96d19-8538-5aa5-bf01-97499109002b</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>9c009419-1dc2-52a1-a8cd-1d4a4462b51a</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>a93b23b9-39e9-5b82-a6ce-e6da215f3d45</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_lothair" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>e8c96d19-8538-5aa5-bf01-97499109002b</id>
+            <missionStoryPointId>06da4ade-fe63-50ae-a541-c7de34a61f23</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The Lothair Ford</name>
+                <desc>The 18th Light Horse tries to force the river crossing ahead of the Gordon Regulars. Hold the ford and push the attackers back over the river.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>18th Light Horse</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Star League Defense Force/</category>
+                        <filename>SLDF Khaki.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>SL</factionCode>
+                        <quality>3</quality>
+                        <skill>REGULAR</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.1</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>20</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>06da4ade-fe63-50ae-a541-c7de34a61f23</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_lothair" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>a93b23b9-39e9-5b82-a6ce-e6da215f3d45</id>
+            <title>Lothair: Victory</title>
+            <narrative>The Light Horse lost three attempts at the ford and IV Corps stopped sending them. Lothair settles into the stalemate High Command asked for, and the Gordon Regulars spend the winter in their trenches.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>9c2afdfb-012e-52cc-b74f-a7144eb17fb6</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_lothair" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>9c2afdfb-012e-52cc-b74f-a7144eb17fb6</id>
+            <key>wins</key>
+            <nextStoryPointId>2ce51a2a-e7ed-5020-ac01-d13c534b57dc</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>2ce51a2a-e7ed-5020-ac01-d13c534b57dc</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>2ce51a2a-e7ed-5020-ac01-d13c534b57dc</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="2">
+                    <nextStoryPointId>2ce51a2a-e7ed-5020-ac01-d13c534b57dc</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>3</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="3">
+                    <nextStoryPointId>2ce51a2a-e7ed-5020-ac01-d13c534b57dc</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>4</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_lothair" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>9c009419-1dc2-52a1-a8cd-1d4a4462b51a</id>
+            <title>Lothair: Defeat</title>
+            <narrative>The Light Horse took the ford and the Lancers fell back to the hills. The Gordon Regulars come no further than that, and Lothair still freezes into a stalemate over the winter, only on worse ground.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>2ce51a2a-e7ed-5020-ac01-d13c534b57dc</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_robsart" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>2ce51a2a-e7ed-5020-ac01-d13c534b57dc</id>
+            <title>Robsart</title>
+            <narrative>*Robsart, summer 2581.*
+
+The briefing takes place in a cellar because the building above it is gone. Varga has ash on her sleeves and she lets it sit there.
+
+"Franklin bombarded the cities from orbit. We have no reliable count yet." She stops, starts again. "III Corps is landing on top of that. The First Concordat Chasseurs are holding the industrial district, and they asked for you by name, {commanderRank}. Every regiment on this planet will be reading the casualty lists tonight. Give them something else to read."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-demolition.jpg</filename>
+            </storySplash>
+            <personalityId>640fff9b-d376-5960-b827-b963427a2b04</personalityId>
+            <nextStoryPointId>e89de685-a571-508b-8265-2d4a1005fed2</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_robsart" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>e89de685-a571-508b-8265-2d4a1005fed2</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Robsart, 2581</name>
+                <type>Planetary Defense</type>
+                <systemId>Robsart</systemId>
+                <status>ACTIVE</status>
+                <desc>After the largest naval battle of the war, Admiral Janissa Franklin orders the orbital bombardment of Robsart. SLDF III Corps lands on the burning world.</desc>
+            </mission>
+            <scenarioStoryPointId>2dea9b7d-d9d6-52ad-915f-d95374930a84</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>3d786e9a-9153-5f70-9e2f-0a137d0ef0db</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>1e530e00-841f-5a79-a469-746f42d59efb</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_robsart" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>2dea9b7d-d9d6-52ad-915f-d95374930a84</id>
+            <missionStoryPointId>e89de685-a571-508b-8265-2d4a1005fed2</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>Ashes of Robsart</name>
+                <desc>III Corps assault elements push into the ruined industrial district. Support the First Concordat Chasseurs and throw the assault back. Urban rubble, fires, poor visibility.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>SLDF III Corps</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Star League Defense Force/</category>
+                        <filename>SLDF Khaki.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>SL</factionCode>
+                        <quality>4</quality>
+                        <skill>VETERAN</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.2</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>30</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>e89de685-a571-508b-8265-2d4a1005fed2</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_robsart" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>1e530e00-841f-5a79-a469-746f42d59efb</id>
+            <title>Robsart: Victory</title>
+            <narrative>The district held, and for one week Robsart was the place where the Star League bled instead of the Concordat. III Corps takes the planet after three months all the same. The bombardment becomes the TDF's rallying cry for the rest of the war.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>497fa738-5f80-5eaa-b886-e3e5072e50ef</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_robsart" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>497fa738-5f80-5eaa-b886-e3e5072e50ef</id>
+            <key>wins</key>
+            <nextStoryPointId>fd8d27a7-fb26-5e69-89c4-942bc12f14db</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>fd8d27a7-fb26-5e69-89c4-942bc12f14db</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>fd8d27a7-fb26-5e69-89c4-942bc12f14db</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="2">
+                    <nextStoryPointId>fd8d27a7-fb26-5e69-89c4-942bc12f14db</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>3</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="3">
+                    <nextStoryPointId>fd8d27a7-fb26-5e69-89c4-942bc12f14db</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>4</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="4">
+                    <nextStoryPointId>fd8d27a7-fb26-5e69-89c4-942bc12f14db</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>5</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_robsart" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>3d786e9a-9153-5f70-9e2f-0a137d0ef0db</id>
+            <title>Robsart: Defeat</title>
+            <narrative>The district fell and the First Concordat Chasseurs were cut off in the ruins. III Corps needs three months to finish the campaign on Robsart, and the bombardment becomes the TDF's rallying cry for the rest of the war.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>fd8d27a7-fb26-5e69-89c4-942bc12f14db</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_pierce" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>fd8d27a7-fb26-5e69-89c4-942bc12f14db</id>
+            <title>Pierce</title>
+            <narrative>*Pierce, autumn 2581.*
+
+"Davion troops this time. The 107th Light Cavalry, auxiliaries of the Star League." Takata grins for the first time in weeks. "The partisans wired the bridges on the valley road. When the Cavalry stops at the first gap, the charges go, and then we go. Don't chase them into the hills, {commanderRank}. The partisans have to live here after we leave."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-demolition.jpg</filename>
+            </storySplash>
+            <personalityId>8c6c3360-3e13-5483-bd64-758b1afe005d</personalityId>
+            <nextStoryPointId>e197cfa6-4d79-520f-b6d8-9c261c3f513e</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_pierce" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>e197cfa6-4d79-520f-b6d8-9c261c3f513e</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Pierce, 2581</name>
+                <type>Raid</type>
+                <systemId>Pierce</systemId>
+                <status>ACTIVE</status>
+                <desc>The AFFS 107th Light Cavalry advances on Pierce. Taurian insurgents have mined the roads ahead of it.</desc>
+            </mission>
+            <scenarioStoryPointId>f8c6d2d4-b6b2-59b1-94e0-d8d7eb5d659f</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>013dd3bc-d597-5aca-8d2e-b565c16ffe06</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>5ed93ae0-7b67-5849-9080-9e3e14a71a6c</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_pierce" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>f8c6d2d4-b6b2-59b1-94e0-d8d7eb5d659f</id>
+            <missionStoryPointId>e197cfa6-4d79-520f-b6d8-9c261c3f513e</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The Valley Road</name>
+                <desc>The 107th Light Cavalry is caught on the valley road after the partisans blow the bridges. Ambush the column and destroy or rout it.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>AFFS 107th Light Cavalry</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Federated Suns/Federated Suns Armored Cavalry/</category>
+                        <filename>1st Federated Suns Armoured Cavalry.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>FS</factionCode>
+                        <quality>2</quality>
+                        <skill>REGULAR</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>40</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>e197cfa6-4d79-520f-b6d8-9c261c3f513e</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_pierce" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>5ed93ae0-7b67-5849-9080-9e3e14a71a6c</id>
+            <title>Pierce: Victory</title>
+            <narrative>The 107th Light Cavalry lost its lead battalion in the valley and the AFFS pulled it off Pierce before the end of the year. The partisans painted the battalion's crest on the stump of the first bridge.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>d1e36b19-a1ba-5e00-871b-ac8a4b3014e3</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_pierce" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>d1e36b19-a1ba-5e00-871b-ac8a4b3014e3</id>
+            <key>wins</key>
+            <nextStoryPointId>2b983e74-080b-549d-ba9c-b3ce9238a78e</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>2b983e74-080b-549d-ba9c-b3ce9238a78e</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>2b983e74-080b-549d-ba9c-b3ce9238a78e</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="2">
+                    <nextStoryPointId>2b983e74-080b-549d-ba9c-b3ce9238a78e</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>3</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="3">
+                    <nextStoryPointId>2b983e74-080b-549d-ba9c-b3ce9238a78e</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>4</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="4">
+                    <nextStoryPointId>2b983e74-080b-549d-ba9c-b3ce9238a78e</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>5</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="5">
+                    <nextStoryPointId>2b983e74-080b-549d-ba9c-b3ce9238a78e</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>6</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_pierce" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>013dd3bc-d597-5aca-8d2e-b565c16ffe06</id>
+            <title>Pierce: Defeat</title>
+            <narrative>The Cavalry fought its way out of the ambush and onto the high road. The partisans' demolitions still cost the 107th dearly, and Pierce becomes a world the AFFS holds only in daylight.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>2b983e74-080b-549d-ba9c-b3ce9238a78e</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_firgrove" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>2b983e74-080b-549d-ba9c-b3ce9238a78e</id>
+            <title>Firgrove</title>
+            <narrative>*Firgrove, 3 June 2583.*
+
+Varga briefs with the door closed and the radio off.
+
+"At noon General Kincaid reviews the 56th Ariana Lancers on the parade ground outside Dunmore. There is a team in the hills. At twelve-oh-five the whole of the 56th will be looking for them." She hands over a set of coordinates. "Be between the 56th and those hills, {commanderRank}. Hold them for twenty minutes and the team gets out."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-ceremony.jpg</filename>
+            </storySplash>
+            <personalityId>640fff9b-d376-5960-b827-b963427a2b04</personalityId>
+            <nextStoryPointId>cc223d6c-88d3-551b-b55c-15c78a918fc1</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_firgrove" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>cc223d6c-88d3-551b-b55c-15c78a918fc1</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Firgrove, 2583</name>
+                <type>Special Operation</type>
+                <systemId>Firgrove</systemId>
+                <status>ACTIVE</status>
+                <desc>General Amalthia Kincaid, commander of the Taurian front, reviews the 56th Ariana Lancers on Firgrove. A TDF commando team waits in the hills with an experimental particle-beam weapon.</desc>
+            </mission>
+            <scenarioStoryPointId>23cdd7f9-aa5e-5b04-9ffb-d18e8fff12c3</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>f5d32ec8-1629-5140-8756-e7cae929ab4d</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>f2c6a3b7-63e5-57e0-ad7c-e1bb274c65ad</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_firgrove" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>23cdd7f9-aa5e-5b04-9ffb-d18e8fff12c3</id>
+            <missionStoryPointId>cc223d6c-88d3-551b-b55c-15c78a918fc1</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>Twenty Minutes</name>
+                <desc>After the shot on the parade ground, the 56th Ariana Lancers sweep toward the hills. Screen the commando team's escape: destroy or rout the pursuit.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>56th Ariana Lancers</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Star League Defense Force/</category>
+                        <filename>SLDF Khaki.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>SL</factionCode>
+                        <quality>4</quality>
+                        <skill>VETERAN</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>10</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>cc223d6c-88d3-551b-b55c-15c78a918fc1</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_firgrove" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>f2c6a3b7-63e5-57e0-ad7c-e1bb274c65ad</id>
+            <title>Firgrove: Victory</title>
+            <narrative>The pursuit broke against the battalion in the foothills and the commandos reached their DropShip with nine minutes to spare. Kincaid died on the parade ground. Without her the Star League offensive stands still for more than a year.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>a47f481d-9e74-5748-9510-4334d4a1b608</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_firgrove" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>a47f481d-9e74-5748-9510-4334d4a1b608</id>
+            <key>wins</key>
+            <nextStoryPointId>abf97c0a-323d-5ca0-8e9d-f6e559dfba82</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>abf97c0a-323d-5ca0-8e9d-f6e559dfba82</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>abf97c0a-323d-5ca0-8e9d-f6e559dfba82</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="2">
+                    <nextStoryPointId>abf97c0a-323d-5ca0-8e9d-f6e559dfba82</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>3</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="3">
+                    <nextStoryPointId>abf97c0a-323d-5ca0-8e9d-f6e559dfba82</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>4</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="4">
+                    <nextStoryPointId>abf97c0a-323d-5ca0-8e9d-f6e559dfba82</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>5</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="5">
+                    <nextStoryPointId>abf97c0a-323d-5ca0-8e9d-f6e559dfba82</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>6</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="6">
+                    <nextStoryPointId>abf97c0a-323d-5ca0-8e9d-f6e559dfba82</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>7</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_firgrove" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>f5d32ec8-1629-5140-8756-e7cae929ab4d</id>
+            <title>Firgrove: Defeat</title>
+            <narrative>The 56th pushed past the battalion and two of the commandos died in the hills. The shot had already been fired: Kincaid died on the parade ground, and the Star League offensive stands still for more than a year.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>abf97c0a-323d-5ca0-8e9d-f6e559dfba82</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="interlude_2588" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>e02d3da8-37d0-5840-a537-ec2dbbf78eaf</id>
+            <title>The Protector Is Dead</title>
+            <narrative>*Taurus, early 2588.*
+
+Protector Mitchell Calderon died in the first weeks of the year. His daughter Marantha took the oath in the same hall where he had answered the Pollux Proclamation thirteen years before.
+
+"She asked about you, {commanderRank}." Varga turns the order of service over in her hands. "About the battalion. Whether it would stay. I told her the Lancers have nowhere else to be." She puts the paper in her breast pocket. "Forlough is massing four corps. We think the target is New Vandenberg."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-ceremony.jpg</filename>
+            </storySplash>
+            <personalityId>640fff9b-d376-5960-b827-b963427a2b04</personalityId>
+            <nextStoryPointId>8130ae4e-30f9-58a2-8542-b57a0bf3fce1</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_lost_valley" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>abf97c0a-323d-5ca0-8e9d-f6e559dfba82</id>
+            <title>Lost Valley</title>
+            <narrative>*Diefenbaker, February 2585.*
+
+The Protector comes down to the line himself. He is older than his holovids and he walks with a cane he hides behind his back whenever a camera turns his way.
+
+"My Guard, my Velites, the Red Hand. Everything I own is in this valley, {commanderRank}, and now your Lancers too." He looks up at the sky, where the SLDF WarShips are. "III Corps has been bleeding us for four years. Today they bleed. Tomorrow we find out what the Hancock does about it."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-fight.jpg</filename>
+            </storySplash>
+            <personalityId>1e40d1e5-9c26-56df-aa74-d2107bf75e35</personalityId>
+            <nextStoryPointId>245e5ece-b5fa-5e13-af9c-be136f72b12a</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_lost_valley" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>245e5ece-b5fa-5e13-af9c-be136f72b12a</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Lost Valley, Diefenbaker, 2585</name>
+                <type>Planetary Defense</type>
+                <systemId>Diefenbaker</systemId>
+                <status>ACTIVE</status>
+                <desc>Protector Mitchell Calderon sends his house regiments to Diefenbaker: the Taurian Guard, the Concordat Velites and the Calderon Red Hand. SLDF III Corps is waiting in Lost Valley.</desc>
+            </mission>
+            <scenarioStoryPointId>acec1208-75cd-524e-992c-6acf49921fb1</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>2322f2e7-2214-5472-88f4-d528c1ddc1cf</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>2bba4c24-2345-58f5-8c88-ffaa1c75c4a1</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_lost_valley" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>acec1208-75cd-524e-992c-6acf49921fb1</id>
+            <missionStoryPointId>245e5ece-b5fa-5e13-af9c-be136f72b12a</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>Lost Valley</name>
+                <desc>III Corps holds the valley floor. Attack alongside the Taurian Guard and break the SLDF line. Valley terrain, river, forested slopes.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>SLDF III Corps</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Star League Defense Force/</category>
+                        <filename>SLDF Khaki.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>SL</factionCode>
+                        <quality>4</quality>
+                        <skill>VETERAN</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.3</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>30</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>245e5ece-b5fa-5e13-af9c-be136f72b12a</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_lost_valley" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>2bba4c24-2345-58f5-8c88-ffaa1c75c4a1</id>
+            <title>Lost Valley: Victory</title>
+            <narrative>III Corps broke in Lost Valley and lost more regiments in a day than in the whole year before. Then the SLDF WarShip Hancock opened fire from orbit and the Calderon Red Hand died under it, almost to a man. The Concordat calls Lost Valley a victory.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>ac7a09f4-fdd0-58ac-81da-609141543129</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_lost_valley" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>ac7a09f4-fdd0-58ac-81da-609141543129</id>
+            <key>wins</key>
+            <nextStoryPointId>e02d3da8-37d0-5840-a537-ec2dbbf78eaf</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>e02d3da8-37d0-5840-a537-ec2dbbf78eaf</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>e02d3da8-37d0-5840-a537-ec2dbbf78eaf</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="2">
+                    <nextStoryPointId>e02d3da8-37d0-5840-a537-ec2dbbf78eaf</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>3</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="3">
+                    <nextStoryPointId>e02d3da8-37d0-5840-a537-ec2dbbf78eaf</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>4</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="4">
+                    <nextStoryPointId>e02d3da8-37d0-5840-a537-ec2dbbf78eaf</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>5</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="5">
+                    <nextStoryPointId>e02d3da8-37d0-5840-a537-ec2dbbf78eaf</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>6</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="6">
+                    <nextStoryPointId>e02d3da8-37d0-5840-a537-ec2dbbf78eaf</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>7</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="7">
+                    <nextStoryPointId>e02d3da8-37d0-5840-a537-ec2dbbf78eaf</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>8</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_lost_valley" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>2322f2e7-2214-5472-88f4-d528c1ddc1cf</id>
+            <title>Lost Valley: Defeat</title>
+            <narrative>The Lancers' attack stalled on the river and III Corps held its line on the battalion's front. Elsewhere the Guard and the Velites broke through, and the SLDF WarShip Hancock destroyed the Calderon Red Hand from orbit before the day was out.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>e02d3da8-37d0-5840-a537-ec2dbbf78eaf</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="interlude_2590" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>5d84d16e-d8ff-5347-a80b-1312f787c324</id>
+            <title>Into the Nebula</title>
+            <narrative>*2590 to 2595.*
+
+General Lord Damien Onaga took over the Taurian front after Forlough and moved slowly, one world at a time. Desolate Plains, Brockway and Midale fell in 2590 with hardly a shot fired, and in the spring of 2591 the Star Guard Corps led the SLDF into Flannagan's Nebula.
+
+Four years of fighting in the asteroids followed, with laser batteries that infantry had to clear in vacuum and mass drivers throwing rock at SLDF forward stations.
+
+"We are what is left of the outer worlds," Takata says, the night the battalion lands on Samantha. "I would rather be the last line than the first again."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-liftoff.jpg</filename>
+            </storySplash>
+            <personalityId>8c6c3360-3e13-5483-bd64-758b1afe005d</personalityId>
+            <nextStoryPointId>bb7f53fe-b93f-527b-b3dd-3284b73f435a</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_new_vandenberg" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>8130ae4e-30f9-58a2-8542-b57a0bf3fce1</id>
+            <title>New Vandenberg</title>
+            <narrative>*Harmony, New Vandenberg, March 2588.*
+
+Colonel Bar'Dyness keeps her gas mask hanging from her neck and pulls it up every time the wind turns.
+
+"Forty days of bombardment and then nerve gas on the third of March. Forlough is clearing a field." She hands the battalion its orders without looking at them. "High Command has authorised a response. A nuclear one. Until it comes, the 122nd holds the south road and you hold the 122nd's flank. Masks on below the ridge line, {commanderRank}. I mean it."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <personalityId>d57d8376-fce0-5b01-9d77-a0bb275181e6</personalityId>
+            <nextStoryPointId>7666a5af-4a10-5f5c-b06a-0ba902a8b76f</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_new_vandenberg" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>7666a5af-4a10-5f5c-b06a-0ba902a8b76f</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>New Vandenberg, 2588</name>
+                <type>Planetary Defense</type>
+                <systemId>New Vandenburg</systemId>
+                <status>ACTIVE</status>
+                <desc>General Amos Forlough leads I, II, IV and XI Corps against New Vandenberg. The Taurian Guard Corps and the Concordat Chasseurs defend Harmony under Colonel Alana Bar'Dyness.</desc>
+            </mission>
+            <scenarioStoryPointId>7ab2b281-797d-51cf-b3ec-4ac296df5f9a</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>12b3d599-e23e-5949-8efe-f675eda2fac6</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>96ca3598-b78e-53e5-a0fe-69e798e8052e</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_new_vandenberg" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>7ab2b281-797d-51cf-b3ec-4ac296df5f9a</id>
+            <missionStoryPointId>7666a5af-4a10-5f5c-b06a-0ba902a8b76f</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The South Road</name>
+                <desc>SLDF assault forces advance through contaminated ground toward the south road out of Harmony. Hold the 122nd Concordat Chasseurs' flank. Ruined suburbs, poisoned air.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>SLDF XI Corps</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Star League Defense Force/</category>
+                        <filename>SLDF Khaki.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>SL</factionCode>
+                        <quality>4</quality>
+                        <skill>VETERAN</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.3</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>30</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>7666a5af-4a10-5f5c-b06a-0ba902a8b76f</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_new_vandenberg" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>96ca3598-b78e-53e5-a0fe-69e798e8052e</id>
+            <title>New Vandenberg: Victory</title>
+            <narrative>The flank held until the TDF's nuclear strikes came down on the SLDF staging areas. Harmony burns for weeks. In August the last companies of the 122nd Chasseurs surrender at the south pole, and Amos Forlough is relieved of command for what his corps did on New Vandenberg.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>f1365d7b-c032-5896-912c-1a58a6e61b3e</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_new_vandenberg" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>f1365d7b-c032-5896-912c-1a58a6e61b3e</id>
+            <key>wins</key>
+            <nextStoryPointId>5d84d16e-d8ff-5347-a80b-1312f787c324</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>5d84d16e-d8ff-5347-a80b-1312f787c324</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>5d84d16e-d8ff-5347-a80b-1312f787c324</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="2">
+                    <nextStoryPointId>5d84d16e-d8ff-5347-a80b-1312f787c324</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>3</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="3">
+                    <nextStoryPointId>5d84d16e-d8ff-5347-a80b-1312f787c324</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>4</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="4">
+                    <nextStoryPointId>5d84d16e-d8ff-5347-a80b-1312f787c324</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>5</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="5">
+                    <nextStoryPointId>5d84d16e-d8ff-5347-a80b-1312f787c324</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>6</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="6">
+                    <nextStoryPointId>5d84d16e-d8ff-5347-a80b-1312f787c324</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>7</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="7">
+                    <nextStoryPointId>5d84d16e-d8ff-5347-a80b-1312f787c324</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>8</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="8">
+                    <nextStoryPointId>5d84d16e-d8ff-5347-a80b-1312f787c324</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>9</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_new_vandenberg" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>12b3d599-e23e-5949-8efe-f675eda2fac6</id>
+            <title>New Vandenberg: Defeat</title>
+            <narrative>The flank gave way and the 122nd Chasseurs were pushed off the south road toward the pole. The TDF answers the gas with nuclear strikes, New Vandenberg dies by the tens of millions, and in August the last companies of the 122nd surrender. Amos Forlough is relieved of command.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>5d84d16e-d8ff-5347-a80b-1312f787c324</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_hyades" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>bb7f53fe-b93f-527b-b3dd-3284b73f435a</id>
+            <title>The Hyades</title>
+            <narrative>*Samantha, Hyades Cluster, 2595.*
+
+Protector Marantha Calderon speaks to the battalion over an open channel, because there is no time to fly to every regiment in the Hyades.
+
+"The Star Guard is through the nebula. Taurus is two jumps behind you. My father kept them out of this cluster for seventeen years and I have kept them out for seven, and today it is your turn, Lancers." There is a pause in the recording where somebody hands her a note. "Hold Samantha. Whatever you hear from anywhere else, hold Samantha."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-guardduty.png</filename>
+            </storySplash>
+            <personalityId>4b38d666-5e9d-5b22-a4d6-099d41f3b99e</personalityId>
+            <nextStoryPointId>0ad86efc-d10a-56f8-b358-7dc8777f4a6b</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_hyades" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>0ad86efc-d10a-56f8-b358-7dc8777f4a6b</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Samantha, Hyades Cluster, 2595</name>
+                <type>Planetary Defense</type>
+                <systemId>Samantha</systemId>
+                <status>ACTIVE</status>
+                <desc>Wave Nine. The Star Guard Corps and VI Corps break into Flannagan's Nebula and reach the Hyades Cluster, the heart of the Concordat.</desc>
+            </mission>
+            <scenarioStoryPointId>808c1a98-dc93-5b74-810e-751813733494</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>a626d6a5-085c-59a0-8757-a726e6007030</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>32a11d80-033b-5056-9e41-5ff4f032d0fd</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_hyades" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>808c1a98-dc93-5b74-810e-751813733494</id>
+            <missionStoryPointId>0ad86efc-d10a-56f8-b358-7dc8777f4a6b</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>Last Line in the Hyades</name>
+                <desc>The Star Guard Corps lands on Samantha to break the last defensive line before Taurus. Destroy or rout the assault force.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Star Guard Corps</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Star League Defense Force/</category>
+                        <filename>SLDF Khaki.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>TAURIAN_FRONT</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>SL</factionCode>
+                        <quality>4</quality>
+                        <skill>ELITE</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.3</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>20</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>0ad86efc-d10a-56f8-b358-7dc8777f4a6b</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_hyades" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>32a11d80-033b-5056-9e41-5ff4f032d0fd</id>
+            <title>The Hyades: Victory</title>
+            <narrative>The Star Guard lost its first assault wave on Samantha and General Onaga pulled the corps back into the nebula to regroup.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>7e1425de-d755-5af5-9d4b-8ab02a7becbb</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_hyades" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>7e1425de-d755-5af5-9d4b-8ab02a7becbb</id>
+            <key>wins</key>
+            <nextStoryPointId>494b4a8d-9734-5a53-8c32-2fa553e68de7</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>494b4a8d-9734-5a53-8c32-2fa553e68de7</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>494b4a8d-9734-5a53-8c32-2fa553e68de7</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="2">
+                    <nextStoryPointId>494b4a8d-9734-5a53-8c32-2fa553e68de7</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>3</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="3">
+                    <nextStoryPointId>494b4a8d-9734-5a53-8c32-2fa553e68de7</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>4</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="4">
+                    <nextStoryPointId>494b4a8d-9734-5a53-8c32-2fa553e68de7</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>5</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="5">
+                    <nextStoryPointId>494b4a8d-9734-5a53-8c32-2fa553e68de7</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>6</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="6">
+                    <nextStoryPointId>494b4a8d-9734-5a53-8c32-2fa553e68de7</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>7</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="7">
+                    <nextStoryPointId>494b4a8d-9734-5a53-8c32-2fa553e68de7</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>8</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="8">
+                    <nextStoryPointId>494b4a8d-9734-5a53-8c32-2fa553e68de7</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>9</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="9">
+                    <nextStoryPointId>494b4a8d-9734-5a53-8c32-2fa553e68de7</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>10</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_hyades" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>a626d6a5-085c-59a0-8757-a726e6007030</id>
+            <title>The Hyades: Defeat</title>
+            <narrative>The Star Guard broke the Lancers' line on Samantha. By the end of 2595 the SLDF stands in the Hyades on four worlds and the way to Taurus is open.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>494b4a8d-9734-5a53-8c32-2fa553e68de7</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="check_final_score" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>494b4a8d-9734-5a53-8c32-2fa553e68de7</id>
+            <key>wins</key>
+            <nextStoryPointId>c29a6720-6d3c-5a60-8924-9be439c34851</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="6">
+                    <nextStoryPointId>ee65ff64-fc9d-559d-96d0-9c912f5b2f80</nextStoryPointId>
+                </storyOutcome>
+                <storyOutcome result="7">
+                    <nextStoryPointId>ee65ff64-fc9d-559d-96d0-9c912f5b2f80</nextStoryPointId>
+                </storyOutcome>
+                <storyOutcome result="8">
+                    <nextStoryPointId>ee65ff64-fc9d-559d-96d0-9c912f5b2f80</nextStoryPointId>
+                </storyOutcome>
+                <storyOutcome result="9">
+                    <nextStoryPointId>ee65ff64-fc9d-559d-96d0-9c912f5b2f80</nextStoryPointId>
+                </storyOutcome>
+                <storyOutcome result="10">
+                    <nextStoryPointId>ee65ff64-fc9d-559d-96d0-9c912f5b2f80</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_end_canon" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>c29a6720-6d3c-5a60-8924-9be439c34851</id>
+            <title>22 September 2596</title>
+            <narrative>*Taurus, 22 September 2596.*
+
+The broadcast goes out on every frequency in the Hyades at once. The battalion hears it in a hangar on Samantha, standing beside 'Mechs held together with two years of salvage.
+
+"This is the Protector. All units of the Taurian Defense Force and all irregular forces will lay down their arms. I will not watch the Hyades burn the way New Vandenberg burned."
+
+Marantha Calderon took her own life the next morning.
+
+The Concordat becomes a Territorial State of the Star League. It keeps a seat on the Council without a vote, pays its taxes to Terra, sends its sons to the SLDF and builds no more WarShips. The naval yards were scuttled before the first SLDF officer arrived to inspect them.
+
+The 1st Taurian Lancers hand in their colours on Samantha. {commander} keeps the battalion's casualty book. It goes back to 2578, to a pass in the Goldenridge Mountains.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <personalityId>4b38d666-5e9d-5b22-a4d6-099d41f3b99e</personalityId>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.EndArcStoryTrigger">
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_end_alt" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>ee65ff64-fc9d-559d-96d0-9c912f5b2f80</id>
+            <title>The Hyades Hold</title>
+            <narrative>*Taurus, September 2596.*
+
+General Onaga's last offensive died in Flannagan's Nebula. The Star Guard Corps sat on Samantha's outer moon for five months, and on Terra the Council started asking what eighteen years and three generals had bought.
+
+The broadcast Marantha Calderon gives on 22 September is a different one from the one her staff had drafted for her.
+
+"First Lord Cameron has agreed to an armistice. The Pleiades and the outer worlds go to the Star League. The Hyades stay Taurian. We have lost half of what my father ruled. We are still the Concordat."
+
+The Concordat survives as a rump of the Hyades Cluster behind Flannagan's Nebula, independent and armed.
+
+On Samantha, {commander} reads the battalion's casualty book from the first page, Ridgebrook, 2578, to the last. The 1st Taurian Lancers keep their colours.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-ceremony.jpg</filename>
+            </storySplash>
+            <personalityId>4b38d666-5e9d-5b22-a4d6-099d41f3b99e</personalityId>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.EndArcStoryTrigger">
+            </storyTrigger>
+        </storyPoint>
+    </storyPoints>
+    <personalities>
+        <personality name="ines_varga">
+            <id>640fff9b-d376-5960-b827-b963427a2b04</id>
+            <title>Comptroller Ines Varga, TDF High Command</title>
+            <portrait>
+                <category>Female/Admin/Command/</category>
+                <filename>Adm_Com_F_3.png</filename>
+            </portrait>
+        </personality>
+        <personality name="tashiaki_takata">
+            <id>8c6c3360-3e13-5483-bd64-758b1afe005d</id>
+            <title>Brigadier Tashiaki Takata, Los Toros</title>
+            <portrait>
+                <category>Male/MekWarrior/</category>
+                <filename>MW_M_109.png</filename>
+            </portrait>
+        </personality>
+        <personality name="mitchell_calderon">
+            <id>1e40d1e5-9c26-56df-aa74-d2107bf75e35</id>
+            <title>Protector Mitchell Calderon</title>
+            <portrait>
+                <category>Male/Admin/Command/</category>
+                <filename>Adm_Com_M_2.png</filename>
+            </portrait>
+        </personality>
+        <personality name="marantha_calderon">
+            <id>4b38d666-5e9d-5b22-a4d6-099d41f3b99e</id>
+            <title>Protector Marantha Calderon</title>
+            <portrait>
+                <category>Female/Admin/Command/</category>
+                <filename>Adm_Com_F_1.png</filename>
+            </portrait>
+        </personality>
+        <personality name="alana_bardyness">
+            <id>d57d8376-fce0-5b01-9d77-a0bb275181e6</id>
+            <title>Colonel Alana Bar'Dyness, Taurian Guard Corps</title>
+            <portrait>
+                <category>Female/MekWarrior/</category>
+                <filename>MW_F_27.png</filename>
+            </portrait>
+        </personality>
+    </personalities>
+</storyArc>

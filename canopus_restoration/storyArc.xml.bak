@@ -1,0 +1,1539 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<storyArc version="0.51.0">
+    <title>The Unlisted Company</title>
+    <details>Late Succession Wars; Magistracy of Canopus; Restoration War</details>
+    <description># The Unlisted Company
+
+In 3022 Santiago Espinosa seized Coromodir on the day of his niece's coronation and made himself Director of the Aurigan Reach.
+Three years later Lady Kamea Arano comes back to take her throne, and the Magistracy of Canopus pays for her war in secret.
+
+You command Third Company of the 2nd Canopian Light Horse, sent into the Reach with its crests painted over to fight beside the Arano Restoration
+and Markham's Marauders, from the prison on Weldry to the palace of Coromodir. It is a chain of ten battles, each its own mission.
+
+## Endings
+
+Win six or more of the ten battles and Kamea Arano takes back her throne. Win five or fewer and the Directorate holds the Reach.
+
+## Details
+
+Starts with a Canopian 'Mech company in 3025. Opposing forces are generated at the start of each battle and scaled to the units you deploy.</description>
+    <startingPointId>57a03481-11df-53fe-907d-a74b6cab152d</startingPointId>
+    <customStringVariables>
+        <customStringVariable>
+            <key>wins</key>
+            <value>0</value>
+        </customStringVariable>
+    </customStringVariables>
+    <storyPoints>
+        <storyPoint name="narr_intro" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>57a03481-11df-53fe-907d-a74b6cab152d</id>
+            <title>The Unlisted Company</title>
+            <narrative>*Canopus IV, December 3024.*
+
+Three years after the coup on Coromodir, Lady Kamea Arano is raising an army, and the Magistracy pays for it. The orders for Third Company come from the Ministry of Intelligence, and brigade headquarters gets a copy a week later. The techs paint over the Light Horse crests, and the company leaves Canopus IV listed as being on manoeuvres.
+
+This arc is a chain of ten battles from the Restoration War in the Aurigan Reach. A battle counts as won with any kind of victory, a pyrrhic one included; a draw or a defeat counts as lost. If the company wins six or more, the Restoration takes Coromodir. With five or fewer, the Directorate holds.
+
+The campaign calendar runs at its own pace; each briefing gives the historical date. Opposing forces are generated when a battle starts and scale to the units you deploy. Leave the contract market alone while the arc runs.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-liftoff.jpg</filename>
+            </storySplash>
+            <personalityId>d0b0769c-3a65-5c68-929f-0bb4d8b4e352</personalityId>
+            <nextStoryPointId>6100b4cb-21f5-57b7-9019-10bbcc556d67</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_weldry" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>6100b4cb-21f5-57b7-9019-10bbcc556d67</id>
+            <title>Weldry</title>
+            <narrative>*Weldry, January 3025.*
+
+Force Major Daro holds the briefing in the hold of the DropShip, among crates stencilled as agricultural machinery.
+
+"The Marauders go into the Icebox at dawn. Kamea's people are in there, the ones Espinosa kept alive in 'twenty-two. The garrison sits forty kilometres down the glacier road, and it comes the moment the alarm goes. You stop it on the road, {commanderRank}." She raps her knuckles on the nearest crate. "Anyone who bails out on Weldry keeps his mouth shut until the Marauders pick him up. On this planet you have no accent."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-convoy.jpg</filename>
+            </storySplash>
+            <personalityId>d0b0769c-3a65-5c68-929f-0bb4d8b4e352</personalityId>
+            <nextStoryPointId>f7649135-36b1-5da8-acb4-15097e3d0d57</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_weldry" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>f7649135-36b1-5da8-acb4-15097e3d0d57</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Weldry, 3025</name>
+                <type>Covert Operation</type>
+                <systemId>Weldry</systemId>
+                <status>ACTIVE</status>
+                <desc>The Arano Restoration opens its war on Weldry. Markham's Marauders break into the Directorate prison called the Icebox, and Third Company has to stop the garrison's relief column on the glacier road.</desc>
+            </mission>
+            <scenarioStoryPointId>cedb7442-2987-5aab-abda-4a11d9f548bb</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>87d29eb9-f63c-5777-8a05-a0fb869e4d1a</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>b5c689a1-a8f6-5802-9e43-83c97ecff38f</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_weldry" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>cedb7442-2987-5aab-abda-4a11d9f548bb</id>
+            <missionStoryPointId>f7649135-36b1-5da8-acb4-15097e3d0d57</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The Glacier Road</name>
+                <desc>The Directorate garrison moves up the glacier road to relieve the Icebox. Stop the column: destroy it or force it to withdraw. Ice fields, cold, poor footing.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Directorate Weldry Garrison</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Aurigan Coalition/</category>
+                        <filename>The Directorate.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>AURIGAN_REACH</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>ARD</factionCode>
+                        <quality>2</quality>
+                        <skill>REGULAR</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>30</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>f7649135-36b1-5da8-acb4-15097e3d0d57</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_weldry" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>b5c689a1-a8f6-5802-9e43-83c97ecff38f</id>
+            <title>Weldry: Victory</title>
+            <narrative>The relief column turned back on the glacier with its lead lance burning, and the Marauders emptied the Icebox before the garrison could regroup. Among the prisoners are officers of the old Arano household guard. By spring most of them sit in cockpits again.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>6fec7fed-7ad6-5fcf-88be-df973c3d1944</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_weldry" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>6fec7fed-7ad6-5fcf-88be-df973c3d1944</id>
+            <key>wins</key>
+            <nextStoryPointId>77cbd28d-96ca-5612-af2d-f83735a0cd60</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>77cbd28d-96ca-5612-af2d-f83735a0cd60</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_weldry" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>87d29eb9-f63c-5777-8a05-a0fb869e4d1a</id>
+            <title>Weldry: Defeat</title>
+            <narrative>The column forced the road and reached the Icebox while the Marauders were still inside. They got out with half the prisoners they had come for, and the Directorate shot the rest in the prison yard the same week.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>77cbd28d-96ca-5612-af2d-f83735a0cd60</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_smithon_depot" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>77cbd28d-96ca-5612-af2d-f83735a0cd60</id>
+            <title>Smithon</title>
+            <narrative>*Smithon, February 3025.*
+
+Lady Kamea Arano is younger than her portraits. She wears a Restoration flight suit with the collar turned up against the wind.
+
+"The depot at Port Arnaud still has my father's seal on the gates. I want it back, and the landing field beside it." She looks up at the company's 'Mechs, grey from head to foot. "Daro tells me your company does not exist, {commanderRank}. Then you won't mind if the Restoration takes the credit."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-guard.jpg</filename>
+            </storySplash>
+            <personalityId>e1c2c772-ad70-5cc0-82c8-b3f9759eb825</personalityId>
+            <nextStoryPointId>135c10d5-38e1-594b-af16-7c792d96a9ee</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_smithon_depot" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>135c10d5-38e1-594b-af16-7c792d96a9ee</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Smithon, 3025</name>
+                <type>Covert Operation</type>
+                <systemId>Smithon</systemId>
+                <status>ACTIVE</status>
+                <desc>The Restoration needs a base. Smithon has a spaceport, an old Arano depot and a garrison that answers to Coromodir only on paper.</desc>
+            </mission>
+            <scenarioStoryPointId>060cff2d-6604-50ef-bdb7-840d798e50b3</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>42acaec1-97fc-53e9-8a2d-ae7eba61178b</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>6d09f504-8ab1-5149-a52a-53d6dca92c0b</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_smithon_depot" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>060cff2d-6604-50ef-bdb7-840d798e50b3</id>
+            <missionStoryPointId>135c10d5-38e1-594b-af16-7c792d96a9ee</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>Port Arnaud Depot</name>
+                <desc>Take the depot and the landing field from the Directorate garrison. Destroy the defenders or drive them off. Hangars, warehouses, open runways.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Directorate Smithon Garrison</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Aurigan Coalition/</category>
+                        <filename>The Directorate.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>AURIGAN_REACH</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>ARD</factionCode>
+                        <quality>2</quality>
+                        <skill>REGULAR</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>30</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>135c10d5-38e1-594b-af16-7c792d96a9ee</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_smithon_depot" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>6d09f504-8ab1-5149-a52a-53d6dca92c0b</id>
+            <title>Smithon: Victory</title>
+            <narrative>The garrison fled into the hills and left the depot standing. Two days later the Restoration flag went up over Port Arnaud, and Kamea Arano made her first broadcast from the control tower.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>3903d452-e46a-5338-b375-0bf595ef0ddc</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_smithon_depot" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>3903d452-e46a-5338-b375-0bf595ef0ddc</id>
+            <key>wins</key>
+            <nextStoryPointId>9623c9d7-d591-5720-8659-2663499f007d</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>9623c9d7-d591-5720-8659-2663499f007d</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>9623c9d7-d591-5720-8659-2663499f007d</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_smithon_depot" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>42acaec1-97fc-53e9-8a2d-ae7eba61178b</id>
+            <title>Smithon: Defeat</title>
+            <narrative>The garrison held the depot, and the Restoration took the field a day later on its own, with Marauder 'Mechs burning on the runway. The broadcast goes out from Smithon all the same, from a tent at the edge of the field.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>9623c9d7-d591-5720-8659-2663499f007d</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_smithon_road" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>9623c9d7-d591-5720-8659-2663499f007d</id>
+            <title>Smithon Counterattack</title>
+            <narrative>*Smithon, March 3025.*
+
+Darius Oliveira of the Marauders reads the numbers from a notebook and does not look up while he does it.
+
+"Two Unions down at the old mining camp last night. A battalion, maybe less, they came in dark. The Directorate wants the depot back before the rest of the Reach hears that Kamea has one." He shuts the notebook. "My people hold the field. You hold the camp road, {commanderRank}. If they get past you, we lose both."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-fight.jpg</filename>
+            </storySplash>
+            <personalityId>2e47a804-4873-5229-bd6d-0d516b197e36</personalityId>
+            <nextStoryPointId>f342fea9-38a4-5f2d-8cd0-297698773d0e</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_smithon_road" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>f342fea9-38a4-5f2d-8cd0-297698773d0e</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Smithon, 3025</name>
+                <type>Covert Operation</type>
+                <systemId>Smithon</systemId>
+                <status>ACTIVE</status>
+                <desc>Coromodir answers the broadcast. A Directorate task force lands on Smithon to retake the depot at Port Arnaud.</desc>
+            </mission>
+            <scenarioStoryPointId>a568704e-10b5-54c2-a10f-c32877ffa024</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>a01eb125-f9c3-5430-bdb5-4c1caabba92f</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>2fd1177c-0e7e-5b21-b42f-c622f15020e9</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_smithon_road" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>a568704e-10b5-54c2-a10f-c32877ffa024</id>
+            <missionStoryPointId>f342fea9-38a4-5f2d-8cd0-297698773d0e</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The Mining Camp Road</name>
+                <desc>The Directorate task force advances from its landing zone toward Port Arnaud. Hold the road and destroy or rout the attackers. Hills, quarries, a single paved road.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Directorate Task Force</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Aurigan Coalition/</category>
+                        <filename>The Directorate.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>AURIGAN_REACH</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>ARD</factionCode>
+                        <quality>3</quality>
+                        <skill>REGULAR</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>30</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>f342fea9-38a4-5f2d-8cd0-297698773d0e</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_smithon_road" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>2fd1177c-0e7e-5b21-b42f-c622f15020e9</id>
+            <title>Smithon Counterattack: Victory</title>
+            <narrative>The task force lost its 'Mechs on the camp road and its DropShips lifted off half empty. Smithon stays with the Restoration, and volunteers from the neighbouring worlds start coming in on every freighter.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>a642d30a-3f14-5cdb-88ae-1e662d2ab384</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_smithon_road" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>a642d30a-3f14-5cdb-88ae-1e662d2ab384</id>
+            <key>wins</key>
+            <nextStoryPointId>8381dc64-7d01-55d0-83b9-8c9f45118c94</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>8381dc64-7d01-55d0-83b9-8c9f45118c94</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>8381dc64-7d01-55d0-83b9-8c9f45118c94</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="2">
+                    <nextStoryPointId>8381dc64-7d01-55d0-83b9-8c9f45118c94</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>3</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_smithon_road" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>a01eb125-f9c3-5430-bdb5-4c1caabba92f</id>
+            <title>Smithon Counterattack: Defeat</title>
+            <narrative>The Directorate broke through on the camp road and the Marauders fought for the field one hangar at a time. They held it in the end, and Oliveira keeps the price in his notebook.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>8381dc64-7d01-55d0-83b9-8c9f45118c94</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_itrom" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>8381dc64-7d01-55d0-83b9-8c9f45118c94</id>
+            <title>Itrom</title>
+            <narrative>*Itrom, 7 April 3025.*
+
+Daro has a dosimeter clipped to her collar and checks it twice while she talks.
+
+"The north of this planet is still hot from the old wars. The Directorate put its supply base there because they think nobody follows them in." She taps the counter. "Twelve hours in the zone, {commanderRank}, then your techs flush the cockpits. Take the base apart and get out before these start singing."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-demolition.jpg</filename>
+            </storySplash>
+            <personalityId>d0b0769c-3a65-5c68-929f-0bb4d8b4e352</personalityId>
+            <nextStoryPointId>0b04769e-6d6e-53cf-918d-ee0d94b6a759</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_itrom" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>0b04769e-6d6e-53cf-918d-ee0d94b6a759</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Itrom, 3025</name>
+                <type>Covert Operation</type>
+                <systemId>Itrom</systemId>
+                <status>ACTIVE</status>
+                <desc>7 April 3025. Directorate forces have dug in on the irradiated northern continent of Itrom, where a supply base stocks the spinward front.</desc>
+            </mission>
+            <scenarioStoryPointId>520134e7-ffc9-5bbd-90c4-ef673d0b845a</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>9f4d568e-4be8-5411-9740-9e25329cce52</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>22f50d62-39f2-5c49-8588-b9a9e2b9a6cd</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_itrom" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>520134e7-ffc9-5bbd-90c4-ef673d0b845a</id>
+            <missionStoryPointId>0b04769e-6d6e-53cf-918d-ee0d94b6a759</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The Hot Zone</name>
+                <desc>Destroy the Directorate forces guarding the supply base on the irradiated northern continent. Wasteland, ruins, radiation.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Directorate Itrom Command</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Aurigan Coalition/</category>
+                        <filename>The Directorate.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>AURIGAN_REACH</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>ARD</factionCode>
+                        <quality>3</quality>
+                        <skill>VETERAN</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>20</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>0b04769e-6d6e-53cf-918d-ee0d94b6a759</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_itrom" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>22f50d62-39f2-5c49-8588-b9a9e2b9a6cd</id>
+            <title>Itrom: Victory</title>
+            <narrative>The base burned in the zone, and with it the Directorate's forward stores for the whole spinward front. The company spent a week in decontamination, and the Canopian doctors went over every pilot twice.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>8f15383c-f145-5f5b-a9d0-b4a25776a887</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_itrom" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>8f15383c-f145-5f5b-a9d0-b4a25776a887</id>
+            <key>wins</key>
+            <nextStoryPointId>3b071bf3-2135-5028-9f52-d6f3b914a40e</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>3b071bf3-2135-5028-9f52-d6f3b914a40e</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>3b071bf3-2135-5028-9f52-d6f3b914a40e</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="2">
+                    <nextStoryPointId>3b071bf3-2135-5028-9f52-d6f3b914a40e</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>3</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="3">
+                    <nextStoryPointId>3b071bf3-2135-5028-9f52-d6f3b914a40e</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>4</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_itrom" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>9f4d568e-4be8-5411-9740-9e25329cce52</id>
+            <title>Itrom: Defeat</title>
+            <narrative>The defenders held the ruins and the company pulled out with its counters in the red. The Marauders took the base a fortnight later, after the Directorate had shipped most of the stores out.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>3b071bf3-2135-5028-9f52-d6f3b914a40e</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_artru" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>3b071bf3-2135-5028-9f52-d6f3b914a40e</id>
+            <title>Artru</title>
+            <narrative>*Artru, May 3025.*
+
+Daro gives this briefing alone, with the hatch closed.
+
+"Ensign Paolo Brandt. A courier. My courier. They took him off a freighter at Artru with a case he should have put out of the airlock." She keeps her eyes on the map. "He ships out for Coromodir in three days. If Espinosa puts him on a holovid, the Magestrix will have to say she has never heard of any of you, {commanderRank}. And she will say it."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-guardduty.png</filename>
+            </storySplash>
+            <personalityId>d0b0769c-3a65-5c68-929f-0bb4d8b4e352</personalityId>
+            <nextStoryPointId>b3999cc9-3995-5de0-8f97-05f66608fbb2</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_artru" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>b3999cc9-3995-5de0-8f97-05f66608fbb2</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Artru, 3025</name>
+                <type>Raid</type>
+                <systemId>Artru</systemId>
+                <status>ACTIVE</status>
+                <desc>Directorate intelligence has captured a courier of the Magistracy on Artru. If he reaches Coromodir, Santiago Espinosa can show the Inner Sphere who pays for the Restoration.</desc>
+            </mission>
+            <scenarioStoryPointId>5e3e88cc-5b78-5a8d-bfb3-76b81ccef1e6</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>66f9a480-a4c2-5750-a2fa-afc900935509</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>1ca77a06-cfb7-501f-b4e6-e2fdfde229a0</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_artru" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>5e3e88cc-5b78-5a8d-bfb3-76b81ccef1e6</id>
+            <missionStoryPointId>b3999cc9-3995-5de0-8f97-05f66608fbb2</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The Courier</name>
+                <desc>Raid the Directorate intelligence post on Artru and destroy its guard force before the prisoner is moved. Hills, a fortified compound, a road to the spaceport.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Directorate Intelligence Guard</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Aurigan Coalition/</category>
+                        <filename>The Directorate.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>AURIGAN_REACH</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>ARD</factionCode>
+                        <quality>3</quality>
+                        <skill>VETERAN</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>30</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>b3999cc9-3995-5de0-8f97-05f66608fbb2</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_artru" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>1ca77a06-cfb7-501f-b4e6-e2fdfde229a0</id>
+            <title>Artru: Victory</title>
+            <narrative>The guard force broke and Brandt came out of the compound with a broken hand and the case still sealed. Daro burned the papers in the DropShip galley that night, one sheet after the other.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>b2e74a61-cffe-51d1-a361-1ad0bebc5411</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_artru" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>b2e74a61-cffe-51d1-a361-1ad0bebc5411</id>
+            <key>wins</key>
+            <nextStoryPointId>f2784789-85e4-556f-9769-e909536f4cba</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>f2784789-85e4-556f-9769-e909536f4cba</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>f2784789-85e4-556f-9769-e909536f4cba</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="2">
+                    <nextStoryPointId>f2784789-85e4-556f-9769-e909536f4cba</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>3</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="3">
+                    <nextStoryPointId>f2784789-85e4-556f-9769-e909536f4cba</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>4</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="4">
+                    <nextStoryPointId>f2784789-85e4-556f-9769-e909536f4cba</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>5</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_artru" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>66f9a480-a4c2-5750-a2fa-afc900935509</id>
+            <title>Artru: Defeat</title>
+            <narrative>The guards held the compound long enough to load Brandt onto a shuttle. Three weeks later he appears on a holovid from Coromodir. Canopus calls him a deserter and a liar, and the Magistracy closes its trade office in the Reach the same day.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>f2784789-85e4-556f-9769-e909536f4cba</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_panzyr" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>f2784789-85e4-556f-9769-e909536f4cba</id>
+            <title>Panzyr</title>
+            <narrative>*Panzyr, June 3025.*
+
+The smoke shows from the landing zone, a brown band along the southern horizon.
+
+Kamea Arano speaks to the company over an open channel from her cockpit.
+
+"They're burning the grain belt. Panzyr feeds four worlds of the Reach, and Santiago would rather starve them than hand them to me." The channel hisses for a moment. "The Fusiliers have the main body. You go after the burn teams, {commanderRank}. Every field you save, somebody eats from this winter."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-demolition.jpg</filename>
+            </storySplash>
+            <personalityId>e1c2c772-ad70-5cc0-82c8-b3f9759eb825</personalityId>
+            <nextStoryPointId>8c10802b-7134-5ef6-9983-036990d29e5b</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_panzyr" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>8c10802b-7134-5ef6-9983-036990d29e5b</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Panzyr, 3025</name>
+                <type>Covert Operation</type>
+                <systemId>Panzyr</systemId>
+                <status>ACTIVE</status>
+                <desc>The Directorate is withdrawing from Panzyr, and its rearguard has orders to burn the harvest behind it. The Second Decimis Fusiliers and the Marauders press the main body.</desc>
+            </mission>
+            <scenarioStoryPointId>155ce8fe-502b-51a5-b712-7426c6e07f9a</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>15b23fb6-bf25-56fe-82ed-7d5d2248d3e0</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>83a2b2af-9e42-5c6d-86ea-a89598e0fb98</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_panzyr" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>155ce8fe-502b-51a5-b712-7426c6e07f9a</id>
+            <missionStoryPointId>8c10802b-7134-5ef6-9983-036990d29e5b</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The Grain Belt</name>
+                <desc>Directorate rearguard units fire the harvest as they withdraw. Destroy or rout the rearguard before it reaches the remaining fields. Farmland, fire, smoke.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Directorate Rearguard</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Aurigan Coalition/</category>
+                        <filename>The Directorate.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>AURIGAN_REACH</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>ARD</factionCode>
+                        <quality>2</quality>
+                        <skill>REGULAR</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>40</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>8c10802b-7134-5ef6-9983-036990d29e5b</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_panzyr" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>83a2b2af-9e42-5c6d-86ea-a89598e0fb98</id>
+            <title>Panzyr: Victory</title>
+            <narrative>The company caught the rearguard in the eastern fields, and the fires stopped at the river. Panzyr still goes hungry that winter, but the eastern half of the grain belt comes in.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>35d9f00f-774e-5f8e-853b-03bab57626a9</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_panzyr" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>35d9f00f-774e-5f8e-853b-03bab57626a9</id>
+            <key>wins</key>
+            <nextStoryPointId>87023d5c-c623-53ab-a2a2-bb0e7f602800</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>87023d5c-c623-53ab-a2a2-bb0e7f602800</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>87023d5c-c623-53ab-a2a2-bb0e7f602800</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="2">
+                    <nextStoryPointId>87023d5c-c623-53ab-a2a2-bb0e7f602800</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>3</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="3">
+                    <nextStoryPointId>87023d5c-c623-53ab-a2a2-bb0e7f602800</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>4</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="4">
+                    <nextStoryPointId>87023d5c-c623-53ab-a2a2-bb0e7f602800</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>5</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="5">
+                    <nextStoryPointId>87023d5c-c623-53ab-a2a2-bb0e7f602800</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>6</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_panzyr" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>15b23fb6-bf25-56fe-82ed-7d5d2248d3e0</id>
+            <title>Panzyr: Defeat</title>
+            <narrative>The rearguard reached its DropShips and left the eastern fields burning behind it. Panzyr starves through the winter, and the Restoration sends food from Smithon on every hull it can find.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>87023d5c-c623-53ab-a2a2-bb0e7f602800</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_tyrlon" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>87023d5c-c623-53ab-a2a2-bb0e7f602800</id>
+            <title>Tyrlon</title>
+            <narrative>*Tyrlon, July 3025.*
+
+"Taurians." Daro pins a grainy recon still to the bulkhead: an Atlas in Concordat colours, walking past a Directorate fuel truck. "Ostergaard's people. Veterans in assault 'Mechs, and they hate Canopians on principle."
+
+She steps back from the picture. "Officially the Concordat has nobody in the Reach. Officially neither do we. Make it expensive for him, {commanderRank}."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-fight.jpg</filename>
+            </storySplash>
+            <personalityId>d0b0769c-3a65-5c68-929f-0bb4d8b4e352</personalityId>
+            <nextStoryPointId>4f00e3ea-38bf-516a-a3fe-1c77c5a5841c</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_tyrlon" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>4f00e3ea-38bf-516a-a3fe-1c77c5a5841c</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Tyrlon, 3025</name>
+                <type>Covert Operation</type>
+                <systemId>Tyrlon</systemId>
+                <status>ACTIVE</status>
+                <desc>Taurian Assault 'Mechs have arrived on Tyrlon. The Concordat backs the Directorate, and Commodore Samuel Ostergaard commands the Taurian contingent.</desc>
+            </mission>
+            <scenarioStoryPointId>8b9a2bb8-9a1c-5450-a65e-b1c8eeef6941</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>d56fd620-77b2-5d35-91b1-bb43eb33a79d</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>56801c3c-a0aa-5768-9b5e-74b7fd841b87</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_tyrlon" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>8b9a2bb8-9a1c-5450-a65e-b1c8eeef6941</id>
+            <missionStoryPointId>4f00e3ea-38bf-516a-a3fe-1c77c5a5841c</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>Ostergaard's Heavies</name>
+                <desc>Taurian assault 'Mechs hold the heights above Tyrlon's capital. Destroy or rout the Taurian contingent. Highlands, long sight lines.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Taurian Contingent, Commodore Ostergaard</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Taurian Concordat/</category>
+                        <filename>Concordat Jaegers.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>AURIGAN_REACH</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>TC</factionCode>
+                        <quality>3</quality>
+                        <skill>VETERAN</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.1</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>10</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>4f00e3ea-38bf-516a-a3fe-1c77c5a5841c</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_tyrlon" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>56801c3c-a0aa-5768-9b5e-74b7fd841b87</id>
+            <title>Tyrlon: Victory</title>
+            <narrative>The Taurian heavies left the heights with two of their Assault 'Mechs on flatbeds. Taurus recalls its contingent before the month is out. Ostergaard stays.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>0af8349d-43ae-5f13-8388-35b798bfaf92</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_tyrlon" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>0af8349d-43ae-5f13-8388-35b798bfaf92</id>
+            <key>wins</key>
+            <nextStoryPointId>236f5545-5699-5ef5-a9da-01b86727488c</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>236f5545-5699-5ef5-a9da-01b86727488c</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>236f5545-5699-5ef5-a9da-01b86727488c</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="2">
+                    <nextStoryPointId>236f5545-5699-5ef5-a9da-01b86727488c</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>3</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="3">
+                    <nextStoryPointId>236f5545-5699-5ef5-a9da-01b86727488c</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>4</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="4">
+                    <nextStoryPointId>236f5545-5699-5ef5-a9da-01b86727488c</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>5</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="5">
+                    <nextStoryPointId>236f5545-5699-5ef5-a9da-01b86727488c</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>6</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="6">
+                    <nextStoryPointId>236f5545-5699-5ef5-a9da-01b86727488c</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>7</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_tyrlon" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>d56fd620-77b2-5d35-91b1-bb43eb33a79d</id>
+            <title>Tyrlon: Defeat</title>
+            <narrative>The Taurians held the heights, and their long guns stripped a lance worth of armour off the company. Tyrlon falls to the Restoration only after Taurus recalls its contingent at the end of the month. Ostergaard stays.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>236f5545-5699-5ef5-a9da-01b86727488c</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_new_abilene" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>236f5545-5699-5ef5-a9da-01b86727488c</id>
+            <title>New Abilene</title>
+            <narrative>*New Abilene, July 3025.*
+
+Oliveira finds the company in the 'Mech bay, half suited up for a drill that turned into an alert on the way.
+
+"Victoria's DropShips came out of a pirate point eleven hours ago. We had them on the scopes when they hit atmosphere." He throws a cooling vest at the nearest pilot. "She wants Kamea, or the council, or both. The Marauders have the palace. Everything between the spaceport and the palace is yours, {commanderRank}."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-guard.jpg</filename>
+            </storySplash>
+            <personalityId>2e47a804-4873-5229-bd6d-0d516b197e36</personalityId>
+            <nextStoryPointId>03a63c4a-8167-57b2-9bfd-0e5a016df5c8</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_new_abilene" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>03a63c4a-8167-57b2-9bfd-0e5a016df5c8</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>New Abilene, 3025</name>
+                <type>Planetary Defense</type>
+                <systemId>New Abilene</systemId>
+                <status>ACTIVE</status>
+                <desc>While the Restoration's army gathers for Coromodir, Victoria Espinosa raids New Abilene, seat of the Restoration's government.</desc>
+            </mission>
+            <scenarioStoryPointId>a5c2ac75-e68d-548b-a7ed-8c78238790ba</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>2fa9c1ab-44b5-5c6c-ae77-19c81e0bab28</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>136919f9-8a43-5655-a976-8b7092c6b8b9</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_new_abilene" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>a5c2ac75-e68d-548b-a7ed-8c78238790ba</id>
+            <missionStoryPointId>03a63c4a-8167-57b2-9bfd-0e5a016df5c8</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The Spaceport Road</name>
+                <desc>Victoria Espinosa's raiders land near New Abilene and drive on the government quarter. Destroy or rout the raiders. Suburbs, boulevards, the spaceport.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Directorate Raid Force, Victoria Espinosa</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Aurigan Coalition/</category>
+                        <filename>The Directorate.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>AURIGAN_REACH</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>ARD</factionCode>
+                        <quality>4</quality>
+                        <skill>VETERAN</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.0</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>20</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>03a63c4a-8167-57b2-9bfd-0e5a016df5c8</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_new_abilene" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>136919f9-8a43-5655-a976-8b7092c6b8b9</id>
+            <title>New Abilene: Victory</title>
+            <narrative>Victoria's raiders lost half their 'Mechs in the suburbs, and her DropShips lifted off with the rest. Kamea Arano stood on the palace steps the next morning where the holovid crews could see her.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>cfb1e7ae-3583-50b7-b9c6-bb7fcb887d8b</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_new_abilene" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>cfb1e7ae-3583-50b7-b9c6-bb7fcb887d8b</id>
+            <key>wins</key>
+            <nextStoryPointId>ac25dcec-5b8f-548b-9f80-8eaeb7262c6c</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>ac25dcec-5b8f-548b-9f80-8eaeb7262c6c</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>ac25dcec-5b8f-548b-9f80-8eaeb7262c6c</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="2">
+                    <nextStoryPointId>ac25dcec-5b8f-548b-9f80-8eaeb7262c6c</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>3</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="3">
+                    <nextStoryPointId>ac25dcec-5b8f-548b-9f80-8eaeb7262c6c</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>4</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="4">
+                    <nextStoryPointId>ac25dcec-5b8f-548b-9f80-8eaeb7262c6c</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>5</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="5">
+                    <nextStoryPointId>ac25dcec-5b8f-548b-9f80-8eaeb7262c6c</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>6</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="6">
+                    <nextStoryPointId>ac25dcec-5b8f-548b-9f80-8eaeb7262c6c</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>7</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="7">
+                    <nextStoryPointId>ac25dcec-5b8f-548b-9f80-8eaeb7262c6c</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>8</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_new_abilene" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>2fa9c1ab-44b5-5c6c-ae77-19c81e0bab28</id>
+            <title>New Abilene: Defeat</title>
+            <narrative>The raiders reached the government quarter and shot up the council chamber before the Marauders drove them out. Two councillors died at their desks. Kamea Arano lived, and the Restoration buries its first ministers on New Abilene.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>ac25dcec-5b8f-548b-9f80-8eaeb7262c6c</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_coromodir_line" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>ac25dcec-5b8f-548b-9f80-8eaeb7262c6c</id>
+            <title>Coromodir</title>
+            <narrative>*Coromodir, August 3025.*
+
+Daro has a box on her desk with the company's Light Horse crests in it, the ones the techs painted over on Canopus IV.
+
+"Last drop. The Restoration takes the outer line, then the palace, and after that Kamea is High Lady again or she's dead." She pushes the box across the desk. "You can put these back on afterwards, {commanderRank}. Afterwards."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-liftoff.jpg</filename>
+            </storySplash>
+            <personalityId>d0b0769c-3a65-5c68-929f-0bb4d8b4e352</personalityId>
+            <nextStoryPointId>85c9347d-0889-5681-ac9d-2b7006c2db8e</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_coromodir_line" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>85c9347d-0889-5681-ac9d-2b7006c2db8e</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Coromodir, 3025</name>
+                <type>Planetary Assault</type>
+                <systemId>Coromodir</systemId>
+                <status>ACTIVE</status>
+                <desc>August 3025. The Restoration lands on Coromodir. The Directorate holds the capital behind a ring of defences, and the outer line has to fall before the army can reach the palace.</desc>
+            </mission>
+            <scenarioStoryPointId>1d0b71a3-0e48-5e66-92d8-2e3ea9f0630b</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>e5381363-d5a3-55d7-befe-88926eb3e86b</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>bbaf8cde-5811-571f-98a9-9fe8bf043bea</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_coromodir_line" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>1d0b71a3-0e48-5e66-92d8-2e3ea9f0630b</id>
+            <missionStoryPointId>85c9347d-0889-5681-ac9d-2b7006c2db8e</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The Outer Line</name>
+                <desc>Break the Directorate's outer defensive line around the capital. Destroy or rout the defenders. Bunkers, trenches, city outskirts.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Directorate Home Guard</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Aurigan Coalition/</category>
+                        <filename>The Directorate.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>AURIGAN_REACH</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>ARD</factionCode>
+                        <quality>3</quality>
+                        <skill>VETERAN</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.1</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>30</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>85c9347d-0889-5681-ac9d-2b7006c2db8e</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_coromodir_line" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>bbaf8cde-5811-571f-98a9-9fe8bf043bea</id>
+            <title>Coromodir: Victory</title>
+            <narrative>The outer line broke in the afternoon and the Restoration's columns were in the city by nightfall. At the palace gates Victoria Espinosa waits in her King Crab.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>36295e33-3522-5c05-9f97-e6efc278af2c</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_coromodir_line" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>36295e33-3522-5c05-9f97-e6efc278af2c</id>
+            <key>wins</key>
+            <nextStoryPointId>001472f7-2466-5f2c-9fab-4125ae778d67</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>001472f7-2466-5f2c-9fab-4125ae778d67</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>001472f7-2466-5f2c-9fab-4125ae778d67</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="2">
+                    <nextStoryPointId>001472f7-2466-5f2c-9fab-4125ae778d67</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>3</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="3">
+                    <nextStoryPointId>001472f7-2466-5f2c-9fab-4125ae778d67</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>4</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="4">
+                    <nextStoryPointId>001472f7-2466-5f2c-9fab-4125ae778d67</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>5</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="5">
+                    <nextStoryPointId>001472f7-2466-5f2c-9fab-4125ae778d67</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>6</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="6">
+                    <nextStoryPointId>001472f7-2466-5f2c-9fab-4125ae778d67</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>7</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="7">
+                    <nextStoryPointId>001472f7-2466-5f2c-9fab-4125ae778d67</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>8</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="8">
+                    <nextStoryPointId>001472f7-2466-5f2c-9fab-4125ae778d67</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>9</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_coromodir_line" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>e5381363-d5a3-55d7-befe-88926eb3e86b</id>
+            <title>Coromodir: Defeat</title>
+            <narrative>The outer line held for a day and a night, and the Restoration paid for every block of the outskirts. On the second evening the army stands at the palace gates, where Victoria Espinosa waits in her King Crab.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>001472f7-2466-5f2c-9fab-4125ae778d67</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="narr_brief_coromodir_palace" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>001472f7-2466-5f2c-9fab-4125ae778d67</id>
+            <title>The Palace</title>
+            <narrative>*Coromodir, August 3025.*
+
+Kamea Arano climbs the ladder to her cockpit and stops halfway to look down at the company.
+
+"Victoria is mine. Her guard is yours." The rungs ring under her boots. "Three years ago I ran out of that palace in my coronation dress, with my guests lying in the hall behind me. Keep the guard off me until I'm through the gate, {commanderRank}. I'm walking back in."</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-ceremony.jpg</filename>
+            </storySplash>
+            <personalityId>e1c2c772-ad70-5cc0-82c8-b3f9759eb825</personalityId>
+            <nextStoryPointId>c3a643f9-cfb6-53af-8623-75c1b1a597cc</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="mission_coromodir_palace" type="mekhq.campaign.storyArc.storypoint.MissionStoryPoint">
+            <id>c3a643f9-cfb6-53af-8623-75c1b1a597cc</id>
+            <mission type="mekhq.campaign.mission.Mission">
+                <name>Coromodir Palace, 3025</name>
+                <type>Planetary Assault</type>
+                <systemId>Coromodir</systemId>
+                <status>ACTIVE</status>
+                <desc>The palace of Coromodir. Victoria Espinosa holds the inner city with the Directorate's best troops.</desc>
+            </mission>
+            <scenarioStoryPointId>15ac413e-eb4c-58e7-85d4-f196374aced1</scenarioStoryPointId>
+            <percentWin>0.5</percentWin>
+            <nextStoryPointId>073bf225-84ea-5004-b70e-846931526fb3</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="SUCCESS">
+                    <nextStoryPointId>89eeaf60-d18e-5d8e-9921-dea91c3b1b55</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="scenario_coromodir_palace" type="mekhq.campaign.storyArc.storypoint.ScenarioStoryPoint">
+            <id>15ac413e-eb4c-58e7-85d4-f196374aced1</id>
+            <missionStoryPointId>c3a643f9-cfb6-53af-8623-75c1b1a597cc</missionStoryPointId>
+            <scenario type="mekhq.campaign.mission.Scenario">
+                <name>The Palace of Coromodir</name>
+                <desc>Victoria Espinosa's guard holds the palace district. Destroy or rout the guard while Kamea Arano goes for Victoria. Palace grounds, courtyards, narrow streets.</desc>
+                <status>CURRENT</status>
+                <botForce>
+                    <name>Directorate Palace Guard</name>
+                    <team>2</team>
+                    <camouflage>
+                        <category>Aurigan Coalition/</category>
+                        <filename>The Directorate.jpg</filename>
+                    </camouflage>
+                    <behaviorSettings>
+                        <name>AURIGAN_REACH</name>
+                        <forcedWithdrawal>true</forcedWithdrawal>
+                        <autoFlee>false</autoFlee>
+                        <selfPreservationIndex>5</selfPreservationIndex>
+                        <fallShameIndex>5</fallShameIndex>
+                        <hyperAggressionIndex>5</hyperAggressionIndex>
+                        <herdMentalityIndex>5</herdMentalityIndex>
+                        <braveryIndex>5</braveryIndex>
+                    </behaviorSettings>
+                    <botForceRandomizer>
+                        <factionCode>ARD</factionCode>
+                        <quality>4</quality>
+                        <skill>ELITE</skill>
+                        <unitType>0</unitType>
+                        <lanceSize>4</lanceSize>
+                        <forceMultiplier>1.1</forceMultiplier>
+                        <balancingMethod>BV</balancingMethod>
+                        <percentConventional>10</percentConventional>
+                        <baChance>0</baChance>
+                    </botForceRandomizer>
+                </botForce>
+            </scenario>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.CompleteMissionStoryTrigger">
+                <missionStoryPointId>c3a643f9-cfb6-53af-8623-75c1b1a597cc</missionStoryPointId>
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_win_coromodir_palace" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>89eeaf60-d18e-5d8e-9921-dea91c3b1b55</id>
+            <title>The Palace: Victory</title>
+            <narrative>The palace guard broke in the outer courtyard, and the company held the gate while Kamea Arano rode through it.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>7d2b0489-98e2-595f-866a-8c7f939d7553</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="count_win_coromodir_palace" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>7d2b0489-98e2-595f-866a-8c7f939d7553</id>
+            <key>wins</key>
+            <nextStoryPointId>72783a0b-3b94-5a19-9fa5-9b29bef75630</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="0">
+                    <nextStoryPointId>72783a0b-3b94-5a19-9fa5-9b29bef75630</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>1</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="1">
+                    <nextStoryPointId>72783a0b-3b94-5a19-9fa5-9b29bef75630</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>2</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="2">
+                    <nextStoryPointId>72783a0b-3b94-5a19-9fa5-9b29bef75630</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>3</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="3">
+                    <nextStoryPointId>72783a0b-3b94-5a19-9fa5-9b29bef75630</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>4</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="4">
+                    <nextStoryPointId>72783a0b-3b94-5a19-9fa5-9b29bef75630</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>5</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="5">
+                    <nextStoryPointId>72783a0b-3b94-5a19-9fa5-9b29bef75630</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>6</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="6">
+                    <nextStoryPointId>72783a0b-3b94-5a19-9fa5-9b29bef75630</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>7</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="7">
+                    <nextStoryPointId>72783a0b-3b94-5a19-9fa5-9b29bef75630</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>8</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="8">
+                    <nextStoryPointId>72783a0b-3b94-5a19-9fa5-9b29bef75630</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>9</value>
+                    </storyTrigger>
+                </storyOutcome>
+                <storyOutcome result="9">
+                    <nextStoryPointId>72783a0b-3b94-5a19-9fa5-9b29bef75630</nextStoryPointId>
+                    <storyTrigger type="mekhq.campaign.storyArc.storytrigger.ChangeStringVariableStoryTrigger">
+                        <key>wins</key>
+                        <value>10</value>
+                    </storyTrigger>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_loss_coromodir_palace" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>073bf225-84ea-5004-b70e-846931526fb3</id>
+            <title>The Palace: Defeat</title>
+            <narrative>The palace guard threw the company back from the gate. Kamea Arano went through with the Marauders and nobody else.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <nextStoryPointId>72783a0b-3b94-5a19-9fa5-9b29bef75630</nextStoryPointId>
+        </storyPoint>
+        <storyPoint name="check_final_score" type="mekhq.campaign.storyArc.storypoint.CheckStringVariableStoryPoint">
+            <id>72783a0b-3b94-5a19-9fa5-9b29bef75630</id>
+            <key>wins</key>
+            <nextStoryPointId>76f3243d-47d6-511f-81fa-f5ea4465ca88</nextStoryPointId>
+            <storyOutcomes>
+                <storyOutcome result="6">
+                    <nextStoryPointId>fc46d2a8-6ca8-5a1a-a961-abf34eae93bc</nextStoryPointId>
+                </storyOutcome>
+                <storyOutcome result="7">
+                    <nextStoryPointId>fc46d2a8-6ca8-5a1a-a961-abf34eae93bc</nextStoryPointId>
+                </storyOutcome>
+                <storyOutcome result="8">
+                    <nextStoryPointId>fc46d2a8-6ca8-5a1a-a961-abf34eae93bc</nextStoryPointId>
+                </storyOutcome>
+                <storyOutcome result="9">
+                    <nextStoryPointId>fc46d2a8-6ca8-5a1a-a961-abf34eae93bc</nextStoryPointId>
+                </storyOutcome>
+                <storyOutcome result="10">
+                    <nextStoryPointId>fc46d2a8-6ca8-5a1a-a961-abf34eae93bc</nextStoryPointId>
+                </storyOutcome>
+            </storyOutcomes>
+        </storyPoint>
+        <storyPoint name="narr_end_canon" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>76f3243d-47d6-511f-81fa-f5ea4465ca88</id>
+            <title>Disavowed</title>
+            <narrative>*Coromodir, autumn 3025.*
+
+The Restoration broke on Coromodir. Kamea Arano got away on the last DropShip out of the outskirts. For a week the Directorate's broadcasts call her dead, and then she speaks again, from exile.
+
+Daro reads the Magestrix's statement to the company in the hold, among the empty crates.
+
+"The Magistracy of Canopus has no forces in the Aurigan Reach and has never had any. Persons who claim otherwise are criminals and deserters." She folds the flimsy once. "That's us, {commanderRank}."
+
+Third Company comes home in pieces, on freighters and under false names. The 2nd Canopian Light Horse lists it as lost in a training accident, and on Coromodir Santiago Espinosa rules the Reach as Director.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-postbattle.jpg</filename>
+            </storySplash>
+            <personalityId>d0b0769c-3a65-5c68-929f-0bb4d8b4e352</personalityId>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.EndArcStoryTrigger">
+            </storyTrigger>
+        </storyPoint>
+        <storyPoint name="narr_end_alt" type="mekhq.campaign.storyArc.storypoint.NarrativeStoryPoint">
+            <id>fc46d2a8-6ca8-5a1a-a961-abf34eae93bc</id>
+            <title>High Lady of the Reach</title>
+            <narrative>*Coromodir, August 3025.*
+
+Victoria Espinosa died in her King Crab in the palace courtyard, and Santiago Espinosa surrendered the next morning. The Restoration gave him to the Taurians, who wanted him for the Perdition Massacre, and the Taurians shot him.
+
+Lady Ana Maria Centrella comes down to the company's landing zone in a plain jacket without insignia. It is the only time anyone in the company sees her.
+
+"The High Lady sends her thanks. Privately." She hands {commander} a sealed envelope. "The Magestrix sends orders. According to the records of the Light Horse you spent this year on garrison duty on Canopus IV." She looks up at the grey hulls. "Paint them before you land."
+
+The Arano Restoration becomes the Aurigan Coalition. Third Company is home in time for the winter manoeuvres, and its year in the Reach fills one file at the Ministry of Intelligence.</narrative>
+            <storySplash>
+                <category></category>
+                <filename>splash-ceremony.jpg</filename>
+            </storySplash>
+            <personalityId>fec1ecd3-0c89-5f2f-909b-f1ee13494fc1</personalityId>
+            <storyTrigger type="mekhq.campaign.storyArc.storytrigger.EndArcStoryTrigger">
+            </storyTrigger>
+        </storyPoint>
+    </storyPoints>
+    <personalities>
+        <personality name="ilsa_daro">
+            <id>d0b0769c-3a65-5c68-929f-0bb4d8b4e352</id>
+            <title>Force Major Ilsa Daro, Ministry of Intelligence</title>
+            <portrait>
+                <category>Female/Admin/Command/</category>
+                <filename>Adm_Com_F_4.png</filename>
+            </portrait>
+        </personality>
+        <personality name="kamea_arano">
+            <id>e1c2c772-ad70-5cc0-82c8-b3f9759eb825</id>
+            <title>Lady Kamea Arano, Arano Restoration</title>
+            <portrait>
+                <category>Female/MekWarrior/</category>
+                <filename>MW_F_12.png</filename>
+            </portrait>
+        </personality>
+        <personality name="darius_oliveira">
+            <id>2e47a804-4873-5229-bd6d-0d516b197e36</id>
+            <title>Darius Oliveira, Markham's Marauders</title>
+            <portrait>
+                <category>Male/MekWarrior/</category>
+                <filename>MW_M_57.png</filename>
+            </portrait>
+        </personality>
+        <personality name="ana_maria_centrella">
+            <id>fec1ecd3-0c89-5f2f-909b-f1ee13494fc1</id>
+            <title>Lady Ana Maria Centrella</title>
+            <portrait>
+                <category>Female/Admin/Command/</category>
+                <filename>Adm_Com_F_5.png</filename>
+            </portrait>
+        </personality>
+    </personalities>
+</storyArc>
