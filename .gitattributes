@@ -2,3 +2,7 @@
 * text=auto eol=lf
 *.gz binary
 *.png binary
+
+# Story trees go to Git LFS. Start campaigns and pictures inside an arc folder
+# stay in plain Git, because MekHQ cannot read the LFS pointer files.
+.docs/**/*.png filter=lfs diff=lfs merge=lfs -text
