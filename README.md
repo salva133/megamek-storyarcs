@@ -58,6 +58,12 @@ The generators need Python 3.12. `run.sh` needs JDK 21, `xvfb-run` and the envir
 
 `default` takes a scenario status of MekHQ (`VICTORY`, `DEFEAT`, `PYRRHIC_VICTORY` and so on) or `RANDOM`. `"<battle>=<status>"` sets a single battle, `"choice:<title>=<number>"` the answer to a decision, counted from 0. Useful properties are `-Dfast=true` (no window updates), `-Dreload=1` (save and load before every battle), `-Dseed=<n>` and `-Dtext=true` (print the dialogs).
 
+## License
+
+The story arcs in this repository, except Young Wolves, are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The full text is in [LICENSE](LICENSE). You may share and change them for noncommercial purposes if you credit salva133, link to this repository, state your changes and keep the same license.
+
+The license does not cover Young Wolves, the material from MegaMek or BattleTech itself. Credits says where these come from.
+
 ## Credits
 
 MekHQ, its unit data and its pictures come from [The MegaMek Team](https://megamek.org). MegaMek's game data is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
