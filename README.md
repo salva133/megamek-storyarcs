@@ -60,14 +60,16 @@ The generators need Python 3.12. `run.sh` needs JDK 21, `xvfb-run` and the envir
 
 ## License
 
-The story arcs in this repository, except Young Wolves, are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The full text is in [LICENSE](LICENSE). You may share and change them for noncommercial purposes if you credit salva133, link to this repository, state your changes and keep the same license.
+The story arcs, their story trees and the notes in `.docs` are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The full text is in [LICENSE](LICENSE). You may share and change them for noncommercial purposes if you credit salva133, link to this repository, state your changes and keep the same license.
 
-The license does not cover Young Wolves, the material from MegaMek or BattleTech itself. Credits says where these come from.
+The scripts in `.tools` are licensed under the [MIT License](.tools/LICENSE). Story text and campaign data in that folder belong to the arcs and stay under CC BY-NC-SA 4.0.
+
+Neither license covers Young Wolves and its story tree, the material from MegaMek or BattleTech itself. Credits says where these come from.
 
 ## Credits
 
 MekHQ, its unit data and its pictures come from [The MegaMek Team](https://megamek.org). MegaMek's game data is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-Young Wolves was written by the MekHQ developers. Changed here: the battles are held in one contract that MekHQ 0.51.01.17 can read, Tobias has a home planet and one skill carries its current name. The plot and the battles are the original ones.
+Young Wolves was written by the MekHQ developers. Changed here: the battles are held in one contract that MekHQ 0.51.01.17 can read, Tobias has a home planet and one skill carries its current name. The plot and the battles are the original ones. `.docs/young_wolves/decision_tree.png` shows that plot.
 
 BattleTech is the property of its respective owners. This is a free fan work.
