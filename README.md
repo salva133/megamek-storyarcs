@@ -32,6 +32,8 @@ A running campaign keeps the version of the story it was started with. An update
 
 `.docs/<arc>/decision_tree.png` shows the battles and decisions of an arc. The trees give away the plot. `lore_notes.md` beside them names the sources and lists what is invented.
 
+The trees are stored with [Git LFS](https://git-lfs.com). If a clone was made without it, the PNG files are short text files until you run `git lfs install` and `git lfs pull`. The arcs work without Git LFS.
+
 `.docs/mekhq_notes.md` collects what to watch for when writing an arc for this version of MekHQ.
 
 ## Development
@@ -52,7 +54,7 @@ A running campaign keeps the version of the story it was started with. An update
 | `.tools/harness/run.sh <arc> default=VICTORY` | plays an arc through in MekHQ without a player |
 | `.tools/harness/run.sh --build steel_wolves <file>` | builds the start campaign of the Steel Wolves |
 
-The tree of The Burned Name is a finished picture and is not drawn by the script. The text of the Steel Wolves tree stands in `.tools/trees/steel_wolves.py` and has to be changed together with the story.
+Install Git LFS before you commit a redrawn tree. The tree of The Burned Name is a finished picture and is not drawn by the script. The text of the Steel Wolves tree stands in `.tools/trees/steel_wolves.py` and has to be changed together with the story.
 
 The generators need Python 3.12. `run.sh` needs JDK 21, `xvfb-run` and the environment variable `MEKHQ` with the path of a MekHQ folder, which it only reads. With `MEKHQ` set, the generators also report pictures and maps that MekHQ does not have.
 
