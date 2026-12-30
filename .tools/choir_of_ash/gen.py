@@ -18,6 +18,7 @@ P['arioch']=('arioch','Precentor Arioch, 45th Shadow Division','Male/MekWarrior/
 P['jenkins']=('jenkins','Demi-Precentor Kona Jenkins, 45th Shadow Division','Female/Battle Armor Pilot/','BAPilot_F_12.png')
 P['ivona']=('mother',f"{N.MOTHER[0]} {N.MOTHER[1]}",'Female/Administrator/','Adm_HR_F_3.png')
 P['brandt']=('brandt',f"Demi-Precentor {N.FIRST[0]} {N.FIRST[1]}, commander of the third Choir",'Male/MekWarrior/','MW_M_16.png')
+P['berith0']=('berith0','Berith, Opacus Venatori','Opacus Venatori/','Berith.jpg')
 P['voss']=('voss','Adept Nadia Voss, motor pool of the 45th','Female/MekTech/','MekTech_F_4.png')
 pts=[]; ids=set()
 def pt(name,cls,body,next=None,trig='',outc=''):
@@ -78,15 +79,16 @@ def scene(g,date,title,k,name,desc,size,mapn,pos,bots,objs,env,nxt,days=2,wt='',
     battle('s_'+k,name,desc+END,size,mapn,pos,bots,objs,'w_'+k,'l_'+k,env,days,wt,lt)
     narr('w_'+k,'f_'+k); narr('l_'+k,'f_'+k); father(k,nxt)
 def father(k,nxt): # the main character falls: he is back after the scene. Not by a PersonStatusStoryPoint, a status change inside a status event breaks MekHQ's event bus
-    pt('f_'+k,'CheckPersonStatusStoryPoint',f'<personId>{N.FATHER_ID}</personId>',nxt,outc=outs({x:(nxt,person(N.FATHER_ID,'ACTIVE',heal=5)) for x in DEAD+GONE}))
+    pt('f_'+k,'CheckPersonStatusStoryPoint',f'<personId>{N.FATHER_ID}</personId>',nxt,outc=outs({x:(nxt,person(N.FATHER_ID,'ACTIVE',heal=5)) for x in DEAD+GONE+AWAY}))
 S='Swift death to the Frails.'
 # Prologue: the first commander dies on 16 December 3072 whatever the battle brings, the two troopers in January 3073
 def person(i,status=None,rank=None,unit=False,heal=0): return f'<storyTrigger type="{TR}ChangePersonStoryTrigger"><personId>{i}</personId>'+(f'<status>{status}</status>' if status else '')+f'<takeUnit>{str(unit).lower()}</takeUnit>'+(f'<healHits>{heal}</healHits>' if heal else '')+(f'<rank>{rank}</rank>' if rank else '')+'</storyTrigger>'
 DEAD=['KIA','HOMICIDE','WOUNDS','DISEASE','CONTAGIOUS_DISEASE','ACCIDENTAL','NATURAL_CAUSES','OLD_AGE','MEDICAL_COMPLICATIONS','UNDETERMINED','SUICIDE']; GONE=['MIA','POW','MISSING']
+AWAY=['ENEMY_BONDSMAN','BONDSREF','SEPPUKU','LEFT','RETIRED','RESIGNED','SACKED','DESERTED','DEFECTED','IMPRISONED','DISHONORABLY_DISCHARGED']
 DEATH=person(N.FATHER_ID,rank=34)+person(N.FIRST_ID,'KIA',unit=True)+f'<storyTrigger type="{TR}RemoveUnitStoryTrigger"><unitId>{N.FIRST_UNIT}</unitId></storyTrigger>'
 LOST=''.join(person(f[4],'KIA') for f in N.FALLEN.values())
 def watch(k,i,st,trig): pt(k,'PersonStatusStoryPoint',f'<personId>{i}</personId>'+''.join(f'<statusCondition>{x}</statusCondition>' for x in st),None,trig)
-watch('watch_brandt',N.FIRST_ID,DEAD+GONE+['RETIRED','RESIGNED','SACKED','LEFT','DESERTED','DEFECTED'],person(N.FATHER_ID,rank=34)+setv('brandt','gone'))
+watch('watch_brandt',N.FIRST_ID,DEAD+GONE+AWAY,person(N.FATHER_ID,rank=34)+setv('brandt','gone'))
 pt('d_benj3','CheckStringVariableStoryPoint','<key>brandt</key>','enter_benj4',DEATH)
 pt('k_brandt2','CheckStringVariableStoryPoint','<key>brandt</key>','b_benj2',outc=outs({'gone':('b_benj2',setv('brandt','told')+''.join(setv(k,Q.BRANDT_GONE[k]) for k in Q.BRANDT_GONE))}))
 pt('k_brandt3','CheckStringVariableStoryPoint','<key>brandt</key>','b_benj3',outc=outs({'gone':('b_benj3',setv('brandt','told')+''.join(setv(k,Q.BRANDT_GONE[k]) for k in ('brandtWoods','brandtEnd'))+setv('brandtDrop',Q.BRANDT_LATE))}))
@@ -146,9 +148,9 @@ choice('c_militia',[('stay',D.CH_MIL[0][1],'n_mil_stay',setv('militiaLine',"Reyl
  ('port',D.CH_MIL[1][1],'n_mil_port',setv('militiaLine','With nobody else to guard the lower gallery, Varga sat there herself all day with a shotgun.')+setv('militiaNow',D.CH_MIL[1][2]))])
 narr('n_mil_stay','enter_molokai'); narr('n_mil_port','enter_molokai')
 RH='Free Worlds League/Regulan Hussars/'
-scene('molokai','3078-09-15','A stop on the way to Gibson','molokai','Molokai: Spare Parts','Break the escort of the supply column.','36,30','Convoy',4,
+scene('molokai','3078-09-16','A stop on the way to Gibson','molokai','Molokai: Spare Parts','Break the escort of the supply column.','36,30','Convoy',4,
  [bot('Regulan Hussars','PR',1.1,'REGULAR',RH+'Regulan Hussars.jpg',8,conv=40)],[ROUT('Regulan Hussars'),KEEP()],E(temp=37,grav=1.2),'enter_gibson1',days=1)
-scene('gibson1','3079-01-05','Under the Regulan fleet','gibson1','Gibson: The Plain','Slow the first wave down on the plain. The Regulans take no prisoners.','36,36','Heavy-craters',2,
+scene('gibson1','3079-01-05','Under the Regulan fleet','gibson1','Gibson: The Plain','Slow the first wave down on the plain. A second regiment arrives on turn 4. The Regulans take no prisoners.','36,36','Heavy-craters',2,
  [bot('1st Regulan Hussars','PR',0.95,'VETERAN',RH+'1st Regulan Hussars.jpg',6,conv=20,fw=False,aggr=7),bot('4th Regulan Hussars','PR',0.35,'REGULAR',RH+'4th Regulan Hussars.jpg',4,conv=50,rnd=4)],[ROUT('1st Regulan Hussars','4th Regulan Hussars',p=40),KEEP()],E(wind=1,fog=1,temp=8),'enter_gibson2',days=1)
 scene('gibson2','3079-01-26','Gibson is burning','gibson2','Gibson: Outside Portent','Get out along the suburbs to the quarry. Leave the map over the northern edge. Pursuers arrive behind you on turn 3.','28,50','Hills-Residential',6,
  [bot('9th Regulan Hussars','PR',0.95,'VETERAN',RH+'9th Regulan Hussars.jpg',2,conv=20,fw=False),bot('1st Regulan Hussars','PR',0.6,'VETERAN',RH+'1st Regulan Hussars.jpg',6,conv=20,rnd=3,fw=False,aggr=8)],[EXIT('NORTH'),KEEP(33)],E(light=1,fog=1,weather=1,temp=6),'enter_halles',days=0)
@@ -175,7 +177,7 @@ fin={'stand':("Devil's Rock: The Mouth of the Canyon","Hold the mouth of the can
   [bot("Stone's Revenants",'ROS',1.05,'ELITE',"Republic of the Sphere/Stone's Brigade/Stone's Revenants.jpg",6,conv=0,ba=25,q=5,aggr=7),bot("Gannon's Cannons",'MERC',0.4,'VETERAN',"Mercs/Gannon's Cannons.jpg",4,conv=10,rnd=4)],
   [HOLD(12),ROUT("Stone's Revenants","Gannon's Cannons",p=33).replace('<howMuch>2<','<howMuch>1<')]),
  'ground':("Devil's Rock: The Port Road",'Break through the picket of the Freemen. Leave the map over the eastern edge. The rest of the Freemen turn around on turn 4.','50,28','Rocky-valley',8,
-  [bot('Republic Freemen','ROS',0.8,'VETERAN','Republic of the Sphere/Republic Auxiliaries.jpg',10,conv=20,q=5),bot("Stone's Trackers",'ROS',0.6,'VETERAN',"Republic of the Sphere/Stone's Brigade/Stone's Defenders.jpg",2,conv=0,rnd=4,q=5,aggr=8)],
+  [bot('Republic Freemen','ROS',0.8,'VETERAN','Republic of the Sphere/Republic Auxiliaries.jpg',10,conv=20,q=5),bot('Freemen Reserve','ROS',0.6,'VETERAN','Republic of the Sphere/Republic Auxiliaries.jpg',2,conv=0,rnd=4,q=5,aggr=8)],
   [EXIT('EAST'),KEEP(33)]),
  'renounce':("Devil's Rock: Radios Open",'Reach the Republic lines in the east. The Opacus Venatori and the 49th Shadow Division hunt you.','50,28','Rocky-valley',8,
   [bot('Opacus Venatori','WOB',0.75,'ELITE','Word of Blake/Special Forces/Opacus.jpg',2,conv=0,q=5,fw=False,aggr=8),bot('49th Shadow Division','WOB',0.55,'ELITE',SHD+'49th Shadow Division.jpg',8,conv=0,ba=25,rnd=3,q=5,fw=False,aggr=8)],

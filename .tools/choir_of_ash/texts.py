@@ -40,7 +40,7 @@ The yard needs two months to load its hulls.
 t('b_towne2', 'Towne: The Last Hulls', 'varga', 'guard', """
 *Towne, 14 April 3077.*
 
-The Davion fleet has been shelling Castle Brian since the weekend. Two Pocket WarShips still stand on their slips in the valley with their drives half connected. The yard crew has asked for one more night.
+The Davion fleet has been shelling Castle Brian for a week. Two Pocket WarShips still stand on their slips in the valley with their drives half connected. The yard crew has asked for one more night.
 
 "They can have till five," says Varga. "I've got forty welders in my 'Mech bay sleeping on ammunition. The Armored Cavalry's coming up the coast road. They've stopped sending scouts, so they know where we are. You keep them off the slips. Once both hulls are up, I come down on the beacon and pick you up."
 """)
@@ -49,7 +49,7 @@ The second hull lifts at twenty to five on three of its four drives while your '
 
 "Get in, get in. Watch the ramp, it's wet."
 
-Towne surrenders three days later. The Fox's Teeth leave the planet on the same day, although the story of their raid has already been in every newspaper of the Federated Suns.
+Towne surrenders three days later. The Fox's Teeth leave the planet on the same day. By then the story of their raid has been in every newspaper of the Federated Suns.
 """)
 t('l_towne2', 'Towne: One Hull Burns', 'varga', 'demolition', """
 The cavalry reaches the slips at half past three. The first hull gets away. The second is still chained down when a gauss slug goes through its propellant tank and burns out the valley from one end to the other.
@@ -65,7 +65,7 @@ t('b_quentin1', 'Quentin: Reinforcements', 'arioch', 'liftoff', """
 
 The fleet that brings fresh Level IIs to the 47th Shadow Division also carries the *Penitent Road*. Kanrei Minamoto's troops have been stuck on Quentin since spring. They hold the cities by day.
 
-"The 47th is commanded well and is not mine," says the Precentor. "I am lending you for one night. A Combine regimental command post stands on a ridge outside the capital, protected by troops who have been told the Manei Domini are all on the other continent. The post is yours. Then you leave, because I need you elsewhere in the autumn."
+"The 47th is commanded well and is not mine," says the Precentor. "I am lending you until the fleet goes home. A Combine regimental command post stands on a ridge outside the capital, protected by troops who have been told the Manei Domini are all on the other continent. The post is yours. You leave with the fleet, because I need you elsewhere in the autumn."
 
 The air on Quentin burns in the lungs. Your troopers check each other's seals before the ramp goes down.
 """)
@@ -84,7 +84,7 @@ The trucks on the ridge turn out to be empty. The Regulars have dug in behind th
 The 47th sends its regrets by courier and asks whether you could try again on Thursday. The Precentor answers for you.
 """)
 t('b_quentin2', 'Quentin: The Stragglers', 'varga', 'rescue', """
-*Quentin, late July 3077.*
+*Quentin, 20 July 3077.*
 
 Clan Nova Cat's Tau Galaxy and the First Sword of Light have closed the pincers around the 47th outside the capital. A WarShip has fought its way into orbit to take off whoever can still reach a landing zone.
 
@@ -125,7 +125,7 @@ The Bears hold the building with a point of Elementals in every stairwell. Your 
 
 "So now they can read our mail," says Varga. "Every division, where it goes and when. He'll want to hear that from you and not from me."
 
-The Precentor hears it and changes the orders of eleven divisions within the week. Dieron falls before Christmas.
+The Precentor passes it on. Within the week eleven divisions have new orders. Dieron falls before Christmas.
 """)
 t('b_epsilon', 'Epsilon Indi: Dry Ground', 'varga', 'convoy', """
 *Epsilon Indi, 22 February 3078.*
@@ -150,7 +150,7 @@ There is a message from the Precentor on the console when you get to the bridge.
 """)
 
 # ---- Act 2
-t('b_nh1', 'New Home: The Jump', 'arioch', 'liftoff', """
+t('b_nh1', 'New Home: The Northern Gate', 'arioch', 'liftoff', """
 *Above New Home, 12 April 3078.*
 
 The JumpShips come out so close to the planet that two of them break apart. The 43rd has been fighting Devlin Stone down there for a month. The 45th and the 47th now land behind him.
@@ -218,7 +218,7 @@ Varga comes into the galley with the fuel slip you signed in January of last yea
 
 "I've got a problem with this. It says you'll give her back to the division, but there's no division to give her to. So I suppose she's yours. I'd have washed her first. Half the landing gear is gone. Bay seven has a hole you could put a dog through. The port drive runs when it feels like it, I've stopped arguing with it. She'll fly. I just wouldn't invite anybody."
 
-The ten people of her crew have already voted. They are staying with the ship.
+The nine people of her crew have already voted. They are staying with the ship.
 
 (The *Penitent Road* now stands in your hangar as a Union (3055). Varga and her crew are in your personnel list, so you can assign them to the ship there. MekHQ can only hand a ship over intact, which is why her damage exists in the story alone. She may also stay in the hangar uncrewed, because no battle needs her.)
 """)
@@ -240,7 +240,7 @@ CH_NAME = [('ash', 'The Choir of Ash. It has been on the locker door since Benja
 t('n_named', 'The Port Log', 'varga', 'repairs', """
 "The {unitName}," Varga repeats and writes it down. "They never read it anyway."
 
-She has plotted a course for Gibson. The Word has held that planet for ten years. Two Shadow Divisions are stationed there, along with the Master's own staff. Varga has heard about warm showers. The trip takes until late summer, since three of the recharge stations on the way have changed hands. She will not use the other two.
+She has plotted a course for Gibson. The Word has held that planet for ten years. Two Shadow Divisions are stationed there, along with the Master's own staff. Varga has heard about warm showers. The trip takes until autumn, since three of the recharge stations on the way have changed hands. She will not use the other two.
 
 (From here on the story uses the name you picked. MekHQ cannot rename a unit from inside a story, so change the campaign name and the names in the TO&E yourself if you want them to match.)
 """)
@@ -256,8 +256,8 @@ Precentor Reyle has shaved for the occasion. His ten men are waiting outside the
 t('c_militia', "Reyle's Men", 'reyle', 'guardduty', """
 Reyle is waiting for your answer. *What happens to his men?*
 """)
-CH_MIL = [('stay', 'Keep them aboard as ship guards.', "Reyle's men guard the ramp these days"),
-          ('port', 'Put them ashore at the League port, with papers and a month of pay.', 'Reyle and his men went ashore long ago')]
+CH_MIL = [('stay', 'Keep them aboard as ship guards.', "Reyle's men guard the ramp."),
+          ('port', 'Put them ashore at the League port, with papers and a month of pay.', "Two of your troopers guard the ramp, as they have since Reyle's men went ashore.")]
 t('n_mil_stay', 'Eleven More for Breakfast', 'reyle', 'guardduty', """
 "Thank you," says Reyle. "Really. We'll stay out of the way. Where is the way?"
 
@@ -273,7 +273,7 @@ Varga writes eleven discharge papers from a shipping company that went bankrupt 
 They walk down the ramp at the League port one behind the other, ten paces apart, as they have agreed. Lenz has left his recipe for beans in the galley.
 """)
 t('b_molokai', 'Molokai: Spare Parts', 'varga', 'convoy', """
-*Molokai, 15 September 3078.*
+*Molokai, 16 September 3078.*
 
 Molokai was ours until May. When the Principality of Regulus landed, the local commanders opened the gates for it.
 
@@ -293,7 +293,7 @@ In the other, between boxes of field rations, lies a sheaf of Regulan loading or
 
 It says Gibson. The loading date is in November.
 """)
-t('b_gibson1', 'Gibson: Orders from Regulus', 'varga', 'demolition', """
+t('b_gibson1', 'Gibson: The Plain', 'varga', 'demolition', """
 *Gibson, 5 January 3079.*
 
 You have been here for three months. The showers were warm. Precentor Apollyon's staff thanked you for the loading orders and asked how reliable Varga's lamp was.
@@ -302,7 +302,7 @@ The Regulan fleet has been overhead since 21 December. On Christmas Day it start
 
 "I've got the ship in a quarry under camouflage nets. One of the nets is on fire," says Varga. "Gibson's staff wants the {unitName} on the plain to slow the first wave. I'd do it, honestly. I can't start while they've got a landing zone right under my flight path."
 """)
-t('w_gibson1', 'Gibson: The Plain', 'varga', 'fight', """
+t('w_gibson1', 'Gibson: Two Days', 'varga', 'fight', """
 The first wave digs in where it landed and waits for the second. That gives the 52nd Shadow Division two days to pull out of the burning suburbs.
 
 On the second day a Regulan company reads out names on the open channel. They belong to the people of a town the Word occupied in 3071. It takes all morning.
@@ -410,8 +410,8 @@ He waits for your answer, which few commanders of the 49th have ever seen him do
 t('c_andiron', 'The Road from the City', 'berith', 'ceremony', """
 Berith is waiting. *What do you do about the road?*
 """)
-CH_AND = [('open', 'Let the people pass.', 'You opened the road at Andiron'),
-          ('closed', 'Close it, as ordered.', 'You closed the road at Andiron')]
+CH_AND = [('open', 'Let the people pass.', 'You opened a road at Andiron that I had ordered closed. I have not forgotten it. I am asking you all the same.'),
+          ('closed', 'Close it, as ordered.', 'You closed the road at Andiron when I ordered it. That is why I am asking you.')]
 t('b_andiron_open', 'Andiron: The Road Stays Open', 'varga', 'convoy', """
 "He'll know," says Varga when you tell her. "He's got a processor next to his heart, he's probably known since breakfast. All right. I'll leave my running lights on over the road, so they can see where it goes."
 
@@ -460,7 +460,7 @@ The Republic troops search the street house by house. Your troopers carry the ma
 t('n_rock', "Devil's Rock", 'varga', 'liftoff', """
 *Devil's Rock, 31 October 3081.*
 
-Outside the capital, which is called Charon, a chasm runs through the wastes. The people here have named it the Gateway to Hades. Varga has landed eight kilometres away in a dry lake. {andironPast}. {militiaNow}.
+Outside the capital, which is called Charon, a chasm runs through the wastes. The people here have named it the Gateway to Hades. Varga has landed eight kilometres away in a dry lake. {militiaNow}
 
 {FAM_ROCK}Two messages have come in since the landing. The first is from Berith. The second has been sent in the clear, on an old frequency of the 45th, by a captain of the Republic.
 
@@ -471,7 +471,7 @@ Berith is standing in front of his Archangel. The canyon wall behind him glows r
 
 "Damocles believes that I am here to flee. He is bringing Stone's Trackers and a company of mercenaries. He hates me, so he will come all the way down. The Opacus are lying in the rocks on both sides. I want the {unitName} at the mouth of the canyon to close it behind him.
 
-Afterwards my ship leaves. There is a place in the deep Periphery that is on no Republic map. I offer it to you. I knew Arioch. I did not like Arioch, but I have never had to do an order over again that was given to the 45th."
+Afterwards my ship leaves. There is a place in the deep Periphery that is on no Republic map. I offer it to you. {andironPast}"
 """)
 t('n_corrado', 'The Second Message', 'corrado', 'guard', """
 The captain is perhaps twenty-five. She wears the badge of the Republic Freemen and keeps looking at something beside the camera.
@@ -493,7 +493,7 @@ t('b_stand', 'The Mouth of the Canyon', 'berith', 'guard', """
 
 Stone's Trackers go down into the canyon at a quarter past five, with Damocles in the lead machine. He is shouting on every channel. The Opacus wait until he is at the bottom.
 
-Berith does not know yet that Stone's Revenants landed an hour ago on the far side of the wastes, along with the Freemen and a battalion of Gannon's Cannons. They are heading for the mouth of the canyon and for you.
+Stone's Revenants landed an hour ago on the far side of the wastes, along with the Freemen and a battalion of Gannon's Cannons. They are heading for the mouth of the canyon and for you.
 """)
 t('w_stand', 'Midnight', 'berith', 'liftoff', """
 Down in the canyon three machines of the Opacus fire at once. Damocles is dead before his 'Mech hits the ground. You hold the mouth of the canyon until the last of the 49th has passed, in good order and with their wounded.
@@ -512,14 +512,14 @@ Down in the canyon Damocles is already dead when the Revenants break through at 
 Whoever is still able to move reaches the dry lake after midnight. The ship at the pirate point has not waited. Varga takes the {unitName} into the deep Periphery by herself, on half a tank, following a course that Berith's navigator has read to her twice over a bad line. {FAM_STAND_L}
 """)
 t('b_ground', 'Without the Machines', 'varga', 'convoy', """
-"Then we need the port road," says Varga. "The shuttle's on the far side. Twenty seats, two trips. You take the 'Mechs as far as the fence, get out and walk away from them. I know. I've got to leave my ship standing there as well."
+"Then we need the port road," says Varga. "The shuttle's on the far side. Twenty seats, so it flies four times. The ship up there takes whoever is on the dentist's list, never mind who paid for it. You take the 'Mechs as far as the fence, get out and walk away from them. I know. I've got to leave my ship standing there as well."
 
 The Republic Freemen have a picket on the road. They came for the battle in the canyon and look in the wrong direction.
 
 "Go through them quick," she says. "Before anybody gets a good look at your faces."
 """)
 t('w_ground', 'Clean Papers', 'varga', 'convoy', """
-The 'Mechs stay behind at the fence with their reactors shut down. Someone has hung the {unitName}'s door panel around the neck of the first one. The shuttle flies twice.
+The 'Mechs stay behind at the fence with their reactors shut down. Someone has hung the {unitName}'s door panel around the neck of the first one. The shuttle flies four times.
 
 In February 3082 a shipping agency opens on a world of the Republic that is too small for a garrison. The owner is called Ilse Kramer. She has a bad temper and knows a great deal about landing gear. Her employees wear long sleeves in summer. {FAM_GROUND_W}
 
@@ -546,7 +546,7 @@ Behind the second ridge there really are lights. Corrado's company fires over yo
 
 She wants to know which one of you it was in the housing block. That night there were several of them.
 
-The {unitName} testifies on Terra for five weeks. The names of the cities on Andiron, Gibson and Jouques are read into the record from your logs. Prison follows, with an end date. Varga gets eighteen months for a forged port log and asks for a cell with a window. {FAM_REN_W}
+The {unitName} testifies on Terra for five weeks. The names of the cities on Andiron and Jouques are read into the record from your logs. Prison follows, with an end date. Varga gets eighteen months for a forged port log and asks for a cell with a window. {FAM_REN_W}
 """)
 t('l_renounce', 'Halfway', 'corrado', 'postbattle', """
 Most of you die between the lake and the first ridge. The 49th walks through the wrecks afterwards and makes sure. Then Corrado comes over the ridge against her orders with six machines, which makes the 49th withdraw.
@@ -560,7 +560,7 @@ FAM = dict(
   FAM_NH3="{childName}'s up here with me, strapped in, he wants to know which one is you. {civilianName}'s hauling plasma bags. ",
   FAM_OUT="{childName}, who turned four last month, sleeps on the bridge under Varga's jacket. {civilianName} carries water to the wounded until morning. ",
   FAM_GIB="{childName}'s been aboard since last night. {civilianName}'s got him. ",
-  FAM_ROCK="{childName} is seven now and has set the table in the galley. Last night he dreamt of a man on fire who gave him a coat. He tells you about it while he counts the forks. {civilianName} is burning papers in a bucket on the ramp. ",
+  FAM_ROCK="{childName} is seven now and has set the table in the galley. Last night he dreamt of a man on fire who gave him a coat. He tells you about it with the forks still in his hand. {civilianName} is burning papers in a bucket on the ramp. ",
   FAM_STAND_W="{childName} wants to know if there are other children there. \"We'll see, {childPet},\" you tell him.",
   FAM_STAND_L="{childName} and {civilianName} are aboard, because Varga had not let either of them off the ship all day.",
   FAM_GROUND_W="{childName} goes to the local school under a new name. {civilianName} does the books.",
