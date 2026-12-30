@@ -90,6 +90,11 @@ s,n=re.subn(rf'\s*<overrideFormationCommanderID>{FATHER_ID}</overrideFormationCo
 FL=('<immortal>false<','<immortal>true<'); assert s.count(FL[0])==54; s=s.replace(*FL); late={k:sub1(p,*FL) for k,p in late.items()}
 # a bounty on one trooper's head sends killers after him in the waiting years
 s,n=re.subn(r'\s*<bloodmark>1</bloodmark>','',s); assert n==1
+# campaign options: nothing outside the story adds or removes people, and the player starts without GM mode
+for k in ('gmMode','useRandomDependentAddition','useRandomDependentRemoval','useRandomRetirement','useContractCompletionRandomRetirement','useRandomFounderTurnover','trackFactionStanding'): s=sub1(s,f'<{k}>true</{k}>',f'<{k}>false</{k}>')
+# origin: the two commanders and Daniel come from the Word of Blake
+for g,l in (FIRST,FATHER,('Daniel','Hafonstaangel')):
+    q=person(pid(g,l)); s=sub1(s,q,sub1(q,'<faction>Stone</faction>','<faction>WOB</faction>'))
 import xml.dom.minidom as M; M.parseString(s.encode()); [M.parseString(p.encode()) for p in late.values()]
 print('later than start:',sorted({x for x in re.findall(r'(?<![\w-])30[789]\d-\d\d-\d\d',s) if x>START}))
 assert CHILD[0] not in s
