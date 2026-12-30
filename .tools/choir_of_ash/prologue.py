@@ -58,7 +58,7 @@ You do it again the week after and go on doing it until August. Precentor Arioch
 t('b_benj2','Benjamin: The Relief Force','arioch','convoy',"""
 *Benjamin, 9 November 3072.*
 
-The Combine has thrown three WarShips against the blockade in order to land a single relief force. All three are burning, but so are ours. The Twenty-eighth Division left in October to raid the neighbouring systems. It has left one Level III behind.
+The Combine has thrown three WarShips against the blockade in order to land a single relief force. All three are burning, but so are ours. The Twenty-eighth Division left in October to raid the neighbouring systems. Only one of its Level IIIs has stayed behind.
 
 "The Fifteenth Benjamin Regulars were born here," says Precentor Arioch over the link. "They are marching on the capital in the dark, on roads they learned to drive on. The legionnaires in the woods are coming down to meet them. Third Choir, you will stand at the river and keep the two apart."
 
@@ -67,16 +67,16 @@ The Combine has thrown three WarShips against the blockade in order to land a si
 t('w_benj2','Benjamin: The River','arioch','fight',"""
 The Regulars reach the river at four in the morning. At six they are looking for another crossing. The Legion's last company goes back into the woods alone.
 
-"The planet is ours again," says the Precentor. "I have asked for the Twenty-eighth to be sent back. I have been told that we did very well without it."
+"The planet is still ours," says the Precentor. "I have asked for the Twenty-eighth to be sent back. I have been told that we did very well without it."
 
-The engineers expect the division to be fit to fight by the end of January.
+The engineers expect the 45th to be fit to fight by the end of January.
 """)
 t('l_benj2','Benjamin: Across the River','arioch','postbattle',"""
 The Regulars force the crossing before it gets light. They are inside the capital for half a day until the Precentor's own Level II takes the Political Park back building by building.
 
 "The planet is ours again," he says. "I have asked for the Twenty-eighth to be sent back. I have been told that it is busy."
 
-The engineers expect the division to be fit to fight by the end of January.
+The engineers expect the 45th to be fit to fight by the end of January.
 """)
 t('b_benj3','Benjamin: Out of the Sky','jenkins','demolition',"""
 *Benjamin, 16 December 3072.*
@@ -118,12 +118,12 @@ On the fourth day an Archangel with one arm is standing on a forest road. Around
 t('b_benj4','Benjamin: The Clearing','arioch','rescue',"""
 *Benjamin, 18 January 3073.*
 
-The Clan has moved on. The people who hunt you now are the Second Benjamin Regulars, who were raised on this planet.
+The Clan has moved on. The people who hunt you now are the Second Benjamin Regulars.
 
 "Precentor Baughman has turned the Twenty-eighth around without asking for permission," says Arioch. "His DropShips can put down in a clearing forty kilometres north of the city, one at a time. Each needs about ten minutes. The Regulars will see the first one from the city wall. I want your Choir at the southern edge until the last one is loading. Then you go aboard."
 """)
 t('w_benj4','Benjamin: The Manifest','arioch','liftoff',"""
-The Regulars stop at the edge of the clearing when the third DropShip opens fire on them from the ground. You go up the ramp of the last one backwards. Ilkka Rehn and Sorina Dabo of the Ember squads have stayed at the tree line. Nobody reaches them on the radio.
+The Regulars stop at the edge of the clearing when the third DropShip opens fire on them from the ground. You go up the ramp of the last one backwards. Ilkka Rehn and Sorina Dabo of the Ember squads have stayed at the tree line. Their channels stay silent.
 
 The loadmaster of the Twenty-eighth needs a name for his manifest. He looks at the row of suits in front of him, all of them grey by now, and writes "Choir of Ash". Then he shows them the showers.
 
@@ -211,17 +211,17 @@ You ask whether she wants to have him with her until Thursday.
 
 (To enter the divorce in MekHQ, right-click {fatherName} in the Personnel tab and choose Family, Remove Spouse, Both keep married surnames.)
 """)
-t('b_isesaki','Isesaki: Borrowed Ships','berith','convoy',"""
+t('b_isesaki','Isesaki: Borrowed Ships','berith0','convoy',"""
 *Isesaki, 17 March 3075.*
 
 The freighters belong to Isesaki Shipping. So do the captains, who have been told to answer the tower in their usual voices. In the holds your Choir is standing next to ten people in black who have kept silent since the jump point.
 
 Their commander has a camera where his left eye was.
 
-"I am Berith. These are the Opacus Venatori. The company's headquarters stands in the commercial district of Ukonsoi. I will be inside it for twenty minutes. You will draw the city's garrison to the river and hold it there. Arioch tells me that an order need not be repeated to the 45th."
+"I am Berith. These are the Opacus Venatori. The company's headquarters stands in the commercial district of Ukonsoi. I will be inside it for twenty minutes. You will draw the city's garrison to the river and hold it there. I have had six old machines parked on the bank with their reactors rigged. Leave them where they stand when you go. Arioch tells me that an order need not be repeated to the 45th."
 """)
 t('w_isesaki','Isesaki: Twenty Minutes','berith','fight',"""
-You hold the garrison at the Black River for almost half an hour before Tai-sho Moran brings up the reserves. Then you fall back to the ships street by street. The 'Mechs that stay behind are on loan from Berith for this day only. Their reactors have been rigged to blow.
+You hold the garrison at the Black River for almost half an hour before Tai-sho Moran brings up the reserves. Then you fall back to the ships street by street. Berith's six machines stay on the bank.
 
 They go off when the militia is standing around them. The headquarters falls, together with the streets on both sides of it.
 
@@ -232,7 +232,7 @@ Ten people in black went into that building. Five come up the ramp. Berith is th
 "Take off."
 """)
 t('l_isesaki','Isesaki: The Wrong Side of the River','berith','demolition',"""
-Tai-sho Moran crosses the river at once. His reserves drive you back through the commercial district and into the freighters. The 'Mechs you leave behind are on loan from Berith for this day only. Their reactors have been rigged to blow.
+Tai-sho Moran crosses the river at once. His reserves drive you back through the commercial district and into the freighters. Berith's six machines stay on the bank.
 
 They go off when the militia is standing around them. The headquarters falls, together with the streets on both sides of it.
 
@@ -262,7 +262,7 @@ Your rear guard digs in behind a shed until the ground gives way. Underneath lie
 "Myomer, plate and coffee," reads the Precentor. "The coffee is three hundred years old. Bring it." It takes two days to carry everything out, under fire on the second. Afterwards the fleet jumps.
 """)
 t('n_dyev','News from Dyev','arioch','postbattle',"""
-*28 December 3076.*
+*In transit, 28 December 3076.*
 
 Clan Ghost Bear landed on Dyev in July. Two weeks ago the Twenty-eighth Division was sent there to relieve the garrison. Today its last transmitter has gone off the air.
 
@@ -272,7 +272,7 @@ The families from the barracks came out of Dyev in July, those of them who reach
 
 "We'll build you another one, {childPet}," you tell him.
 
-In one of the suitcases lies a letter from {motherName} on Terra, written after the landing on Dyev. She wants to know what the boy says in his sleep. You have not answered it yet.
+In one of the suitcases lies a letter from {motherName} on Terra, written after the landing on Dyev. She wants to know what the boy says in his sleep.
 
 {civilianName} has saved the locker door with the name on it. Your troopers hang it up in the new bay.
 """)
