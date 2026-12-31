@@ -86,9 +86,69 @@ SLDF I Corps lands on Ridgebrook with two divisions, the First Royal among them,
 
 A battalion of the First Royal Division probes the third line through the unfinished pass. Hold the pass: destroy the attackers or force them to withdraw. Mountain terrain, broken ground, little cover on the approach.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>Mountain-medium</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>First Royal Division</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>First Royal Division</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Star League Defense Force/</category>
                         <filename>1st Royal BattleMech Regiment.jpg</filename>
@@ -104,12 +164,12 @@ A battalion of the First Royal Division probes the third line through the unfini
                         <braveryIndex>5</braveryIndex>
                     </behaviorSettings>
                     <botForceRandomizer>
-                        <factionCode>SL</factionCode>
+                        <factionCode>TH</factionCode>
                         <quality>4</quality>
                         <skill>VETERAN</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.55</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>10</percentConventional>
                         <baChance>0</baChance>
@@ -187,9 +247,69 @@ SLDF III Corps lands on Keuterville and pushes across the open plains toward the
 
 A III Corps vanguard advances across the open plains. Break the vanguard before the main body closes. Open terrain with long sight lines.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>Savannah</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>SLDF III Corps</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>SLDF III Corps</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Star League Defense Force/</category>
                         <filename>SLDF Khaki.jpg</filename>
@@ -205,12 +325,12 @@ A III Corps vanguard advances across the open plains. Break the vanguard before 
                         <braveryIndex>5</braveryIndex>
                     </behaviorSettings>
                     <botForceRandomizer>
-                        <factionCode>SL</factionCode>
+                        <factionCode>TH</factionCode>
                         <quality>3</quality>
                         <skill>REGULAR</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.1</forceMultiplier>
+                        <forceMultiplier>0.45</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>30</percentConventional>
                         <baChance>0</baChance>
@@ -289,9 +409,69 @@ Wave Two of the invasion reaches the Pleiades Cluster. IV Corps lands on four wo
 
 A supply convoy of the 28th Diomede Regulars moves up under a mixed escort. Destroy or rout the escort. Rolling farmland, roads, scattered settlements.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>Town-farming</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>28th Diomede Regulars</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>28th Diomede Regulars</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Star League Defense Force/</category>
                         <filename>SLDF Khaki.jpg</filename>
@@ -307,12 +487,12 @@ A supply convoy of the 28th Diomede Regulars moves up under a mixed escort. Dest
                         <braveryIndex>5</braveryIndex>
                     </behaviorSettings>
                     <botForceRandomizer>
-                        <factionCode>SL</factionCode>
+                        <factionCode>TH</factionCode>
                         <quality>3</quality>
                         <skill>REGULAR</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.42</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>40</percentConventional>
                         <baChance>0</baChance>
@@ -398,9 +578,69 @@ The 40th Gordon Regulars and the 18th Light Horse of IV Corps land on Lothair.
 
 The 18th Light Horse tries to force the river crossing ahead of the Gordon Regulars. Hold the ford and push the attackers back over the river.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>Hills-River</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>18th Light Horse</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>18th Light Horse</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Star League Defense Force/</category>
                         <filename>SLDF Khaki.jpg</filename>
@@ -416,12 +656,12 @@ The 18th Light Horse tries to force the river crossing ahead of the Gordon Regul
                         <braveryIndex>5</braveryIndex>
                     </behaviorSettings>
                     <botForceRandomizer>
-                        <factionCode>SL</factionCode>
+                        <factionCode>TH</factionCode>
                         <quality>3</quality>
                         <skill>REGULAR</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.1</forceMultiplier>
+                        <forceMultiplier>0.44</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>20</percentConventional>
                         <baChance>0</baChance>
@@ -516,9 +756,69 @@ After the largest naval battle of the war, Admiral Janissa Franklin orders the o
 
 III Corps assault elements push into the ruined industrial district. Support the First Concordat Chasseurs and throw the assault back. Urban rubble, fires, poor visibility.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>Town-ruin</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>SLDF III Corps</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>SLDF III Corps</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Star League Defense Force/</category>
                         <filename>SLDF Khaki.jpg</filename>
@@ -534,12 +834,12 @@ III Corps assault elements push into the ruined industrial district. Support the
                         <braveryIndex>5</braveryIndex>
                     </behaviorSettings>
                     <botForceRandomizer>
-                        <factionCode>SL</factionCode>
+                        <factionCode>TH</factionCode>
                         <quality>4</quality>
                         <skill>VETERAN</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.2</forceMultiplier>
+                        <forceMultiplier>0.5</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>30</percentConventional>
                         <baChance>0</baChance>
@@ -639,9 +939,69 @@ The AFFS 107th Light Cavalry advances on Pierce. Taurian insurgents have mined t
 
 The 107th Light Cavalry is caught on the valley road after the partisans blow the bridges. Ambush the column and destroy or rout it.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>Wooded-valley</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>AFFS 107th Light Cavalry</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>AFFS 107th Light Cavalry</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Federated Suns/Federated Suns Armored Cavalry/</category>
                         <filename>1st Federated Suns Armoured Cavalry.jpg</filename>
@@ -662,9 +1022,9 @@ The 107th Light Cavalry is caught on the valley road after the partisans blow th
                         <skill>REGULAR</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.45</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
-                        <percentConventional>40</percentConventional>
+                        <percentConventional>0</percentConventional>
                         <baChance>0</baChance>
                     </botForceRandomizer>
                 </botForce>
@@ -771,9 +1131,69 @@ General Amalthia Kincaid, commander of the Taurian front, reviews the 56th Arian
 
 After the shot on the parade ground, the 56th Ariana Lancers sweep toward the hills. Screen the commando team's escape: destroy or rout the pursuit.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>Wooded-hills</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>56th Ariana Lancers</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>56th Ariana Lancers</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Star League Defense Force/</category>
                         <filename>SLDF Khaki.jpg</filename>
@@ -789,12 +1209,12 @@ After the shot on the parade ground, the 56th Ariana Lancers sweep toward the hi
                         <braveryIndex>5</braveryIndex>
                     </behaviorSettings>
                     <botForceRandomizer>
-                        <factionCode>SL</factionCode>
+                        <factionCode>TH</factionCode>
                         <quality>4</quality>
                         <skill>VETERAN</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.55</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>10</percentConventional>
                         <baChance>0</baChance>
@@ -925,9 +1345,69 @@ Protector Mitchell Calderon sends his house regiments to Diefenbaker, the Calder
 
 III Corps holds the valley floor. Attack alongside the Taurian Guard and break the SLDF line. Valley terrain, river, forested slopes.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>Woods-river</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>SLDF III Corps</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>SLDF III Corps</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Star League Defense Force/</category>
                         <filename>SLDF Khaki.jpg</filename>
@@ -943,12 +1423,12 @@ III Corps holds the valley floor. Attack alongside the Taurian Guard and break t
                         <braveryIndex>5</braveryIndex>
                     </behaviorSettings>
                     <botForceRandomizer>
-                        <factionCode>SL</factionCode>
+                        <factionCode>TH</factionCode>
                         <quality>4</quality>
                         <skill>VETERAN</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.3</forceMultiplier>
+                        <forceMultiplier>0.5</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>30</percentConventional>
                         <baChance>0</baChance>
@@ -1088,9 +1568,69 @@ General Amos Forlough leads four corps against New Vandenberg. The Taurian Guard
 
 SLDF assault forces advance through contaminated ground toward the south road out of Harmony. Hold the 122nd Concordat Chasseurs' flank. Ruined suburbs, poisoned air.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>Town-ruin</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>SLDF XI Corps</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>SLDF XI Corps</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Star League Defense Force/</category>
                         <filename>SLDF Khaki.jpg</filename>
@@ -1111,7 +1651,7 @@ SLDF assault forces advance through contaminated ground toward the south road ou
                         <skill>VETERAN</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.3</forceMultiplier>
+                        <forceMultiplier>0.5</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>30</percentConventional>
                         <baChance>0</baChance>
@@ -1241,9 +1781,69 @@ Wave Nine. The Star Guard Corps and VI Corps break into Flannagan's Nebula and r
 
 The Star Guard Corps lands on Samantha to break the last defensive line before Taurus. Destroy or rout the assault force.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>Hills</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Star Guard Corps</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Star Guard Corps</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Star League Defense Force/</category>
                         <filename>SLDF Khaki.jpg</filename>
@@ -1264,7 +1864,7 @@ The Star Guard Corps lands on Samantha to break the last defensive line before T
                         <skill>ELITE</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.3</forceMultiplier>
+                        <forceMultiplier>0.55</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>20</percentConventional>
                         <baChance>0</baChance>
