@@ -28,6 +28,10 @@ You can also clone the repository as `data/storyarcs`. MekHQ ignores the folders
 
 A running campaign keeps the version of the story it was started with. An update takes effect in a new campaign.
 
+## Difficulty
+
+The battles are meant to be won comfortably. Random opponents are sized from the Battle Value of the units you deploy, so a weakened force meets fewer of them. A breakthrough battle also counts as won when half of the opponents are destroyed or driven off. Auto Resolve can therefore win it.
+
 ## Story trees and lore
 
 `.docs/<arc>/decision_tree.png` shows the battles and decisions of an arc. The trees give away the plot. `lore_notes.md` beside them names the sources and lists what is invented.
@@ -72,6 +76,6 @@ Neither license covers Young Wolves and its story tree, the material from MegaMe
 
 MekHQ, its unit data and its pictures come from [The MegaMek Team](https://megamek.org). MegaMek's game data is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-Young Wolves was written by the MekHQ developers. Changed here: the battles are held in one contract that MekHQ 0.51.01.17 can read, Tobias has a home planet and one skill carries its current name. The plot and the battles are the original ones. `.docs/young_wolves/decision_tree.png` shows that plot.
+Young Wolves was written by the MekHQ developers. Changed here: the battles are held in one contract that MekHQ 0.51.01.17 can read, Tobias has a home planet and one skill carries its current name. The opponents are weaker than in the original. The plot is the original one. `.docs/young_wolves/decision_tree.png` shows that plot.
 
 BattleTech is the property of its respective owners. This is a free fan work.

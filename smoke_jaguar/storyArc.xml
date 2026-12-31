@@ -83,9 +83,69 @@ Wave One of Operation REVIVAL. Alpha Galaxy's 5th Jaguar Regulars assault Richmo
 
 Assault the 1st Alshain Regulars in Olderson Pass head on. Destroy the defenders or force them from the pass. Zellbrigen is expected of you; the Combine warriors will not return it.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>36,36</mapSize>
+                <map>Mountain-medium</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>1st Alshain Regulars</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>1st Alshain Regulars</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Draconis Combine/Alshain Avengers/</category>
                         <filename>Alshain Regulars.jpg</filename>
@@ -106,7 +166,7 @@ Assault the 1st Alshain Regulars in Olderson Pass head on. Destroy the defenders
                         <skill>REGULAR</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.43</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>20</percentConventional>
                         <baChance>0</baChance>
@@ -166,9 +226,69 @@ Wave Two. Alpha Galaxy moves on Garstedt, a regional capital of the Pesht Milita
 
 Locate and destroy the Combine line regiment defending Garstedt's regional capital. Mixed terrain around the city.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>36,36</mapSize>
+                <map>Town-generic</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Pesht Regulars</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Pesht Regulars</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Draconis Combine/Pesht Regulars/</category>
                         <filename>Pesht Regulars.jpg</filename>
@@ -189,7 +309,7 @@ Locate and destroy the Combine line regiment defending Garstedt's regional capit
                         <skill>REGULAR</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.41</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>20</percentConventional>
                         <baChance>0</baChance>
@@ -264,9 +384,69 @@ Wave Four. Galaxy Commander Dietr Osis bids against the Genyosha on Wolcott, whi
 
 Advance through fog-bound marshland against the Genyosha. Sensors are unreliable. Destroy or rout the defenders.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>36,36</mapSize>
+                <map>Wooded-swamp</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Genyosha</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Genyosha</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Draconis Combine/Genyosha/</category>
                         <filename>1st Genyosha.jpg</filename>
@@ -287,7 +467,7 @@ Advance through fog-bound marshland against the Genyosha. Sensors are unreliable
                         <skill>ELITE</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.55</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>10</percentConventional>
                         <baChance>0</baChance>
@@ -347,9 +527,69 @@ Wave Five. After a year's pause the invasion resumes, and Alpha Galaxy lands on 
 
 Break the Combine defenders around the landing zone on Labrea and open the way inland. Destroy or rout the defending force.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>36,36</mapSize>
+                <map>PlainsOutpost</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>DCMS Labrea garrison</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>DCMS Labrea garrison</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Draconis Combine/Benjamin Regulars/</category>
                         <filename>Benjamin Regulars.jpg</filename>
@@ -370,7 +610,7 @@ Break the Combine defenders around the landing zone on Labrea and open the way i
                         <skill>REGULAR</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.52</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>20</percentConventional>
                         <baChance>0</baChance>
@@ -428,9 +668,69 @@ Operation DRAGONSLAYER. The Smoke Jaguars and the Nova Cats attack the capital o
 
 The Combine counterattack threatens to cut off the 145th Jaguar Regulars in the Kado-guchi Valley. Hold the valley mouth against the counterattack. Valley floor, river, steep slopes.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>36,36</mapSize>
+                <map>Rocky-valley</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Sword of Light</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Sword of Light</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Draconis Combine/Sword of Light/</category>
                         <filename>Sword of Light.jpg</filename>
@@ -451,7 +751,7 @@ The Combine counterattack threatens to cut off the 145th Jaguar Regulars in the 
                         <skill>VETERAN</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.5</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>20</percentConventional>
                         <baChance>0</baChance>
@@ -526,9 +826,69 @@ For the Trinary the war will be decided in three battles on Tukayyid, and it has
 
 Clear the Com Guard 50th Division from Alpha Galaxy's drop zone in the mountains near Dinju Heights. Destroy or rout the defenders.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>36,36</mapSize>
+                <map>Mountain-high</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Com Guard 50th Division</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Com Guard 50th Division</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>ComStar/</category>
                         <filename>Com Guards.jpg</filename>
@@ -549,7 +909,7 @@ Clear the Com Guard 50th Division from Alpha Galaxy's drop zone in the mountains
                         <skill>GREEN</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.43</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>20</percentConventional>
                         <baChance>0</baChance>
@@ -623,9 +983,69 @@ The remnants of the 50th Division retreat into Dinju Pass. The Com Guard 299th a
 
 Push through Dinju Pass behind the 6th Jaguar Dragoons. Hidden Com Guard divisions hold the slopes. Destroy or rout the ambush force.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>36,36</mapSize>
+                <map>Mountain-medium</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Com Guard 299th Division</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Com Guard 299th Division</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>ComStar/</category>
                         <filename>Com Guards.jpg</filename>
@@ -646,7 +1066,7 @@ Push through Dinju Pass behind the 6th Jaguar Dragoons. Hidden Com Guard divisio
                         <skill>VETERAN</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.5</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>20</percentConventional>
                         <baChance>0</baChance>
@@ -727,9 +1147,69 @@ Star Colonel Teska has the order from Galaxy command in her hand and reads it st
 
 Break through the Com Guard 207th Division's ring in the Racice River Delta and reach saKhan Weaver's Command Star. Marshland, artillery, poor footing.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>36,36</mapSize>
+                <map>River-wetlands</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Com Guard 207th Division</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Com Guard 207th Division</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>ComStar/</category>
                         <filename>Com Guards.jpg</filename>
@@ -750,7 +1230,7 @@ Break through the Com Guard 207th Division's ring in the Racice River Delta and 
                         <skill>VETERAN</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.5</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>20</percentConventional>
                         <baChance>0</baChance>
@@ -863,9 +1343,69 @@ With no truce signed, the Smoke Jaguars drive past Tukayyid toward Terra. Vega, 
 
 Assault the defenders of Vega and destroy or rout the Legion holding the capital approaches.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>36,36</mapSize>
+                <map>PlainsTown</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Legions of Vega</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Legions of Vega</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Draconis Combine/Legions of Vega/</category>
                         <filename>Legions of Vega.jpg</filename>
@@ -886,7 +1426,7 @@ Assault the defenders of Vega and destroy or rout the Legion holding the capital
                         <skill>VETERAN</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.51</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>20</percentConventional>
                         <baChance>0</baChance>
@@ -944,9 +1484,69 @@ Dieron, capital of the Combine's Dieron Military District, lies two jumps from T
 
 Break the Dieron Regulars' defensive line around the district capital. Destroy or rout the defenders.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>36,36</mapSize>
+                <map>Town-concrete</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Dieron Regulars</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Dieron Regulars</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Draconis Combine/Dieron Regulars/</category>
                         <filename>15th Dieron Regulars.jpg</filename>
@@ -967,7 +1567,7 @@ Break the Dieron Regulars' defensive line around the district capital. Destroy o
                         <skill>VETERAN</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.1</forceMultiplier>
+                        <forceMultiplier>0.48</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>20</percentConventional>
                         <baChance>0</baChance>
@@ -1027,9 +1627,69 @@ Terra. The Com Guards defend the cradle of humanity and ComStar's First Circuit 
 
 Assault the Com Guard defenses around Hilton Head, seat of ComStar's First Circuit. Destroy or rout the defenders.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>36,36</mapSize>
+                <map>PlainsTown</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Com Guards, Terra Garrison</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Com Guards, Terra Garrison</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>ComStar/</category>
                         <filename>Com Guards.jpg</filename>
@@ -1050,7 +1710,7 @@ Assault the Com Guard defenses around Hilton Head, seat of ComStar's First Circu
                         <skill>ELITE</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.1</forceMultiplier>
+                        <forceMultiplier>0.54</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>20</percentConventional>
                         <baChance>0</baChance>

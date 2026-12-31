@@ -39,8 +39,9 @@ def gate(g,date,title,next):
     pt('hit_'+g,'CheckStringVariableStoryPoint',f'<key>at_{g}</key>',None,outc=outs({'yes':go}))
     gates.append((g,date))
 def eff(tag,typ,n): return f'<{tag}Effects><{tag}Effect><effectType>{typ}</effectType><effectScaling>Fixed</effectScaling><howMuch>{n}</howMuch></{tag}Effect></{tag}Effects>'
-def obj(crit,force,desc,pct,w,edge='NONE',limit=0):
-    return f'''<scenarioObjective><associatedForceNames>{''.join(f'<associatedForceName>{X(f)}</associatedForceName>' for f in force)}</associatedForceNames>{eff('success','ScenarioVictory',w)}{eff('failure','ScenarioDefeat',w)}<additionalDetails/><description>{X(desc)}</description><destinationEdge>{edge}</destinationEdge><objectiveCriterion>{crit}</objectiveCriterion><percentage>{pct}</percentage><timeLimit>{limit}</timeLimit><timeLimitAtMost>{'false' if limit else 'true'}</timeLimitAtMost><timeLimitType>{'Fixed' if limit else 'None'}</timeLimitType></scenarioObjective>'''
+def obj(crit,force,desc,pct,w,edge='NONE',limit=0,wf=None):
+    wf=w if wf is None else wf
+    return f'''<scenarioObjective><associatedForceNames>{''.join(f'<associatedForceName>{X(f)}</associatedForceName>' for f in force)}</associatedForceNames>{eff('success','ScenarioVictory',w) if w else ''}{eff('failure','ScenarioDefeat',wf) if wf else ''}<additionalDetails/><description>{X(desc)}</description><destinationEdge>{edge}</destinationEdge><objectiveCriterion>{crit}</objectiveCriterion><percentage>{pct}</percentage><timeLimit>{limit}</timeLimit><timeLimitAtMost>{'false' if limit else 'true'}</timeLimitAtMost><timeLimitType>{'Fixed' if limit else 'None'}</timeLimitType></scenarioObjective>'''
 def ace(ch,mo,name,g,p):
     return f'<entity chassis="{ch}" model="{mo}" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="-1" neverDeployed="true" externalId="{U("ace_"+name)}"><pilot size="1" name="{name}" nick="" gender="{"FEMALE" if name.split()[0] in ("Tara","Moira") else "MALE"}" gunnery="{g}" piloting="{p}" hits="0" ejected="false"/></entity>'
 CAMPBELL=ace('Hatchetman','HCT-7S','Tara Campbell',3,3); CROW=ace('Blade','BLD-7R','Ezekiel Crow',2,3); GRIFFIN=ace('Koshi (Standard)','','Michael Griffin',3,4)
@@ -58,7 +59,8 @@ def battle(k,name,desc,size,mapn,pos,bots,objs,win,loss,env,days=0,wt='',lt='',l
     pt(k,'ScenarioStoryPoint',f'''<missionStoryPointId>{U('mission_main')}</missionStoryPointId><days>{days}</days><scenario type="mekhq.campaign.mission.scenarios.Scenario"><name>{X(name)}</name><desc>{X(desc)}</desc><status>CURRENT</status><startingPos>{pos}</startingPos><usingFixedMap>false</usingFixedMap><boardType>0</boardType><mapSize>{size}</mapSize><map>{mapn}</map><light>{light}</light><weather>{weather}</weather><wind>{wind}</wind><fog>{fog}</fog><temperature>{temp}</temperature><atmosphere>{atm}</atmosphere><gravity>{grav}</gravity><blowingSand>false</blowingSand>{''.join(objs)}{''.join(bots)}</scenario>''',loss,lt,outs({'PYRRHIC_VICTORY':(win,wt)}))
 ROUT=lambda *n,p=50:obj('ForceWithdraw',n,f'Destroy, cripple or drive off {p}% of the following force(s):',p,2)
 KEEP=lambda p=50:obj('Preserve',['Player'],f'Keep at least {p}% of your own units from being destroyed',p,1)
-EXIT=lambda e,p=50:obj('ReachMapEdge',['Player'],f'Get at least {p}% of your own units off the {e.lower()} map edge',p,2,e)
+# a break-through is won by leaving over the edge or by breaking the enemy, so that Auto Resolve can win it too
+BREAK=lambda e,*n,keep=33:obj('ReachMapEdge',['Player'],f'Get at least 50% of your own units off the {e.lower()} map edge',50,2,e,wf=0)+obj('ForceWithdraw',n,'Or destroy, cripple or drive off 50% of the following force(s):',50,2,wf=0)+obj('Preserve',['Player'],f'Keep at least {keep}% of your own units from being destroyed',keep,0,wf=2)
 NW=lambda light=0,weather=0,wind=0,fog=0,temp=11:(light,weather,wind,fog,2,temp,1.01) # Northwind: thin air
 TE=lambda light=0,weather=0,wind=0,fog=0,temp=4:(light,weather,wind,fog,3,temp,1.0)
 HL='Republic of the Sphere/Highlanders.jpg'; HA='Mercs/Northwind Highlanders/Northwind Highlanders (Arctic).png'; HT='Mercs/Northwind Highlanders/Northwind Highlanders.png'
@@ -80,9 +82,9 @@ def scene(g,date,title,name,desc,size,mapn,pos,bots,objs,env,nxt):
     narr('w_'+g,nxt); narr('l_'+g,nxt)
 # Act 1
 scene('liddis','3133-06-08','The landing on Northwind','Northwind: Liddisdale','Clear the village and silence the missile battery.','32,32','Town-farming',6,
- [bot('Highlander Garrison','ROS',0.65,'REGULAR',HL,2,conv=60,q=3)],[ROUT('Highlander Garrison'),KEEP()],NW(weather=1),'enter_pass')
-scene('pass','3133-06-11','The road into the mountains','Northwind: Red Ledge Pass','Force the pass. Leave the map over the northern edge.','28,46','Mountain-medium',6,
- [bot('Griffin\'s Highlanders','ROS',0.8,'VETERAN',HL,10,conv=45,ba=15,q=3,aces=GRIFFIN)],[EXIT('NORTH'),KEEP()],NW(light=1,weather=2,wind=1,temp=8),'c_truce')
+ [bot('Highlander Garrison','ROS',0.55,'REGULAR',HL,2,conv=60,q=3)],[ROUT('Highlander Garrison'),KEEP()],NW(weather=1),'enter_pass')
+scene('pass','3133-06-11','The road into the mountains','Northwind: Red Ledge Pass','Force the pass. Leave the map over the northern edge. Destroying or driving off half of the enemy wins the battle as well.','28,46','Mountain-medium',6,
+ [bot('Griffin\'s Highlanders','ROS',0.45,'VETERAN',HL,10,conv=45,ba=15,q=3,aces=GRIFFIN)],[BREAK('NORTH','Griffin\'s Highlanders',keep=50)],NW(light=1,weather=2,wind=1,temp=8),'c_truce')
 choice('c_truce',D.CH_TRUCE,{'refuse':('enter_storm',''),'accept':('enter_clear','')})
 gate('storm','3133-06-12','The attack on Tara','b_tara_storm'); gate('clear','3133-06-13','The ceasefire','b_tara_clear')
 def tara(v,mult,res,env,d):
@@ -91,12 +93,12 @@ def tara(v,mult,res,env,d):
      [bot('Northwind Highlanders','ROS',mult,'VETERAN',HL,4,conv=35,ba=10,aces=CAMPBELL+CROW),bot('Highlander Reserve','ROS',res,'VETERAN',HL,2,conv=40,rnd=6)],
      [ROUT('Northwind Highlanders','Highlander Reserve'),KEEP()],'w_tara','l_tara_'+v,env)
     narr('l_tara_'+v,'enter_ruchbah')
-tara('storm',0.85,0.2,NW(light=1,weather=14,wind=2,temp=9),'Break the Highlander line in front of the capital. A thunderstorm hangs over the plain. A small reserve arrives from the north on turn 6.')
-tara('clear',1.0,0.35,NW(temp=14),'Break the Highlander line in front of the capital. The ground is dry, but the Highlanders had time to gather. Their reserve arrives from the north on turn 6.')
+tara('storm',0.35,0.08,NW(light=1,weather=14,wind=2,temp=9),'Break the Highlander line in front of the capital. A thunderstorm hangs over the plain. A small reserve arrives from the north on turn 6.')
+tara('clear',0.42,0.15,NW(temp=14),'Break the Highlander line in front of the capital. The ground is dry, but the Highlanders had time to gather. Their reserve arrives from the north on turn 6.')
 narr('w_tara','enter_ruchbah')
 # Act 2
 scene('ruchbah','3133-06-30','A stop on Ruchbah','Ruchbah: The Depot','Drive the Spirit Cats from the depot.','32,34','Savannah',6,
- [bot('Spirit Cats','CNC',1.0,'VETERAN',SCAT,2,conv=0,ba=25)],[ROUT('Spirit Cats'),KEEP()],(0,0,0,0,3,25,1.1),'enter_bannson')
+ [bot('Spirit Cats','CNC',0.56,'VETERAN',SCAT,2,conv=0,ba=25)],[ROUT('Spirit Cats'),KEEP()],(0,0,0,0,3,25,1.1),'enter_bannson')
 gate('bannson','3133-11-14','Hiding under the sea','b_bannson'); narr('b_bannson','c_bannson')
 D.T['c_bannson']=dict(title='Fort Barrett: The Offer',img='guardduty',body='The data chip lies between the glasses. The envoy studies the football results above the bar and gives you time.')
 choice('c_bannson',D.CH_BANN,{k:('n_bann_'+k,setv('bann',k)+setv('bannShips',D.V['bannShips'][k])) for k in('refuse','accept')})
@@ -105,11 +107,11 @@ gate('darwin','3134-01-16','The leak on the platform','n_darwin')
 narr('n_darwin','enter_dropport',f'<storyTrigger type="{TR}AddPersonStoryTrigger">{open(HERE+"/murchison.xml",encoding="utf-8").read().strip()}</storyTrigger>')
 # Act 3
 scene('dropport','3134-02-17','Back to the capital','Northwind: Tara DropPort','Take the DropPort before sunrise.','32,32','Town-concrete',6,
- [bot('Port Guard','ROS',0.8,'REGULAR',HA,2,conv=30,ba=25,q=3)],[ROUT('Port Guard'),KEEP()],NW(light=2,temp=-9),'enter_factory')
+ [bot('Port Guard','ROS',0.55,'REGULAR',HA,2,conv=30,ba=25,q=3)],[ROUT('Port Guard'),KEEP()],NW(light=2,temp=-9),'enter_factory')
 scene('factory','3134-02-18','The suburbs of Tara','Tara: The \'Mech Factory','Take the Tyson and Varney works. Highlander reinforcements arrive on turn 5.','32,34','CityCold',4,
- [bot('Fairfield Defenders','ROS',0.85,'VETERAN',HA,8,conv=35,ba=20),bot('Highlander Relief','ROS',0.3,'REGULAR',HA,2,conv=30,rnd=5)],[ROUT('Fairfield Defenders','Highlander Relief'),KEEP()],NW(light=1,temp=-12),'enter_castle')
+ [bot('Fairfield Defenders','ROS',0.41,'VETERAN',HA,8,conv=35,ba=20),bot('Highlander Relief','ROS',0.14,'REGULAR',HA,2,conv=30,rnd=5)],[ROUT('Fairfield Defenders','Highlander Relief'),KEEP()],NW(light=1,temp=-12),'enter_castle')
 scene('castle','3134-02-20','The road to Castle Northwind','Castle Northwind','Break the rearguard in front of the castle.','28,40','Mountain-high-snow',6,
- [bot('Castle Rearguard','ROS',0.75,'ELITE',HA,2,conv=20,ba=35)],[ROUT('Castle Rearguard'),KEEP()],NW(weather=8,wind=1,temp=-15),'enter_city')
+ [bot('Castle Rearguard','ROS',0.56,'ELITE',HA,2,conv=20,ba=35)],[ROUT('Castle Rearguard'),KEEP()],NW(weather=8,wind=1,temp=-15),'enter_city')
 gate('city','3134-02-22','Digging out','c_burn')
 choice('c_burn',D.CH_BURN,{k:('n_'+k,setv('burn',k)+setv('burnMud',D.V['burnMud'][k])+setv('burnCountess',D.V['burnCountess'][k])) for k in('burn','spare')})
 narr('n_burn','enter_saffel'); narr('n_spare','enter_saffel')
@@ -118,16 +120,16 @@ choice('c_dorn',D.CH_DORN,{k:('n_dorn_'+k,setv('dorn',k)+setv('dornShips',D.V['d
 narr('n_dorn_kill','enter_mud'); narr('n_dorn_spare','enter_mud')
 # Act 4
 gate('mud','3134-04-05','Terra','b_mud'); narr('b_mud','f_mud'); fork('f_mud','burn',{'burn':'s_mud_burn','spare':'s_mud_spare'},'burn')
-for v,m in(('burn',0.85),('spare',1.0)):
+for v,m in(('burn',0.47),('spare',0.56)):
     battle('s_mud_'+v,'Belgorod: The Mud','Push the Highlander line back across the thawing plain.','36,34','Muddy-swamp',8,
      [bot('Northwind Highlanders','ROS',m,'VETERAN',HT,4,conv=40,ba=10)],[ROUT('Northwind Highlanders'),KEEP()],'w_mud','l_mud',TE(fog=1))
 narr('w_mud','b_ships',setv('mud','win')); narr('l_mud','b_ships',setv('mud','loss'))
 narr('b_ships','f_ships'); fork('f_ships','bann',{'refuse':'f_ships_refuse','accept':'f_ships_accept'},'refuse')
-for b,bm in(('refuse',0.0),('accept',0.2)):
+for b,bm in(('refuse',0.0),('accept',0.09)):
     fork('f_ships_'+b,'dorn',{d:f's_ships_{b}_{d}' for d in('kill','spare')},'kill')
-    for d,dm in(('kill',0.0),('spare',-0.2)):
+    for d,dm in(('kill',0.0),('spare',-0.09)):
         battle(f's_ships_{b}_{d}','Belgorod: The DropShips','Drive Farrell\'s mercenaries away from the landing field.','34,32','PlainsOutpost',10,
-         [bot('Farrell\'s Mercenaries','MERC',1.0+bm+dm,'VETERAN',FA,6,conv=45,q=4,aggr=6,aces=FARRELL)],[ROUT('Farrell\'s Mercenaries'),KEEP()],'w_ships','l_ships',TE(temp=6))
+         [bot('Farrell\'s Mercenaries','MERC',round(0.47+bm+dm,2),'VETERAN',FA,6,conv=45,q=4,aggr=6,aces=FARRELL)],[ROUT('Farrell\'s Mercenaries'),KEEP()],'w_ships','l_ships',TE(temp=6))
 narr('w_ships','b_countess',setv('ships','win')+setv('shipsCountess',D.V['shipsCountess']['win'])); narr('l_ships','b_countess',setv('ships','loss')+setv('shipsCountess',D.V['shipsCountess']['loss']))
 narr('b_countess','f_c'); fork('f_c','mud',{r:'f_c_'+r for r in('win','loss')},'win')
 for mu in('win','loss'):
@@ -135,9 +137,9 @@ for mu in('win','loss'):
     for sh in('win','loss'):
         fork(f'f_c_{mu}_{sh}','burn',{r:f's_countess_{mu}_{sh}_{r}' for r in('burn','spare')},'burn')
         for bu in('burn','spare'):
-            guard="The Countess's Guard"; bots=[bot(guard,'ROS',0.8,'ELITE' if bu=='burn' else 'VETERAN',HT,4,conv=20,ba=10,q=5,fw=bu!='burn',aggr=8 if bu=='burn' else 5,aces=CAMPBELL+BISHOP)]; names=[guard]; d='Defeat Tara Campbell in front of the road to Geneva.'
+            guard="The Countess's Guard"; bots=[bot(guard,'ROS',0.35,'ELITE' if bu=='burn' else 'VETERAN',HT,4,conv=20,ba=10,q=5,fw=bu!='burn',aggr=8 if bu=='burn' else 5,aces=CAMPBELL+BISHOP)]; names=[guard]; d='Defeat Tara Campbell in front of the road to Geneva.'
             if bu=='burn': d+=' Her Highlanders will not withdraw.'
-            if mu=='loss': bots.append(bot('Highlander Reserve','ROS',0.2,'VETERAN',HT,2,conv=40,rnd=4)); names.append('Highlander Reserve'); d+=' Fresh Highlanders arrive from the north on turn 4.'
+            if mu=='loss': bots.append(bot('Highlander Reserve','ROS',0.09,'VETERAN',HT,2,conv=40,rnd=4)); names.append('Highlander Reserve'); d+=' Fresh Highlanders arrive from the north on turn 4.'
             if sh=='loss':
                 # arrival turn = 25 / slowest speed in the group: hovercraft 9, Jupiter 3
                 bots+=[bot('Farrell\'s Hovercraft','MERC',None,'VETERAN',FA,6,rnd=3,aces=HOVERS),bot('Jack Farrell','MERC',None,'VETERAN',FA,6,rnd=8,aces=FARRELL)]; names+=['Farrell\'s Hovercraft','Jack Farrell']

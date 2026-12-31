@@ -83,9 +83,69 @@ The Arano Restoration opens its war on Weldry. Markham's Marauders break into th
 
 The Directorate garrison moves up the glacier road to relieve the Icebox. Stop the column: destroy it or force it to withdraw. Ice fields, cold, poor footing.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>TundraRoadSnow</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Directorate Weldry Garrison</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Directorate Weldry Garrison</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Aurigan Coalition/</category>
                         <filename>The Directorate.jpg</filename>
@@ -106,7 +166,7 @@ The Directorate garrison moves up the glacier road to relieve the Icebox. Stop t
                         <skill>REGULAR</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.55</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>30</percentConventional>
                         <baChance>0</baChance>
@@ -180,9 +240,69 @@ The Restoration needs a base. Smithon has a spaceport, an old Arano depot and a 
 
 Take the depot and the landing field from the Directorate garrison. Destroy the defenders or drive them off. Hangars, warehouses, open runways.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>PlainsOutpost</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Directorate Smithon Garrison</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Directorate Smithon Garrison</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Aurigan Coalition/</category>
                         <filename>The Directorate.jpg</filename>
@@ -203,7 +323,7 @@ Take the depot and the landing field from the Directorate garrison. Destroy the 
                         <skill>REGULAR</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.55</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>30</percentConventional>
                         <baChance>0</baChance>
@@ -284,9 +404,69 @@ Coromodir answers the broadcast. A Directorate task force lands on Smithon to re
 
 The Directorate task force advances from its landing zone toward Port Arnaud. Hold the road and destroy or rout the attackers. Hills, quarries, a single paved road.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>Town-mining</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Directorate Task Force</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Directorate Task Force</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Aurigan Coalition/</category>
                         <filename>The Directorate.jpg</filename>
@@ -307,7 +487,7 @@ The Directorate task force advances from its landing zone toward Port Arnaud. Ho
                         <skill>REGULAR</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.55</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>30</percentConventional>
                         <baChance>0</baChance>
@@ -395,9 +575,69 @@ Daro has a dosimeter clipped to her collar and checks it twice while she talks.
 
 Destroy the Directorate forces guarding the supply base on the irradiated northern continent. Wasteland, ruins, radiation.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>Town-ruin</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Directorate Itrom Command</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Directorate Itrom Command</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Aurigan Coalition/</category>
                         <filename>The Directorate.jpg</filename>
@@ -418,7 +658,7 @@ Destroy the Directorate forces guarding the supply base on the irradiated northe
                         <skill>VETERAN</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.56</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>20</percentConventional>
                         <baChance>0</baChance>
@@ -513,9 +753,69 @@ Directorate intelligence has captured a courier of the Magistracy on Artru. If h
 
 Raid the Directorate intelligence post on Artru and destroy its guard force before the prisoner is moved. Hills, a fortified compound, a road to the spaceport.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>Town-hills</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Directorate Intelligence Guard</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Directorate Intelligence Guard</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Aurigan Coalition/</category>
                         <filename>The Directorate.jpg</filename>
@@ -536,7 +836,7 @@ Raid the Directorate intelligence post on Artru and destroy its guard force befo
                         <skill>VETERAN</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.56</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>30</percentConventional>
                         <baChance>0</baChance>
@@ -640,9 +940,69 @@ The Directorate is withdrawing from Panzyr, and its rearguard has orders to burn
 
 Directorate rearguard units fire the harvest as they withdraw. Destroy or rout the rearguard before it reaches the remaining fields. Farmland, fire, smoke.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>Town-farming</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Directorate Rearguard</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Directorate Rearguard</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Aurigan Coalition/</category>
                         <filename>The Directorate.jpg</filename>
@@ -663,7 +1023,7 @@ Directorate rearguard units fire the harvest as they withdraw. Destroy or rout t
                         <skill>REGULAR</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.55</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>40</percentConventional>
                         <baChance>0</baChance>
@@ -772,9 +1132,69 @@ Taurian Assault 'Mechs have arrived on Tyrlon. The Concordat backs the Directora
 
 Taurian assault 'Mechs hold the heights above Tyrlon's capital. Destroy or rout the Taurian contingent. Highlands, long sight lines.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>Hills</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Taurian Contingent, Commodore Ostergaard</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Taurian Contingent, Commodore Ostergaard</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Taurian Concordat/</category>
                         <filename>Concordat Jaegers.jpg</filename>
@@ -795,7 +1215,7 @@ Taurian assault 'Mechs hold the heights above Tyrlon's capital. Destroy or rout 
                         <skill>VETERAN</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.1</forceMultiplier>
+                        <forceMultiplier>0.56</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>10</percentConventional>
                         <baChance>0</baChance>
@@ -911,9 +1331,69 @@ While the Restoration's army gathers for Coromodir, Victoria Espinosa raids New 
 
 Victoria Espinosa's raiders land near New Abilene and drive on the government quarter. Destroy or rout the raiders. Suburbs, boulevards, the spaceport.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>Hills-Residential</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Directorate Raid Force, Victoria Espinosa</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Directorate Raid Force, Victoria Espinosa</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Aurigan Coalition/</category>
                         <filename>The Directorate.jpg</filename>
@@ -934,7 +1414,7 @@ Victoria Espinosa's raiders land near New Abilene and drive on the government qu
                         <skill>VETERAN</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.0</forceMultiplier>
+                        <forceMultiplier>0.56</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>20</percentConventional>
                         <baChance>0</baChance>
@@ -1057,9 +1537,69 @@ August 3025. The Restoration lands on Coromodir. The Directorate holds the capit
 
 Break the Directorate's outer defensive line around the capital. Destroy or rout the defenders. Bunkers, trenches, city outskirts.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>Town-concrete</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Directorate Home Guard</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Directorate Home Guard</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Aurigan Coalition/</category>
                         <filename>The Directorate.jpg</filename>
@@ -1080,7 +1620,7 @@ Break the Directorate's outer defensive line around the capital. Destroy or rout
                         <skill>VETERAN</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.1</forceMultiplier>
+                        <forceMultiplier>0.55</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>30</percentConventional>
                         <baChance>0</baChance>
@@ -1210,9 +1750,69 @@ The palace of Coromodir. Victoria Espinosa holds the inner city with the Directo
 
 Victoria Espinosa's guard holds the palace district. Destroy or rout the guard while Kamea Arano goes for Victoria. Palace grounds, courtyards, narrow streets.</desc>
                 <status>CURRENT</status>
+                <startingPos>6</startingPos>
+                <usingFixedMap>false</usingFixedMap>
+                <boardType>0</boardType>
+                <mapSize>32,34</mapSize>
+                <map>City-dense</map>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Directorate Palace Guard</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>2</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Destroy, cripple or drive off 50% of the following force(s):</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>ForceWithdraw</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
+                <scenarioObjective>
+                    <associatedForceNames>
+                        <associatedForceName>Player</associatedForceName>
+                    </associatedForceNames>
+                    <successEffects>
+                        <successEffect>
+                            <effectType>ScenarioVictory</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </successEffect>
+                    </successEffects>
+                    <failureEffects>
+                        <failureEffect>
+                            <effectType>ScenarioDefeat</effectType>
+                            <effectScaling>Fixed</effectScaling>
+                            <howMuch>1</howMuch>
+                        </failureEffect>
+                    </failureEffects>
+                    <additionalDetails/>
+                    <description>Keep at least 50% of your own units from being destroyed</description>
+                    <destinationEdge>NONE</destinationEdge>
+                    <objectiveCriterion>Preserve</objectiveCriterion>
+                    <percentage>50</percentage>
+                    <timeLimit>0</timeLimit>
+                    <timeLimitAtMost>true</timeLimitAtMost>
+                    <timeLimitType>None</timeLimitType>
+                </scenarioObjective>
                 <botForce>
                     <name>Directorate Palace Guard</name>
                     <team>2</team>
+                    <startingPos>2</startingPos>
                     <camouflage>
                         <category>Aurigan Coalition/</category>
                         <filename>The Directorate.jpg</filename>
@@ -1233,7 +1833,7 @@ Victoria Espinosa's guard holds the palace district. Destroy or rout the guard w
                         <skill>ELITE</skill>
                         <unitType>0</unitType>
                         <lanceSize>4</lanceSize>
-                        <forceMultiplier>1.1</forceMultiplier>
+                        <forceMultiplier>0.55</forceMultiplier>
                         <balancingMethod>BV</balancingMethod>
                         <percentConventional>10</percentConventional>
                         <baChance>0</baChance>
